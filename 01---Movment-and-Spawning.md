@@ -178,11 +178,11 @@ public class PlayerSpawnerSynchronizable : Synchronizable
 		if (!reader.ReadBool())
 			return;
 		
-		var newObj = Instantiate(PlayerPrefab, transform).GetComponent<PlayerController>();
-		newObj.PlayerId = reader.ReadUshort();
+		var newPlayer = Instantiate(PlayerPrefab, transform).GetComponent<PlayerController>();
+		newPlayer.PlayerId = reader.ReadUshort();
 
 		// Position
-		newObj.transform.position =
+		newPlayer.transform.position =
 			new Vector3(
 				reader.ReadFloat(),
 				reader.ReadFloat(),
@@ -190,7 +190,7 @@ public class PlayerSpawnerSynchronizable : Synchronizable
 			);
 
 		// Rotation
-		newObj.transform.rotation =
+		newPlayer.transform.rotation =
 			Quaternion.Euler(
 				0,
 				0,
@@ -198,11 +198,11 @@ public class PlayerSpawnerSynchronizable : Synchronizable
 			);
 
 		// synchronizables
-		var synchronizables = newObj.GetComponentsInChildren<Synchronizable>();
+		var synchronizables = newPlayer.GetComponentsInChildren<Synchronizable>();
 		foreach (Synchronizable sync in synchronizables)
 			sync.OverrideUID(new Guid(reader.ReadString()), false);
 
-		SpawnedPlayers.Add(newObj);
+		SpawnedPlayers.Add(newPlayer);
 	}
 
 	public void Spawn()
