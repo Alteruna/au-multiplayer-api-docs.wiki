@@ -227,6 +227,8 @@ public class PlayerSpawnerSynchronizable : Synchronizable
 Now back to Unity, We need to create a player prefab and a spawner object.
 1. Create an empty, name it "Spawner".
 2. Add the PlayerSpawnerSynchronizable script to the spawner and assign Trinity to the Trinity field.
+3. assign the Spawn() method of PlayerSpawnerSynchronizable to Matchmaking Menu's `GameStarted()` event.
+
 
 For the player prefab, follow these steps.
 1. Create a `2D Object / Sprites / Square`, and name it "Player".
