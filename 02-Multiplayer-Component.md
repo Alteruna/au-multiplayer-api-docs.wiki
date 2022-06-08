@@ -31,6 +31,7 @@ This shows you the current state of all the Buckets in the project.
 This menu can be used to automatically spawn Avatars to represent each User in a Room.
 <br> [You can see an example of how they can be used here](08---Movment-and-Spawning)
 
-If you enable ``Automatically Spawn Avatar`` the menu will give you more options.
+If you enable ``Automatically Spawn Avatar`` the menu will give you more options like this.
+
 ![image](https://user-images.githubusercontent.com/90312525/172624095-939ea020-0e9e-4079-a53d-5e3fac6c9ef4.png)
 <br><sub>Figure 2.3</sub>
