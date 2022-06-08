@@ -15,6 +15,13 @@ The ``MatchmakingManu`` prefab contains a menu that can be used to play the game
 In order to use the application with Matchmaking _without_ using the example matchmaking menu, use the available matchmaking methods accessible through the Multiplayer Component.
 
 ## Synchronizables
+The package contains a few Synchronizables, these can be used in your game, as well as inspiration for making your own!
+
+The Synchronizables that come with the package are:
+- ``ExampleSynchronizable`` - A fully commented example of how a Synchronizable works, and how it can look. It can also be seen [here](https://github.com/Alteruna/au-trinity-tutorial/wiki/04-Synchronizables#how-do-i-build-my-own-synchronizable)
+- TransformSynchronizable - A Synchronizable that keeps transform data (position/rotaiton/scale) synchronized between all Users in the Room.
+- ``RigidbodySynchronizable``/``Rigidbody2DSynchronizable`` - Synchronizables that synchronizes physics behavior between all Users in the Room.
+- ``SpawnerSynchronizable`` - A Synchronizable that can spawn objects into the world for all Users in the Room at once.
 
 ## Tools
 *COMING SOON*
