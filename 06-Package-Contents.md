@@ -12,3 +12,4 @@ Whenever you want to leave a Room, click the “Leave” button in the PlayroomM
 ## Synchronizables
 
 ## Tools
+*COMING SOON*
