@@ -1,5 +1,6 @@
 ## What is the Multiplayer Component? ##
 The multiplayer component is what enables a Unity project to become a multiplayer application.
+In order for your application to work with Alteruna Multiplayer, there must be a Multiplayer Component in the scene.
 
 The component looks like this:
 
