@@ -44,7 +44,7 @@ public class ExampleSynchronizable : Synchronizable
             // Store the updated value
             _oldSynchronizedFloat = SynchronizedFloat;
 
-            // Tell Trinity that we want to commit our data.
+            // Tell Alteruna Multiplayer that we want to commit our data.
             Commit();
         }
 
