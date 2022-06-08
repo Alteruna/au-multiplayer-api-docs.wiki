@@ -22,4 +22,4 @@ This shows you the current state of all the Buckets in the project.
 
 #### Avatar ####
 This menu can be used to automatically spawn Avatars to represent each User in a Room.
-<br> [See an example of how they can be used here](08---Movment-and-Spawning)
+<br> [You can see an example of how they can be used here](08---Movment-and-Spawning)
