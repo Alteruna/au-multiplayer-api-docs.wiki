@@ -34,7 +34,7 @@ void CallMyProcedure()
 
 After it has been registered it can be invoked by using the ``InvokeRemoteProcedure`` method on the Multiplayer component by its registered name. 
 
-The InvokeRemoteProcedure method can be supplied with a ProcedureParameters argument allowing data to be passed to the procedure being executed on other clients. The method can also be given either a specific UserID of any user within the room to execute the procedure on that client specifically, or be given UserId.All to execute the procedure on all other clients within the room.
+The InvokeRemoteProcedure method can be supplied with a ProcedureParameters argument allowing data to be passed to the procedure being executed on other clients. The method can also be given either a specific UserID of any user within the room to execute the procedure on that client specifically, or be given ``UserId.All`` to execute the procedure on all other clients within the room.
 
 ### Procedure parameters ###
 ProcedureParameters allows for passing an arbitrary amount of parameters to a remote procedure call.
