@@ -1,3 +1,2 @@
-![image](https://user-images.githubusercontent.com/62545992/172626654-e88685a5-7793-4141-969a-1acaaaf2bda9.png)
-
+![CombinationMark1](https://user-images.githubusercontent.com/62545992/172627175-a494afbf-3600-460b-aea8-6cf988dcdc90.png)
 # Welcome to the au-trinity-tutorial wiki!
