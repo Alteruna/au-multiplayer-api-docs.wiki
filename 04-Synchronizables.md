@@ -81,4 +81,4 @@ Code snippet 2 shows a basic example of requesting ownership at start, update th
 
 Taking ownership can be performed in two ways, either trying to take ownership at once, or waiting for an infinite amount of time until other requesters have given up their ownership and taking it as soon as it becomes available.
 
-Please note that using the ownership API is not mandatory, it is solely up to the application developer to decide if and when it is needed in order to protect access to the synchronizable’s attributes. 	
+*Please note that using the ownership API is not mandatory, it is solely up to the application developer to decide if and when it is needed in order to protect access to the synchronizable’s attributes. 	*
