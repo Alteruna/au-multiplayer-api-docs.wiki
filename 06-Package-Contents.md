@@ -12,6 +12,7 @@ The Matchmaking prefab contains a menu that can be used to play the game through
 
 ![image](https://user-images.githubusercontent.com/90312525/172629907-8d9c3849-0f71-4e84-9f70-6c5644a85c86.png)
 
+In order to use the applicaiton with Matchmaking _without_ using the example Matchmaking menu, use the available Matchmaking methods accessable through the Multiplayer Component.
 
 ## Synchronizables
 
