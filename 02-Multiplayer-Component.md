@@ -18,6 +18,8 @@ You can choose to decide the severity log level of output from Alteruna Multipla
 
 #### Buckets ####
 This shows you the current state of all the Buckets in the project.
+![image](https://user-images.githubusercontent.com/90312525/172623606-1accb3f4-3294-426b-a59d-7778c9d5a033.png)
+
 ##### What is a bucket? #####
 - A bucket is a list of Users in the Room. 
 - A User can only be in one bucket at a time. 
