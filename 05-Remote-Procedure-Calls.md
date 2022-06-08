@@ -21,7 +21,7 @@ void Start()
 }
 ```
 
-After it has been registered on all clients, the Procedure can be called by a User on any other Users client.
+After it has been registered on all clients, the Procedure can be called by a User on any other User's client.
 
 ```csharp
 void CallMyProcedure()
