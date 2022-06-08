@@ -1,0 +1,24 @@
+## What is the Multiplayer Component? ##
+The multiplayer component is what enables a Unity project to become a multiplayer application.
+
+The component looks like this:
+
+![image](https://user-images.githubusercontent.com/90312525/172620244-504e3a8b-2904-4f30-b786-001b6529fc2a.png)
+<br><sub>Figure 2.1</sub>
+
+## What do all these things mean? ##
+#### Application ID ####
+In order for applications to discover and exchange application state with other running instances on the network, each application must be assigned a unique Global Unique Identifier (GUID). This is what we refer to as the Application ID. The application ID acts as a filter and allows your application to solely discover and connect to other instances of the same application.
+
+You can Generate a new Application ID by pressing the ``Generate Application ID`` button. <br>*Keep in mind that re-generating your Application ID will require you to re-register your license as it is bound to a specific Application ID.*</br>
+
+#### Buckets ####
+This shows you the current state of all the Buckets in the project.
+##### What is a bucket? #####
+- A bucket is a list of Users in the Room. 
+- A User can only be in one bucket at a time. 
+- Network traffic can be regulated separately to separate Buckets by sending data to different people at different rates.
+
+#### Avatar ####
+This menu can be used to automatically spawn Avatars to represent each User in a Room.
+<br> [See an example of how they can be used here](https://github.com/Alteruna/au-trinity-tutorial/wiki/08---Movment-and-Spawning#:~:text=For%20the%20player%20prefab%2C%20follow%20these%20steps.)
