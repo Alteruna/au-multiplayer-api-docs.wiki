@@ -7,7 +7,31 @@ ProcedureParameters is a container of key value pairs supporting all common data
 
 To execute a method on other clients within the room, it must first be registered to Alteruna Multiplayer as a remote procedure. This can be done with the use of the ``RegisterRemoteProcedure`` method on the Multiplayer component which couples a name to any method. The only requirement is that the method accepts a ProcedureParameters parameter, a ushort reflecting the client Identifier of the caller and unique numeric call identifier. 
 
-<images>
+Remote Procedures are usually registered in the ``Start()`` function, here's an example:
+
+```csharp
+void MyProcedureFunction(ushort fromUser, ProcedureParameters parameters, uint callId)
+{
+   ... do things ...
+}
+
+void Start()
+{
+   Multiplayer.RegisterRemoteProcedure("MyProcedureName", MyProcedureFunction);
+}
+```
+
+After it has been registered on all clients, the Procedure can be called by a User on any other Users client.
+
+```csharp
+void CallMyProcedure()
+{
+   ProcedureParameters parameters = new ProcedureParameters();
+   parameters.Set("value", 16.0f);
+   Multiplayer.InvokeRemoteProcedure("MyProcedureName", parameters, targetUser.Index);
+}
+
+```
 
 After it has been registered it can be invoked by using the ``InvokeRemoteProcedure`` method on the Multiplayer component by its registered name. 
 
