@@ -9,4 +9,4 @@ Access the Assets’ top menu and select Import Package followed by Custom Packa
 ![image](https://user-images.githubusercontent.com/90312525/172614281-e18858bc-0369-4be9-b95b-f84bd5bfcaa6.png)
 
 Navigate to the path where you downloaded the Alteruna Multiplayer Unity package in the file explorer and select the package and press Open.
-![image](https://user-images.githubusercontent.com/90312525/172616072-bbebf6d2-511c-4bfa-88e4-b9eda5672fa4.png)
+ <!-- insert image here -->
