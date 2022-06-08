@@ -8,7 +8,7 @@ The component looks like this:
 <br><sub>Figure 2.1</sub>
 
 ## What do all these things mean? ##
-#### Application ID ####
+### Application ID ###
 In order for applications to discover and exchange application state with other running instances on the network, each application must be assigned a unique Global Unique Identifier (GUID). This is what we refer to as the Application ID. The application ID acts as a filter and allows your application to solely discover and connect to other instances of the same application.
 
 You can Generate a new Application ID by pressing the ``Generate Application ID`` button. <br>*Keep in mind that re-generating your Application ID will require you to re-register your license as it is bound to a specific Application ID.*</br>
