@@ -21,4 +21,4 @@ This shows you the current state of all the Buckets in the project.
 
 #### Avatar ####
 This menu can be used to automatically spawn Avatars to represent each User in a Room.
-<br> [See an example of how they can be used here](https://github.com/Alteruna/au-trinity-tutorial/wiki/08---Movment-and-Spawning#:~:text=For%20the%20player%20prefab%2C%20follow%20these%20steps.)
+<br> [See an example of how they can be used here](08---Movment-and-Spawning)
