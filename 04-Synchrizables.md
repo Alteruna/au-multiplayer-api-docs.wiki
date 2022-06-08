@@ -10,6 +10,50 @@ You can inspect the assigned UniqueID in the inspector window for all objects th
 ## How do I build my own Synchronizable? ##
 Alteruna Multiplayer supports synchronization of virtually any data type or user-defined class as long as they can be serialized as a stream of bytes. Alteruna Multiplayer provides a framework for reading and writing the most common primitive data types in C#. It does support sending a series of bytes which open up for more complex data types to be synchronized as well.
 
+Here is a detailed example of a Synchronizable.
+
+````csharp
+public class ExampleSynchronizable : Synchronizable
+{
+    // Data to be synchronized with other players in our playroom.
+    public float SynchronizedFloat = 3.0f;
+
+    // Used to store the previous version of our data so that we know when it has changed.
+    private float _oldSynchronizedFloat;
+
+    public override void DisassembleData(Reader reader, byte LOD)
+    {
+        // Set our data to the updated value we have recieved from another player.
+        SynchronizedFloat = reader.ReadFloat();
+
+        // Save the new data as our old data, otherwise we will immediatly think it changed again.
+        _oldSynchronizedFloat = SynchronizedFloat;
+    }
+
+    public override void AssembleData(Writer writer, byte LOD)
+    {
+        // Write our data so that it can be sent to the other players in our playroom.
+        writer.Write(SynchronizedFloat);
+    }
+
+    private void Update()
+    {
+        // If the value of our float has changed, sync it with the other players in our playroom.
+        if (SynchronizedFloat != _oldSynchronizedFloat)
+        {
+            // Store the updated value
+            _oldSynchronizedFloat = SynchronizedFloat;
+
+            // Tell Trinity that we want to commit our data.
+            Commit();
+        }
+
+        // Update the Synchronizable
+        base.SyncUpdate();
+    }
+}
+````
+
 Code snippet.1 shows an example of a custom Synchronizable that is included in the Unity package.
 
 
