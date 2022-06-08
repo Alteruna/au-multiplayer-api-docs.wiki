@@ -55,4 +55,30 @@ public class ExampleSynchronizable : Synchronizable
 ````
 <sub>Code snippet.1 shows an example of a custom Synchronizable that is included in the Unity package.</sub>
 
+The ExampleSynchronizable has a floating point variable that it wishes to synchronize between users.
 
+The first step is to inherit from Alteruna.Synchronizable. The Synchronizable base class enables developers to rapidly implement custom synchronization of any data type.
+
+In the code example, the Update() method is used to regularly check for changes of the component’s state. If a change is detected, the Commit() method should be invoked to inform the Alteruna Multiplayer framework to synchronize the data over the network to other users. In the example (Code snippet 1), this occurs when the floating point variable’s value has changed.
+
+Requesting a component to be synchronized using the Commit() method, will notify the framework that the component's data should be sent, in its new state, to the other users.
+
+The Alteruna Multiplayer framework updates all of its synchronizable components in regular intervals. If a component has invoked the Commit() method the framework will request the component to assemble its data by invoking the overridden AssembleData() method. 
+In AssembleData() the component must write all parts of its state to the supplied Writer instance. 
+
+In the same fashion, the framework will invoke the overridden DisassembleData() when it receives an updated state for a given component on the network. Differently from AssembleData(), the framework will supply a Reader instance that may be used to read all parts of the component’s state.
+
+*NOTE: Both the Reader and the Writer class have methods for reading/writing most common data types from the network stream.*
+
+## Modifying synchronized attributes ## 
+Synchronizing components over the network may result in conflicts when multiple users attempt to either modify and/or access the data belonging to a single object. Alteruna Multiplayer provides an API for synchronizing access and acquiring exclusive ownership to synchronizables.
+Alteruna Multiplayer ensures that only one user can have ownership at a time, and an ownership can be acquired for any period of time.
+The concept of acquired ownership is there to support developers with atomic access but does not in itself protect access to any attributes of the synchronizable. The developer needs to acquire, modify and later release the ownership of a synchronizable and ensure that modifications are encapsulated within a check for ownership.
+
+<IMAGE>
+
+Code snippet 2 shows a basic example of requesting ownership at start, update the position of the object and immediately release the ownership.
+
+Taking ownership can be performed in two ways, either trying to take ownership at once, or waiting for an infinite amount of time until other requesters have given up their ownership and taking it as soon as it becomes available.
+
+Please note that using the ownership API is not mandatory, it is solely up to the application developer to decide if and when it is needed in order to protect access to the synchronizable’s attributes. 	
