@@ -1,4 +1,3 @@
-## Activate Your Installation ##
 
 ### Generate Application ID ###
 
