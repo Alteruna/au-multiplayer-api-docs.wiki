@@ -30,7 +30,6 @@ void CallMyProcedure()
    parameters.Set("value", 16.0f);
    Multiplayer.InvokeRemoteProcedure("MyProcedureName", parameters, targetUser.Index);
 }
-
 ```
 
 After it has been registered it can be invoked by using the ``InvokeRemoteProcedure`` method on the Multiplayer component by its registered name. 
