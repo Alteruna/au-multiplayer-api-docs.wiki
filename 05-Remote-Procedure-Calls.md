@@ -1,6 +1,7 @@
 ## What are Remote Procedure Calls? ##
 Remote Procedure Calls within Alteruna Multiplayer allow you to register and execute functions on other clients within the same room. These functions can be executed on a specific client, or any number of clients within the room.
-How do I use RPCs?
+
+## How do I use RPCs? ##
 To execute a procedure on other clients in the room, it must first be registered on the clients. When registering a procedure a method will be attached to the given name of the procedure, after which other clients within the same room can execute it by name. To supply the method to be executed on other clients with parameters, a ProcedureParameters object can be given when invoking the procedure.
 ProcedureParameters is a container of key value pairs supporting all common data types allowing for passing parameters to procedure calls.
 
