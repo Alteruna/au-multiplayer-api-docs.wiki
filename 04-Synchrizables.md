@@ -53,7 +53,6 @@ public class ExampleSynchronizable : Synchronizable
     }
 }
 ````
-
-Code snippet.1 shows an example of a custom Synchronizable that is included in the Unity package.
+<br><sub>Code snippet.1 shows an example of a custom Synchronizable that is included in the Unity package.</sub>
 
 
