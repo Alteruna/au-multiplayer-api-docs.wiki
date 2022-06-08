@@ -19,9 +19,14 @@ Each parameter must be given a name and a value that are assigned in the calling
 
 The data types currently supported by Alteruna Multiplayer for a procedure parameters are the following,
 
-* Integer, 32 bit (signed / unsigned)
-* Short, 16 bit (signed / unsigned)
-* Byte, 8 bit  (signed / unsigned)
-* Byte array of arbitrary length
+* bool
+* int
+* uint
+* short
+* ushort
+* string
+* byte
+* byte array
+
 
 Parameters are assigned using the .Set methods and read using the .Get methods on the ProcedureParameters instance.
