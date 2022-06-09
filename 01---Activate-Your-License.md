@@ -6,7 +6,7 @@ To generate a GUID for the application, use the â€œGenerate New Application IDâ€
 
 **Important**: When developing the application, ensure that all people working on the project have the same Application ID on their Multiplayer Component.
 
-![image](https://user-images.githubusercontent.com/62545992/172615971-d24f829a-9f74-479b-83a8-787112e58d39.png)
+![image](https://user-images.githubusercontent.com/90312525/172847189-d92fc3ef-0d45-411b-b818-f1ed55f39c1d.png)
 <br><sub>Figure 1.1</sub></br>
 
 ### Register Your License Key ###
