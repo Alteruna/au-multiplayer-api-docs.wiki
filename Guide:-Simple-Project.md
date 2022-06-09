@@ -29,18 +29,28 @@ public class AvatarController : MonoBehaviour
 {
 	public float Speed = 10.0f;
 	public float RotationSpeed = 180.0f;
+        
+        private Alteruna.Avatar _avatar;
+        void Start()
+	{
+                // Get avatar component
+                _avatar = GetComponent<Alteruna.Avatar>();
+        }
 
 	void Update()
 	{
-		// Get the horizontal and vertical axis.
-		float _translation = Input.GetAxis("Vertical") * Speed;
-		float _rotation = -Input.GetAxis("Horizontal") * RotationSpeed;
+                if (_avatar.IsMe)
+                {
+    		        // Get the horizontal and vertical axis.
+		        float _translation = Input.GetAxis("Vertical") * Speed;
+		        float _rotation = -Input.GetAxis("Horizontal") * RotationSpeed;
 
-		_translation *= Time.deltaTime;
-		_rotation *= Time.deltaTime;
+		        _translation *= Time.deltaTime;
+		        _rotation *= Time.deltaTime;
 
-		transform.Translate(0, _translation, 0, Space.Self);
-		transform.Rotate(0, 0, _rotation);
+		        transform.Translate(0, _translation, 0, Space.Self);
+		        transform.Rotate(0, 0, _rotation);
+                }
 	}
 }
 ```
