@@ -4,6 +4,7 @@ All source code is available.
 ## Setup
 Information such as links and license agreements is available on the Alteruna discord server.
 
+Follow the steps in [00](https://github.com/Alteruna/au-multiplayer-docs/wiki/00-Get-Alteruna-Multiplayer) and [01](https://github.com/Alteruna/au-multiplayer-docs/wiki/01---Activate-Your-License)
 1. Create a new Unity project (Unity 2020.3 or later).
 2. Import `AlterunaTrinityCloudPilot.unitypackage` by pressing `Assets` -> `Import Package` -> `Custom Package...`,<br>find and open the file, and then chose import.
 
