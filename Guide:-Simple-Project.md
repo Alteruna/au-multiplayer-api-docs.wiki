@@ -14,4 +14,4 @@ Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [
 ### Create AvatarController script
 Handles Input (only affect avatar in isMe) and decorate cube (green if isMe)
 ### Save as prefab
-### Attach to spawn/avatar list in Multiplayer component
+## Attach to spawn/avatar list in Multiplayer component
