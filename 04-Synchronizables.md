@@ -75,7 +75,7 @@ Synchronizing components over the network may result in conflicts when multiple 
 Alteruna Multiplayer ensures that only one user can have ownership at a time, and an ownership can be acquired for any period of time.
 The concept of acquired ownership is there to support developers with atomic access but does not in itself protect access to any attributes of the synchronizable. The developer needs to acquire, modify and later release the ownership of a synchronizable and ensure that modifications are encapsulated within a check for ownership.
 
-![image](https://user-images.githubusercontent.com/62545992/172625629-a4bca915-935b-45df-bf3b-668d9392254e.png)<br><sub>Code snippet 2 shows a basic example of requesting ownership at start, update the position of the object and immediately release the ownership.<sub>
+![image](https://user-images.githubusercontent.com/62545992/172625629-a4bca915-935b-45df-bf3b-668d9392254e.png)<br><sub>Code snippet. 2 shows a basic example of requesting ownership at start, update the position of the object and immediately release the ownership.<sub>
 
 Taking ownership can be performed in two ways, either trying to take ownership at once, or waiting for an infinite amount of time until other requesters have given up their ownership and taking it as soon as it becomes available.
 
