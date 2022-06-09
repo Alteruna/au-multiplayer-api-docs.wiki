@@ -70,6 +70,7 @@ Once we have a player prefab, we can hook it up to the Multiplayer Component to 
 
 First, check the box in the ``Avatar`` settings on the Multiplayer Component named ``Automatically Spawn Avatar``, this will open up more options.
 We can put our Player prefab that we made earlier in the ``Avatar Prefab to spawn`` property, and any other object from the scene in the ``AvatarSpawnLocation`` property.
+
 ![image](https://user-images.githubusercontent.com/90312525/172854336-7f250553-bca2-46d7-a987-5f8a71b9c879.png)
 
 Now, when we or someone else joins a Room, an instance of the Player prefab will be spawned and only accept input from the User it represents!
