@@ -74,3 +74,12 @@ We can put our Player prefab that we made earlier in the ``Avatar Prefab to spaw
 ![image](https://user-images.githubusercontent.com/90312525/172854336-7f250553-bca2-46d7-a987-5f8a71b9c879.png)
 
 Now, when we or someone else joins a Room, an instance of the Player prefab will be spawned and only accept input from the User it represents!
+
+## Test it
+To test that our game works, add the ``RoomMenu`` prefab into your scene so that we can join a room easily. The prefab is located in ``Trinity > Prefabs > RoomMenu``
+
+Then, build and run the game. Now, if you start the game and join the same Room on 2 instances of the game, you should see 2 of our Player objects but only be able to control the green one!
+
+It should look something like this:
+
+<img src="https://user-images.githubusercontent.com/90312525/172858371-3dc9da53-f783-4e8b-b9fe-e979a276db97.gif" width="300"/>
