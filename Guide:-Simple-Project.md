@@ -6,7 +6,7 @@ Information such as links and license agreements is available on the Alteruna di
 
 Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [Get Alteruna Multiplayer](https://github.com/Alteruna/au-multiplayer-docs/wiki/00-Get-Alteruna-Multiplayer) and [Activate Your License](https://github.com/Alteruna/au-multiplayer-docs/wiki/01---Activate-Your-License).
 
-### Setup the Multiplayer Component
+## Setup the Multiplayer Component
 - Create an empty GameObject in the scene.
 
 ![image](https://user-images.githubusercontent.com/90312525/172847475-daf52837-d22b-4bde-8451-d379ef354d47.png)
@@ -18,11 +18,11 @@ Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [
 
 
 
-### Create Player Avatar
-#### Add cube mesh 
-#### Add avatar component
-#### Add transform synchronizables
-#### Create AvatarController script
+## Create Player Avatar
+### Add cube mesh 
+### Add avatar component
+### Add transform synchronizables
+### Create AvatarController script
 
 ```cs
 public class AvatarController : MonoBehaviour
@@ -63,5 +63,5 @@ public class AvatarController : MonoBehaviour
 ```
 
 Handles Input (only affect avatar in isMe) and decorate cube (green if isMe)
-#### Save as prefab
-### Attach to spawn/avatar list in Multiplayer component
+### Save as prefab
+## Attach to spawn/avatar list in Multiplayer component
