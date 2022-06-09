@@ -1,4 +1,4 @@
-In this part, we are going to be make a simple example in order to understand spawning of players, and transform synchronization. 
+In this part, we are going to make a simple example in order to understand spawning of players, controller their position and synchronize their transforms. 
 All source code is available.
 
 ## Setup
