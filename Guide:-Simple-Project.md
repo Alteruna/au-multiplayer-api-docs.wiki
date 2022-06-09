@@ -31,6 +31,7 @@ public class AvatarController : MonoBehaviour
 	public float RotationSpeed = 180.0f;
         
         private Alteruna.Avatar _avatar;
+
         void Start()
 	{
                 // Get avatar component
