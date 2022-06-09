@@ -31,11 +31,13 @@ public class AvatarController : MonoBehaviour
 	public float RotationSpeed = 180.0f;
         
         private Alteruna.Avatar _avatar;
+        private SpriteRenderer _renderer;
 
         void Start()
 	{
                 // Get avatar component
                 _avatar = GetComponent<Alteruna.Avatar>();
+                _renderer = GetComponent<SpriteRenderer>();
         }
 
 	void Update()
@@ -43,6 +45,9 @@ public class AvatarController : MonoBehaviour
                 // Only let input affect avatar if belongs to me
                 if (_avatar.IsMe)
                 {
+                        // In this example, we set the color every frame for clarity
+                        _renderer.color = Color.green;
+
     		        // Get the horizontal and vertical axis.
 		        float _translation = Input.GetAxis("Vertical") * Speed;
 		        float _rotation = -Input.GetAxis("Horizontal") * RotationSpeed;
