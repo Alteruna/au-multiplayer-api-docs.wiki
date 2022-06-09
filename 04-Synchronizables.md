@@ -59,14 +59,14 @@ The ExampleSynchronizable has a floating point variable that it wishes to synchr
 
 The first step is to inherit from Alteruna.Synchronizable. The Synchronizable base class enables developers to rapidly implement custom synchronization of any data type.
 
-In the code example, the Update() method is used to regularly check for changes of the component’s state. If a change is detected, the Commit() method should be invoked to inform the Alteruna Multiplayer framework to synchronize the data over the network to other users. In the example (Code snippet 1), this occurs when the floating point variable’s value has changed.
+In the code example, the ``Update()`` method is used to regularly check for changes of the component’s state. If a change is detected, the ``Commit()`` method should be invoked to inform the Alteruna Multiplayer framework to synchronize the data over the network to other users. In the example (Code snippet 1), this occurs when the floating point variable’s value has changed.
 
-Requesting a component to be synchronized using the Commit() method, will notify the framework that the component's data should be sent, in its new state, to the other users.
+Requesting a component to be synchronized using the ``Commit()`` method, will notify the framework that the component's data should be sent, in its new state, to the other users.
 
-The Alteruna Multiplayer framework updates all of its synchronizable components in regular intervals. If a component has invoked the Commit() method the framework will request the component to assemble its data by invoking the overridden AssembleData() method. 
-In AssembleData() the component must write all parts of its state to the supplied Writer instance. 
+The Alteruna Multiplayer framework updates all of its synchronizable components in regular intervals. If a component has invoked the Commit() method the framework will request the component to assemble its data by invoking the overridden ``AssembleData()`` method. 
+In ``AssembleData()`` the component must write all parts of its state to the supplied Writer instance. 
 
-In the same fashion, the framework will invoke the overridden DisassembleData() when it receives an updated state for a given component on the network. Differently from AssembleData(), the framework will supply a Reader instance that may be used to read all parts of the component’s state.
+In the same fashion, the framework will invoke the overridden ``DisassembleData()`` when it receives an updated state for a given component on the network. Differently from ``AssembleData()``, the framework will supply a Reader instance that may be used to read all parts of the component’s state.
 
 *NOTE: Both the Reader and the Writer class have methods for reading/writing most common data types from the network stream.*
 
