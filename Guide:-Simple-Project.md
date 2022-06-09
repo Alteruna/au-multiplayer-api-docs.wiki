@@ -9,5 +9,5 @@ Create a new Unity project (Unity 2020.3 or later) and follow the guides [Get Al
 1. Add Multiplayer Component
 2. Create Player prefabs (Add avatar component, Mark mesh as green if avatar isMe)
 3. Add transform synchronizables
-4. Handle Input (only affect avatar in isMe)
+4. Add Controller Component, Handle Input (only affect avatar in isMe)
 5. Attach to spawn/avatar list in Multiplayer component
