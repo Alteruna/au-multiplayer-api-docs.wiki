@@ -6,12 +6,23 @@ Information such as links and license agreements is available on the Alteruna di
 
 Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [Get Alteruna Multiplayer](https://github.com/Alteruna/au-multiplayer-docs/wiki/00-Get-Alteruna-Multiplayer) and [Activate Your License](https://github.com/Alteruna/au-multiplayer-docs/wiki/01---Activate-Your-License).
 
-## Add Multiplayer Component
-## Create Player Avatar
-### Add cube mesh 
-### Add avatar component
-### Add transform synchronizables
-### Create AvatarController script
+### Setup the Multiplayer Component
+- Create an empty GameObject in the scene.
+
+![image](https://user-images.githubusercontent.com/90312525/172847475-daf52837-d22b-4bde-8451-d379ef354d47.png)
+
+- Add the ``Multiplayer Component`` to the object.
+
+<img src="https://user-images.githubusercontent.com/90312525/172847506-2e353399-6a1c-41a3-b80e-daf130b96891.png" width="300"/>
+<img src="https://user-images.githubusercontent.com/90312525/172847744-13d3d1e6-a186-45bf-b58a-675a4eb75050.png" width="300"/>
+
+
+
+### Create Player Avatar
+#### Add cube mesh 
+#### Add avatar component
+#### Add transform synchronizables
+#### Create AvatarController script
 Handles Input (only affect avatar in isMe) and decorate cube (green if isMe)
-### Save as prefab
-## Attach to spawn/avatar list in Multiplayer component
+#### Save as prefab
+### Attach to spawn/avatar list in Multiplayer component
