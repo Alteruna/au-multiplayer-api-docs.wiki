@@ -1,4 +1,4 @@
-In this part, we are going to be hosting a game, spawn in players, and allow them to move around freely. 
+In this part, we are going to be make a simple example in order to understand spawning of players, and transform synchronization. 
 All source code is available.
 
 ## Setup
