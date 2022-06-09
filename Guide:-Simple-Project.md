@@ -16,16 +16,16 @@ Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [
 <img src="https://user-images.githubusercontent.com/90312525/172847506-2e353399-6a1c-41a3-b80e-daf130b96891.png" width="300"/>
 <img src="https://user-images.githubusercontent.com/90312525/172847744-13d3d1e6-a186-45bf-b58a-675a4eb75050.png" width="300"/>
 
-
-
 ## Create Player Avatar
-### Add cube mesh 
-### Add avatar component
-### Add transform synchronizables
-### Create AvatarController script
+- Create an object to represent the player. In this example we will make a ``2D Object > Sprites > Square``.
+- Add an ``Avatar`` component.
+- Add a ``TransformSynchronizable``.
+
+To control the Player, we need to create a controller component for it and then add it to our Player object.
+In this example we will make a simple version of a player controller which looks like this:
 
 ```cs
-public class AvatarController : MonoBehaviour
+public class PlayerController : MonoBehaviour
 {
     public float Speed = 10.0f;
     public float RotationSpeed = 180.0f;
@@ -63,5 +63,13 @@ public class AvatarController : MonoBehaviour
 ```
 
 Handles Input (only affect avatar in isMe) and decorate cube (green if isMe)
-### Save as prefab
-## Attach to spawn/avatar list in Multiplayer component
+
+## Spawn Player Avatar when joining a Room
+To use our newly created Player object in our game, we must first save it as a prefab.
+Once we have a player prefab, we can hook it up to the Multiplayer Component to be automatically spawned when we or someone else joins the Room.
+
+First, check the box in the ``Avatar`` settings on the Multiplayer Component named ``Automatically Spawn Avatar``, this will open up more options.
+We can put our Player prefab that we made earlier in the ``Avatar Prefab to spawn`` property, and any other object from the scene in the ``AvatarSpawnLocation`` property.
+![image](https://user-images.githubusercontent.com/90312525/172854336-7f250553-bca2-46d7-a987-5f8a71b9c879.png)
+
+Now, when we or someone else joins a Room, an instance of the Player prefab will be spawned and only accept input from the User it represents!
