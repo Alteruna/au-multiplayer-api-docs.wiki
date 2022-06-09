@@ -19,7 +19,7 @@ Create a new 2D project in Unity (Unity 2020.3 or later) and follow the guides [
 ## Create Player Avatar
 - Create an object to represent the player. In this example we will make a ``2D Object > Sprites > Square``.
 - Add an ``Avatar`` component.
-- Add a ``TransformSynchronizable``.
+- Add a ``TransformSynchronizable`` component.
 
 To control the Player, we need to create a controller component for it and then add it to our Player object.
 In this example we will make a simple version of a player controller which looks like this:
