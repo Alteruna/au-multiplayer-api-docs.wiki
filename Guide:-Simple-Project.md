@@ -40,6 +40,7 @@ public class AvatarController : MonoBehaviour
 
 	void Update()
 	{
+                // Only let input affect avatar if belongs to me
                 if (_avatar.IsMe)
                 {
     		        // Get the horizontal and vertical axis.
