@@ -1,7 +1,7 @@
 ## Get the package ##
 
 ### Download the unity package ###
-Download Alteruna Multiplayer Unity package from the following link, [AlterunaMultiplayerClosedBeta.unitypackage](https://drive.google.com/file/d/1tvrTwWXAnOy4iA5L-3LKO4GW9nNw4kDe/view?usp=sharing). The terms and conditions of using Alteruna Multiplayer are supplied in the package as a document, license.txt.
+Download Alteruna Multiplayer Unity package from the following link, [\<To Be Added\>](). The terms and conditions of using Alteruna Multiplayer are supplied in the package as a document, license.txt.
 
 ### Import the package into Unity ###
 When the package has been downloaded, you will have to import the package into your Unity project.
