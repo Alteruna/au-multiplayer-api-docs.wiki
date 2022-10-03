@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td><a href="P_Alteruna_Synchronizable_HasOwnership">HasOwnership</a></td>
-<td> </td></tr>
+<td>Describes whether we have ownership of this Synchronizable.</td></tr>
 </table>
 
 ## See Also

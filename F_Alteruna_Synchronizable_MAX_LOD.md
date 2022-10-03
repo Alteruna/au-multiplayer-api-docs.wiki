@@ -1,6 +1,8 @@
 # MAX_LOD Field
 
 
+The highest NetLOD value a Synchronizable can have.
+
 
 
 ## Definition

@@ -1,6 +1,8 @@
 # HasOwnership Property
 
 
+Describes whether we have ownership of this Synchronizable.
+
 
 
 ## Definition

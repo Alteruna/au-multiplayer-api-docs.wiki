@@ -22,7 +22,7 @@
 <td>A list containing all of the existing Buckets in the application.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_Connected">Connected</a></td>
-<td> </td></tr>
+<td>Event invoked after successfully connecting to a server.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_Disconnected">Disconnected</a></td>
 <td>Event invoked after disconnecting from a server.</td></tr>
@@ -61,10 +61,10 @@
 <td>Event invoked when a Synchronizable recieves data from another User.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_PacketSent">PacketSent</a></td>
-<td> </td></tr>
+<td>Event invoked when a Synchronizable sends its data.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_RoomJoined">RoomJoined</a></td>
-<td> </td></tr>
+<td>Event invoked after successfully joining a Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_RoomLeft">RoomLeft</a></td>
 <td>Event invoked after successfully leaving a room.</td></tr>

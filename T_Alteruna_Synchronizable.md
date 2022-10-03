@@ -24,7 +24,7 @@ public abstract class Synchronizable : CommunicationBridge
 <table>
 <tr>
 <td><a href="P_Alteruna_Synchronizable_HasOwnership">HasOwnership</a></td>
-<td> </td></tr>
+<td>Describes whether we have ownership of this Synchronizable.</td></tr>
 </table>
 
 ## Methods
@@ -41,15 +41,6 @@ public abstract class Synchronizable : CommunicationBridge
 <tr>
 <td><a href="M_Alteruna_Synchronizable_GetUID">GetUID</a></td>
 <td>Get the UniqueID of this <code>Synchronizable</code></td></tr>
-<tr>
-<td><a href="M_Alteruna_Synchronizable_LockAquired">LockAquired</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Synchronizable_LockDenied">LockDenied</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Synchronizable_OverrideSynchronizableManager">OverrideSynchronizableManager</a></td>
-<td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Synchronizable_OverrideUID">OverrideUID</a></td>
 <td>Override this <code>Synchronizables</code> current unique ID with a new Guid.</td></tr>
@@ -74,10 +65,10 @@ public abstract class Synchronizable : CommunicationBridge
 <table>
 <tr>
 <td><a href="F_Alteruna_Synchronizable_BucketBehaviors">BucketBehaviors</a></td>
-<td> </td></tr>
+<td>A list of Bucket Behaviors describing how this Synchronizable is syncrhonized depending on which Bucket it is being sent to.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Synchronizable_MAX_LOD">MAX_LOD</a></td>
-<td> </td></tr>
+<td>The highest NetLOD value a Synchronizable can have.</td></tr>
 </table>
 
 ## See Also

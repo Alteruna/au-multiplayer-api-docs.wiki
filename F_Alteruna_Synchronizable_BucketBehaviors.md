@@ -1,6 +1,8 @@
 # BucketBehaviors Field
 
 
+A list of Bucket Behaviors describing how this Synchronizable is syncrhonized depending on which Bucket it is being sent to.
+
 
 
 ## Definition

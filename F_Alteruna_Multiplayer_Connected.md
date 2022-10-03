@@ -1,6 +1,8 @@
 # Connected Field
 
 
+Event invoked after successfully connecting to a server.
+
 
 
 ## Definition

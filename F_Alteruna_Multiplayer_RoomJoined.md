@@ -1,6 +1,8 @@
 # RoomJoined Field
 
 
+Event invoked after successfully joining a Room.
+
 
 
 ## Definition

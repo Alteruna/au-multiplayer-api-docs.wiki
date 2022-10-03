@@ -18,15 +18,6 @@
 <td><a href="M_Alteruna_Synchronizable_GetUID">GetUID</a></td>
 <td>Get the UniqueID of this <code>Synchronizable</code></td></tr>
 <tr>
-<td><a href="M_Alteruna_Synchronizable_LockAquired">LockAquired</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Synchronizable_LockDenied">LockDenied</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Synchronizable_OverrideSynchronizableManager">OverrideSynchronizableManager</a></td>
-<td> </td></tr>
-<tr>
 <td><a href="M_Alteruna_Synchronizable_OverrideUID">OverrideUID</a></td>
 <td>Override this <code>Synchronizables</code> current unique ID with a new Guid.</td></tr>
 <tr>

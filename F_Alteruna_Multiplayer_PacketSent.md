@@ -1,6 +1,8 @@
 # PacketSent Field
 
 
+Event invoked when a Synchronizable sends its data.
+
 
 
 ## Definition
