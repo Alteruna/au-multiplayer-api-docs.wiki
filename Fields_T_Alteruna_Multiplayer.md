@@ -7,19 +7,19 @@
 <table>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_ApplicationID">ApplicationID</a></td>
-<td> </td></tr>
+<td>The Application ID of this application.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_AvatarPrefab">AvatarPrefab</a></td>
-<td> </td></tr>
+<td>The prefab to spawn as an Avatar if SpawnAvatarOnJoin is true.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_AvatarSpawnLocation">AvatarSpawnLocation</a></td>
-<td> </td></tr>
+<td>The location at which to spawn Avatars.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_AvatarSpawnLocations">AvatarSpawnLocations</a></td>
-<td> </td></tr>
+<td>An indexed list of the locations at which to spawn Avatars.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_Buckets">Buckets</a></td>
-<td> </td></tr>
+<td>A list containing all of the existing Buckets in the application.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_Connected">Connected</a></td>
 <td> </td></tr>
@@ -29,9 +29,6 @@
 <tr>
 <td><a href="F_Alteruna_Multiplayer_ForceSynced">ForceSynced</a></td>
 <td>Event invoked when a Synchronizable is synced forcefully.</td></tr>
-<tr>
-<td><a href="F_Alteruna_Multiplayer_LicenseRegistered">LicenseRegistered</a></td>
-<td> </td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_LockAquired">LockAquired</a></td>
 <td>Event invoked when a Synchronizable successfully recieves ownership.</td></tr>
@@ -46,7 +43,7 @@
 <td>Event invoked when a Synchronizable releases its ownership.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_LogLevel">LogLevel</a></td>
-<td> </td></tr>
+<td>The lowest level of logs to print to the console.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_MaxPlayers">MaxPlayers</a></td>
 <td>The maximum amount of players allowed in a single Room.</td></tr>
@@ -76,10 +73,10 @@
 <td>Event invoked after the AvailableRooms list is updated by the server.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_SpawnAvatarOnJoin">SpawnAvatarOnJoin</a></td>
-<td> </td></tr>
+<td>Whether an Avatar should be spawned when joining a Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_SpawnAvatarPerIndex">SpawnAvatarPerIndex</a></td>
-<td> </td></tr>
+<td>Weather Avatars should be spawned in different locations based on their index in the Room.</td></tr>
 </table>
 
 ## See Also

@@ -87,9 +87,6 @@
 <td><a href="M_Alteruna_Multiplayer_RefreshRoomList">RefreshRoomList</a></td>
 <td>Refresh the AvailableRooms list containing the currently available Rooms on the server.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_RegisterLicense">RegisterLicense</a></td>
-<td> </td></tr>
-<tr>
 <td><a href="M_Alteruna_Multiplayer_RegisterRemoteProcedure">RegisterRemoteProcedure</a></td>
 <td>Register a Remote Procedure.</td></tr>
 <tr>
