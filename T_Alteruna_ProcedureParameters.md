@@ -1,6 +1,8 @@
 # ProcedureParameters Class
 
 
+Parameters containing data to be sent together with Remote Procedure Calls.
+
 
 
 ## Definition

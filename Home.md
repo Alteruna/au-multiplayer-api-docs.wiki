@@ -63,7 +63,7 @@ public class SyncedPlayerMovement : MonoBehaviour
 <td>Class <code>NameGenerator</code> generates names from a random animal and adjective.</td></tr>
 <tr>
 <td><a href="T_Alteruna_ProcedureParameters">ProcedureParameters</a></td>
-<td> </td></tr>
+<td>Parameters containing data to be sent together with Remote Procedure Calls.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Reader">Reader</a></td>
 <td>Class <code>Writer</code> is used to write data to be sent to other Users through a <code>Synchronizable</code>.</td></tr>
