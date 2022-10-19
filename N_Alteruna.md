@@ -56,6 +56,9 @@ public class SyncedPlayerMovement : MonoBehaviour
 ```
 </td></tr>
 <tr>
+<td><a href="T_Alteruna_InterpolationTransformSynchronizable">InterpolationTransformSynchronizable</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="T_Alteruna_Multiplayer">Multiplayer</a></td>
 <td>The component <code>Multiplayer</code> gives access to all functionality and communication for Alteruna Multiplayer.</td></tr>
 <tr>
@@ -142,6 +145,12 @@ public class SyncedPlayerMovement : MonoBehaviour
 
 ## Enumerations
 <table>
+<tr>
+<td><a href="T_Alteruna_InterpolationTransformSynchronizable_InterpolationMethod">InterpolationTransformSynchronizable.InterpolationMethod</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="T_Alteruna_InterpolationTransformSynchronizable_LocalBehaviour">InterpolationTransformSynchronizable.LocalBehaviour</a></td>
+<td> </td></tr>
 <tr>
 <td><a href="T_Alteruna_UserId">UserId</a></td>
 <td> </td></tr>
