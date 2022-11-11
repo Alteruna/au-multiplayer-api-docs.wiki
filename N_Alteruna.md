@@ -108,10 +108,10 @@ public class SyncedPlayerMovement : MonoBehaviour
 <td>Class <code>UnityLog</code> is responsible for logging internal messages and events.</td></tr>
 <tr>
 <td><a href="T_Alteruna_UnityReader">UnityReader</a></td>
-<td>Class <code>UnityReader</code> is used to write Unity types to a <code>IPacketProcessor</code>.</td></tr>
+<td>Class <code>UnityReader</code> is used to write Unity types to a <code>Reader</code>.</td></tr>
 <tr>
 <td><a href="T_Alteruna_UnityWriter">UnityWriter</a></td>
-<td>Class <code>UnityWriter</code> is used to write Unity types to a <code>IPacketProcessor</code>.</td></tr>
+<td>Class <code>UnityWriter</code> is used to write Unity types to a <code>Writer</code>.</td></tr>
 <tr>
 <td><a href="T_Alteruna_User">User</a></td>
 <td> </td></tr>

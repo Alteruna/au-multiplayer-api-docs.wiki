@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
 
 **C#**
 ``` C#
@@ -38,6 +38,12 @@ public class Service
 
 ## Methods
 <table>
+<tr>
+<td><a href="M_Alteruna_Service_JoinMatchmaking">JoinMatchmaking()</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Service_JoinMatchmaking_1">JoinMatchmaking(UInt16)</a></td>
+<td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_JoinOnDemandRoom">JoinOnDemandRoom</a></td>
 <td> </td></tr>

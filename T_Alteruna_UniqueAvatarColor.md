@@ -7,7 +7,7 @@ Change Hue to a unlike color based on avatar index.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
 
 **C#**
 ``` C#
@@ -28,6 +28,9 @@ public class UniqueAvatarColor : MonoBehaviour
 
 ## Fields
 <table>
+<tr>
+<td><a href="F_Alteruna_UniqueAvatarColor_Avatar">Avatar</a></td>
+<td>A reference to a avatar owner object.</td></tr>
 <tr>
 <td><a href="F_Alteruna_UniqueAvatarColor_meshes">meshes</a></td>
 <td>References to mesh renderers to be affected by hue changes.</td></tr>

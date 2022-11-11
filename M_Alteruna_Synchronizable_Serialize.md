@@ -5,12 +5,12 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
 
 **C#**
 ``` C#
 public void Serialize(
-	IPacketProcessor processor,
+	ITransportStreamWriter processor,
 	byte LOD
 )
 ```
@@ -18,7 +18,7 @@ public void Serialize(
 
 
 #### Parameters
-<dl><dt>  IPacketProcessor</dt><dd> </dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a></dt><dd> </dd></dl>
+<dl><dt>  ITransportStreamWriter</dt><dd> </dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a></dt><dd> </dd></dl>
 
 ## See Also
 

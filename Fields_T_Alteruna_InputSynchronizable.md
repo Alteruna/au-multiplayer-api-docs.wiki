@@ -6,6 +6,9 @@
 ## Fields
 <table>
 <tr>
+<td><a href="F_Alteruna_InputSynchronizable_Avatar">Avatar</a></td>
+<td>A reference to a avatar owner object.</td></tr>
+<tr>
 <td><a href="F_Alteruna_InputSynchronizable_OnKeyUpdate">OnKeyUpdate</a></td>
 <td>Event for changes in key inputs. passes <code>KeyCode</code> and state.</td></tr>
 </table>

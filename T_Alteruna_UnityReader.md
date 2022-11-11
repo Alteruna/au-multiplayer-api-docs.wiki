@@ -1,13 +1,13 @@
 # UnityReader Class
 
 
-Class `UnityReader` is used to write Unity types to a `IPacketProcessor`.
+Class `UnityReader` is used to write Unity types to a `Reader`.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
 
 **C#**
 ``` C#

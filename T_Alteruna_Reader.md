@@ -7,7 +7,7 @@ Class `Writer` is used to write data to be sent to other Users through a `Synchr
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
 
 **C#**
 ``` C#
@@ -74,4 +74,4 @@ public class Reader
 
 #### Reference
 <a href="N_Alteruna">Alteruna Namespace</a>  
-IPacketProcessor  
+ITransportStreamReader  

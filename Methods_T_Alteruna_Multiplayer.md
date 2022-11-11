@@ -27,6 +27,12 @@
 <td><a href="M_Alteruna_Multiplayer_InvokeRemoteProcedure_1">InvokeRemoteProcedure(String, UInt16, ProcedureParameters, ISerializable, Reliability, RemoteProcedureReply, RemoteProcedureAck)</a></td>
 <td>Invoke a Remote Procedure Call (RPC).</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_JoinMatchmaking">JoinMatchmaking()</a></td>
+<td>Join a Room through matchmaking.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_JoinMatchmaking_1">JoinMatchmaking(UInt16)</a></td>
+<td>Join a Room through matchmaking using a pin.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_JoinOnDemandRoom">JoinOnDemandRoom</a></td>
 <td>Join a dynamically created Room.</td></tr>
 <tr>
