@@ -8,6 +8,15 @@ Primary namespace for Alteruna Multiplayer
 ## Classes
 <table>
 <tr>
+<td><a href="T_Alteruna_AttributesSync">AttributesSync</a></td>
+<td>Synchronize methods and fields using attributes.</td></tr>
+<tr>
+<td><a href="T_Alteruna_AttributesSync_SynchronizableField">AttributesSync.SynchronizableField</a></td>
+<td>Synchronise target field.</td></tr>
+<tr>
+<td><a href="T_Alteruna_AttributesSync_SynchronizableMethod">AttributesSync.SynchronizableMethod</a></td>
+<td>Synchronise target Method.</td></tr>
+<tr>
 <td><a href="T_Alteruna_Avatar">Avatar</a></td>
 <td><code>Avatar</code> is used to represent a player in a Room.</td></tr>
 <tr>
@@ -18,7 +27,10 @@ Primary namespace for Alteruna Multiplayer
 <td> </td></tr>
 <tr>
 <td><a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a></td>
-<td>Holds reference for active <code>Multiplayer</code> component.</td></tr>
+<td> </td></tr>
+<tr>
+<td><a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a></td>
+<td>Holds references and methods for communications with active <code>Multiplayer</code> and <code>UID</code> components.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Encryption">Encryption</a></td>
 <td> </td></tr>
@@ -90,7 +102,13 @@ public class SyncedPlayerMovement : MonoBehaviour
 <td>Class <code>Spawner</code> defines a component which can instantiate and destrot objects on all clients in the Room simultaneously.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Synchronizable">Synchronizable</a></td>
-<td>Class <code>Synchronizable</code> defines a base contaning data to be synchronized with other clients in the Room.</td></tr>
+<td>Class <code>Synchronizable</code> defines a base containing data to be synchronized with other clients in the Room.</td></tr>
+<tr>
+<td><a href="T_Alteruna_Synchronizable_SynchronizableField">Synchronizable.SynchronizableField</a></td>
+<td>Synchronise target field.</td></tr>
+<tr>
+<td><a href="T_Alteruna_Synchronizable_SynchronizableMethod">Synchronizable.SynchronizableMethod</a></td>
+<td>Synchronise target Method.</td></tr>
 <tr>
 <td><a href="T_Alteruna_TransformSynchronizable">TransformSynchronizable</a></td>
 <td>Class <code>TransformSynchronizable</code> defines a component which synchronizes its gameobjects transform with other clients in the Playroom.</td></tr>
@@ -114,7 +132,7 @@ public class SyncedPlayerMovement : MonoBehaviour
 <td>Class <code>UnityWriter</code> is used to write Unity types to a <code>Writer</code>.</td></tr>
 <tr>
 <td><a href="T_Alteruna_User">User</a></td>
-<td> </td></tr>
+<td>User clas containing index and name.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Writer">Writer</a></td>
 <td>Class <code>Reader</code> is used to read data recieved from another User.</td></tr>

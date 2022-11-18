@@ -7,7 +7,7 @@ Class `Writer` is used to write data to be sent to other Users through a `Synchr
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
 
 **C#**
 ``` C#
@@ -35,6 +35,9 @@ public class Reader
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Reader_ReadInt">ReadInt</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Reader_ReadObject">ReadObject</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Reader_ReadString">ReadString</a></td>

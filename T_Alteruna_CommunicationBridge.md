@@ -1,13 +1,11 @@
 # CommunicationBridge Class
 
 
-Holds reference for active `Multiplayer` component.
-
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
 
 **C#**
 ``` C#
@@ -15,7 +13,7 @@ public class CommunicationBridge : MonoBehaviour
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  CommunicationBridge</td></tr>
-<tr><td><strong>Derived</strong></td><td><a href="T_Alteruna_Avatar">Alteruna.Avatar</a><br /><a href="T_Alteruna_InputSynchronizable">Alteruna.InputSynchronizable</a><br /><a href="T_Alteruna_Spawner">Alteruna.Spawner</a><br /><a href="T_Alteruna_Synchronizable">Alteruna.Synchronizable</a></td></tr>
+<tr><td><strong>Derived</strong></td><td><a href="T_Alteruna_Avatar">Alteruna.Avatar</a><br /><a href="T_Alteruna_CommunicationBridgeUID">Alteruna.CommunicationBridgeUID</a><br /><a href="T_Alteruna_InputSynchronizable">Alteruna.InputSynchronizable</a><br /><a href="T_Alteruna_Spawner">Alteruna.Spawner</a></td></tr>
 </table>
 
 

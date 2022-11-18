@@ -16,7 +16,7 @@
 <td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUser">GetUser</a></td>
-<td> </td></tr>
+<td>Get User by index</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_HasSynchroniable">HasSynchroniable</a></td>
 <td>Whether Alteruna Multiplayer currently has a Synchronizable with the specified UniqueID registered.</td></tr>

@@ -7,7 +7,7 @@ The component `Multiplayer` gives access to all functionality and communication 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
 
 **C#**
 ``` C#
@@ -40,7 +40,7 @@ public class Multiplayer : MonoBehaviour,
 <td>The User representing the local player.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Multiplayer_NetworkStatistics">NetworkStatistics</a></td>
-<td> </td></tr>
+<td>Statistic on network data send and received in Kilobytes unless defined.</td></tr>
 </table>
 
 ## Methods
@@ -56,7 +56,7 @@ public class Multiplayer : MonoBehaviour,
 <td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUser">GetUser</a></td>
-<td> </td></tr>
+<td>Get User by index</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_HasSynchroniable">HasSynchroniable</a></td>
 <td>Whether Alteruna Multiplayer currently has a Synchronizable with the specified UniqueID registered.</td></tr>

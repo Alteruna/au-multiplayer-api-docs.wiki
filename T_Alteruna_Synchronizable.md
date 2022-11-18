@@ -1,31 +1,24 @@
 # Synchronizable Class
 
 
-Class `Synchronizable` defines a base contaning data to be synchronized with other clients in the Room.
+Class `Synchronizable` defines a base containing data to be synchronized with other clients in the Room.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
 
 **C#**
 ``` C#
-public abstract class Synchronizable : CommunicationBridge
+public abstract class Synchronizable : CommunicationBridgeUID
 ```
 
-<table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  Synchronizable</td></tr>
+<table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a>  →  Synchronizable</td></tr>
 <tr><td><strong>Derived</strong></td><td><a href="T_Alteruna_InterpolationTransformSynchronizable">Alteruna.InterpolationTransformSynchronizable</a><br /><a href="T_Alteruna_Rigidbody2DSynchronizable">Alteruna.Rigidbody2DSynchronizable</a><br /><a href="T_Alteruna_RigidbodySynchronizable">Alteruna.RigidbodySynchronizable</a><br /><a href="T_Alteruna_TransformSynchronizable">Alteruna.TransformSynchronizable</a></td></tr>
 </table>
 
 
-
-## Properties
-<table>
-<tr>
-<td><a href="P_Alteruna_Synchronizable_HasOwnership">HasOwnership</a></td>
-<td>Describes whether we have ownership of this Synchronizable.</td></tr>
-</table>
 
 ## Methods
 <table>
@@ -39,8 +32,14 @@ public abstract class Synchronizable : CommunicationBridge
 <td><a href="M_Alteruna_Synchronizable_DisassembleData">DisassembleData</a></td>
 <td>Called by the <code>SynchronizableManager</code> after recieving new data to be synced with this <code>Synchronizable</code>.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Synchronizable_GetUID">GetUID</a></td>
-<td>Get the UniqueID of this <code>Synchronizable</code></td></tr>
+<td><a href="M_Alteruna_Synchronizable_GetMethodAttributeId">GetMethodAttributeId</a></td>
+<td>Get id of method with the <code>SynchronizableMethod</code> attribute by name.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Synchronizable_InvokeRemoteMethod">InvokeRemoteMethod(Int32, Object[])</a></td>
+<td>Invoke a method with the <code>SynchronizableMethod</code> attribute on all users (exclusive) with given parameters.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Synchronizable_InvokeRemoteMethod_1">InvokeRemoteMethod(String, Object[])</a></td>
+<td>Invoke a method with the <code>SynchronizableMethod</code> attribute on all users (exclusive) with given parameters.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Synchronizable_OverrideUID">OverrideUID</a></td>
 <td>Override this <code>Synchronizables</code> current unique ID with a new Guid.</td></tr>

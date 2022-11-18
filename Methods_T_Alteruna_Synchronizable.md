@@ -15,8 +15,14 @@
 <td><a href="M_Alteruna_Synchronizable_DisassembleData">DisassembleData</a></td>
 <td>Called by the <code>SynchronizableManager</code> after recieving new data to be synced with this <code>Synchronizable</code>.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Synchronizable_GetUID">GetUID</a></td>
-<td>Get the UniqueID of this <code>Synchronizable</code></td></tr>
+<td><a href="M_Alteruna_Synchronizable_GetMethodAttributeId">GetMethodAttributeId</a></td>
+<td>Get id of method with the <code>SynchronizableMethod</code> attribute by name.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Synchronizable_InvokeRemoteMethod">InvokeRemoteMethod(Int32, Object[])</a></td>
+<td>Invoke a method with the <code>SynchronizableMethod</code> attribute on all users (exclusive) with given parameters.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Synchronizable_InvokeRemoteMethod_1">InvokeRemoteMethod(String, Object[])</a></td>
+<td>Invoke a method with the <code>SynchronizableMethod</code> attribute on all users (exclusive) with given parameters.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Synchronizable_OverrideUID">OverrideUID</a></td>
 <td>Override this <code>Synchronizables</code> current unique ID with a new Guid.</td></tr>

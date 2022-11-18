@@ -22,7 +22,7 @@
 <td>The User representing the local player.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Multiplayer_NetworkStatistics">NetworkStatistics</a></td>
-<td> </td></tr>
+<td>Statistic on network data send and received in Kilobytes unless defined.</td></tr>
 </table>
 
 ## See Also

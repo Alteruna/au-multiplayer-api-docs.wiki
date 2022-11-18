@@ -21,6 +21,9 @@
 <td><a href="M_Alteruna_Reader_ReadInt">ReadInt</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="M_Alteruna_Reader_ReadObject">ReadObject</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="M_Alteruna_Reader_ReadString">ReadString</a></td>
 <td> </td></tr>
 <tr>

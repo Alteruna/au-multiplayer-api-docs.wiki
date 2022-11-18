@@ -1,11 +1,13 @@
 # User Class
 
 
+User clas containing index and name.
+
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
 
 **C#**
 ``` C#
@@ -21,10 +23,10 @@ public class User
 <table>
 <tr>
 <td><a href="P_Alteruna_User_Index">Index</a></td>
-<td> </td></tr>
+<td>Index of user</td></tr>
 <tr>
 <td><a href="P_Alteruna_User_Name">Name</a></td>
-<td> </td></tr>
+<td>Name of user</td></tr>
 </table>
 
 ## See Also

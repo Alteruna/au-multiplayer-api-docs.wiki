@@ -7,7 +7,7 @@ Get the UniqueID of this `Synchronizable`
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.0.2
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
 
 **C#**
 ``` C#
@@ -24,5 +24,5 @@ The UniqueID attached to this `Synchronizable`
 
 
 #### Reference
-<a href="T_Alteruna_Synchronizable">Synchronizable Class</a>  
+<a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  
