@@ -6,6 +6,9 @@
 ## Methods
 <table>
 <tr>
+<td><a href="M_Alteruna_UniqueAvatarChild_Awake">Awake</a></td>
+<td>Register event and update hew of already possessed.</td></tr>
+<tr>
 <td><a href="M_Alteruna_UniqueAvatarChild_GetAvatarChild">GetAvatarChild</a></td>
 <td>Get current avatar child object.</td></tr>
 <tr>

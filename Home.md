@@ -132,7 +132,7 @@ public class SyncedPlayerMovement : MonoBehaviour
 <td>Class <code>UnityWriter</code> is used to write Unity types to a <code>Writer</code>.</td></tr>
 <tr>
 <td><a href="T_Alteruna_User">User</a></td>
-<td>User clas containing index and name.</td></tr>
+<td>User class containing index and name.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Writer">Writer</a></td>
 <td>Class <code>Reader</code> is used to read data recieved from another User.</td></tr>
@@ -164,12 +164,12 @@ public class SyncedPlayerMovement : MonoBehaviour
 ## Enumerations
 <table>
 <tr>
-<td><a href="T_Alteruna_InterpolationTransformSynchronizable_InterpolationMethod">InterpolationTransformSynchronizable.InterpolationMethod</a></td>
+<td><a href="T_Alteruna_InterpolationTransformSynchronizable_InterpolationMethodType">InterpolationTransformSynchronizable.InterpolationMethodType</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="T_Alteruna_InterpolationTransformSynchronizable_LocalBehaviour">InterpolationTransformSynchronizable.LocalBehaviour</a></td>
+<td><a href="T_Alteruna_InterpolationTransformSynchronizable_LocalBehaviourType">InterpolationTransformSynchronizable.LocalBehaviourType</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="T_Alteruna_UserId">UserId</a></td>
-<td> </td></tr>
+<td>User Indexes to target multiple users.</td></tr>
 </table>

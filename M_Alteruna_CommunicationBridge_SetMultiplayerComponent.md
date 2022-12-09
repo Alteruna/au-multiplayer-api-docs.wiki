@@ -16,11 +16,11 @@ void OnEnable() => SetMultiplayerComponent();
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
-protected void SetMultiplayerComponent(
+protected bool SetMultiplayerComponent(
 	bool force = false
 )
 ```
@@ -29,6 +29,10 @@ protected void SetMultiplayerComponent(
 
 #### Parameters
 <dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>  (Optional)</dt><dd>When set to true, it will ignore the current value of the <code>Multiplayer</code> reference</dd></dl>
+
+#### Return Value
+<a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>  
+True when Multiplayer is not null.
 
 ## See Also
 

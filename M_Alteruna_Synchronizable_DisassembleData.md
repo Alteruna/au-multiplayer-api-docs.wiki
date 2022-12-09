@@ -7,7 +7,7 @@ Called by the `SynchronizableManager` after recieving new data to be synced with
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
@@ -20,7 +20,7 @@ public abstract void DisassembleData(
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_Reader">Reader</a></dt><dd>Contains the recieved data.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a>  (Optional)</dt><dd>Describes at which NetLOD the data was sent.</dd></dl>
+<dl><dt>  <a href="T_Alteruna_Reader">Reader</a></dt><dd>Contains the received data.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a>  (Optional)</dt><dd>Describes at which NetLOD the data was sent.</dd></dl>
 
 ## See Also
 

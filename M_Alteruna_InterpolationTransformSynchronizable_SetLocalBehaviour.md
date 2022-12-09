@@ -2,26 +2,22 @@
 
 
 
-Set local behaviour of interpolation transform synchronizable to local behaviour
-
-
-
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
 public void SetLocalBehaviour(
-	InterpolationTransformSynchronizable.LocalBehaviour behaviour
+	InterpolationTransformSynchronizable.LocalBehaviourType behaviourType
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_InterpolationTransformSynchronizable_LocalBehaviour">InterpolationTransformSynchronizable.LocalBehaviour</a></dt><dd>The local behaviour for the interpolation transform synchronizable</dd></dl>
+<dl><dt>  <a href="T_Alteruna_InterpolationTransformSynchronizable_LocalBehaviourType">InterpolationTransformSynchronizable.LocalBehaviourType</a></dt><dd> </dd></dl>
 
 ## See Also
 

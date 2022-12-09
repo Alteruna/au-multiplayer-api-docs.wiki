@@ -9,19 +9,19 @@ Set interpolation method of interpolation transform synchronizable to interpolat
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
 public void SetInterpolationMethod(
-	InterpolationTransformSynchronizable.InterpolationMethod method
+	InterpolationTransformSynchronizable.InterpolationMethodType method
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_InterpolationTransformSynchronizable_InterpolationMethod">InterpolationTransformSynchronizable.InterpolationMethod</a></dt><dd>The interpolation method for the interpolation transform synchronizable</dd></dl>
+<dl><dt>  <a href="T_Alteruna_InterpolationTransformSynchronizable_InterpolationMethodType">InterpolationTransformSynchronizable.InterpolationMethodType</a></dt><dd>The interpolation method for the interpolation transform synchronizable</dd></dl>
 
 ## See Also
 

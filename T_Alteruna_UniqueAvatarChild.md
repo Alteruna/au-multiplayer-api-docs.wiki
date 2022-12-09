@@ -7,7 +7,7 @@ Instantiate a prefab as a child from a array. If avatar index goes beyond the le
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
@@ -21,6 +21,9 @@ public class UniqueAvatarChild : MonoBehaviour
 
 ## Methods
 <table>
+<tr>
+<td><a href="M_Alteruna_UniqueAvatarChild_Awake">Awake</a></td>
+<td>Register event and update hew of already possessed.</td></tr>
 <tr>
 <td><a href="M_Alteruna_UniqueAvatarChild_GetAvatarChild">GetAvatarChild</a></td>
 <td>Get current avatar child object.</td></tr>

@@ -1,11 +1,13 @@
 # Write(Writer, Quaternion) Method
 
 
+Write a Quaternion to a Writer.
+
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
@@ -18,7 +20,7 @@ public static void Write(
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_Writer">Writer</a></dt><dd> </dd><dt>  Quaternion</dt><dd> </dd></dl>
+<dl><dt>  <a href="T_Alteruna_Writer">Writer</a></dt><dd>Writer</dd><dt>  Quaternion</dt><dd>Value</dd></dl>
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="T_Alteruna_Writer">Writer</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">

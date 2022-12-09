@@ -1,24 +1,26 @@
-# Write(Writer, Vector3) Method
+# Write(Writer, Vector2Int) Method
 
+
+Write a Vector2Int to a Writer.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
 public static void Write(
 	this Writer writer,
-	Vector3 vector
+	Vector2Int vector
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_Writer">Writer</a></dt><dd> </dd><dt>  Vector3</dt><dd> </dd></dl>
+<dl><dt>  <a href="T_Alteruna_Writer">Writer</a></dt><dd>Writer</dd><dt>  Vector2Int</dt><dd>Value</dd></dl>
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="T_Alteruna_Writer">Writer</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">

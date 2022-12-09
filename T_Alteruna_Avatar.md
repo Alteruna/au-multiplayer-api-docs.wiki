@@ -7,7 +7,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
@@ -18,6 +18,16 @@ public class Avatar : CommunicationBridge
 </table>
 
 
+
+## Methods
+<table>
+<tr>
+<td><a href="M_Alteruna_Avatar_Serialize">Serialize</a></td>
+<td>Serializes transform and synchronizables.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Avatar_Unserialize">Unserialize</a></td>
+<td>Unserialize transform and synchronizables.</td></tr>
+</table>
 
 ## Fields
 <table>

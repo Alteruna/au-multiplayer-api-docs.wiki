@@ -1,11 +1,13 @@
 # Serialize Method
 
 
+Serialize Synchronizable.
+
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
@@ -18,7 +20,7 @@ public void Serialize(
 
 
 #### Parameters
-<dl><dt>  ITransportStreamWriter</dt><dd> </dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a></dt><dd> </dd></dl>
+<dl><dt>  ITransportStreamWriter</dt><dd>Writer processor.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a></dt><dd>Defines with what NetLOD to send the data.</dd></dl>
 
 ## See Also
 

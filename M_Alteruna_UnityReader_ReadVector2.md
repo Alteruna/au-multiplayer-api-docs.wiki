@@ -1,11 +1,13 @@
 # ReadVector2 Method
 
 
+Read Vector2 from a Reader.
+
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
@@ -17,9 +19,10 @@ public static Vector2 ReadVector2(
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_Reader">Reader</a></dt><dd> </dd></dl>
+<dl><dt>  <a href="T_Alteruna_Reader">Reader</a></dt><dd>Reader</dd></dl>
 
 #### Return Value
+Vector2  
 Vector2
 
 #### Usage Note

@@ -7,7 +7,7 @@ Class `Writer` is used to write data to be sent to other Users through a `Synchr
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
@@ -54,7 +54,7 @@ public class Reader
 <table>
 <tr>
 <td><a href="M_Alteruna_UnityReader_ReadColor">ReadColor</a></td>
-<td><br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<td>Read Color from a Reader.<br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_Encryption_ReadEncrypted">ReadEncrypted</a></td>
 <td><br />(Defined by <a href="T_Alteruna_Encryption">Encryption</a>)</td></tr>
@@ -63,13 +63,22 @@ public class Reader
 <td><br />(Defined by <a href="T_Alteruna_Encryption">Encryption</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityReader_ReadQuaternion">ReadQuaternion</a></td>
-<td><br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<td>Read Quaternion from a Reader.<br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityReader_ReadVector2">ReadVector2</a></td>
-<td><br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<td>Read Vector2 from a Reader.<br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadVector2Int">ReadVector2Int</a></td>
+<td>Read Vector2Int from a Reader.<br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityReader_ReadVector3">ReadVector3</a></td>
-<td><br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<td>Read Vector3 from a Reader.<br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadVector3Int">ReadVector3Int</a></td>
+<td>Read Vector3Int from a Reader.<br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadVector4">ReadVector4</a></td>
+<td>Read Vector4 from a Reader.<br />(Defined by <a href="T_Alteruna_UnityReader">UnityReader</a>)</td></tr>
 </table>
 
 ## See Also

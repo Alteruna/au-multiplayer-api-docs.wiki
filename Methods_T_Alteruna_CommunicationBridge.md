@@ -6,9 +6,6 @@
 ## Methods
 <table>
 <tr>
-<td><a href="M_Alteruna_CommunicationBridge_OverrideCommunicationBridgeReference">OverrideCommunicationBridgeReference</a></td>
-<td>Override the <code>Multiplayer</code> reference</td></tr>
-<tr>
 <td><a href="M_Alteruna_CommunicationBridge_SetMultiplayerComponent">SetMultiplayerComponent</a></td>
 <td>If the <code>Multiplayer</code> reference is null, set it to active <code>Multiplayer</code> component. 
 

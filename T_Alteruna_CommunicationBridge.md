@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
 
 **C#**
 ``` C#
@@ -20,9 +20,6 @@ public class CommunicationBridge : MonoBehaviour
 
 ## Methods
 <table>
-<tr>
-<td><a href="M_Alteruna_CommunicationBridge_OverrideCommunicationBridgeReference">OverrideCommunicationBridgeReference</a></td>
-<td>Override the <code>Multiplayer</code> reference</td></tr>
 <tr>
 <td><a href="M_Alteruna_CommunicationBridge_SetMultiplayerComponent">SetMultiplayerComponent</a></td>
 <td>If the <code>Multiplayer</code> reference is null, set it to active <code>Multiplayer</code> component. 

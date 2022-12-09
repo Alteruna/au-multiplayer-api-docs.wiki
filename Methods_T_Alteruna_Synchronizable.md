@@ -24,23 +24,14 @@
 <td><a href="M_Alteruna_Synchronizable_InvokeRemoteMethod_1">InvokeRemoteMethod(String, Object[])</a></td>
 <td>Invoke a method with the <code>SynchronizableMethod</code> attribute on all users (exclusive) with given parameters.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Synchronizable_OverrideUID">OverrideUID</a></td>
-<td>Override this <code>Synchronizables</code> current unique ID with a new Guid.</td></tr>
-<tr>
-<td><a href="M_Alteruna_Synchronizable_ReleaseOwnership">ReleaseOwnership</a></td>
-<td>Release ownership of this <code>Synchronizable so that others can take ownership of it.</code></td></tr>
-<tr>
 <td><a href="M_Alteruna_Synchronizable_Serialize">Serialize</a></td>
-<td> </td></tr>
+<td>Serialize Synchronizable.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Synchronizable_SyncUpdate">SyncUpdate</a></td>
 <td>Update the internals of the <code>Synchronizable</code>.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Synchronizable_TakeOwnership">TakeOwnership</a></td>
-<td>Attempt to take ownership of this <code>Synchronizable</code></td></tr>
-<tr>
 <td><a href="M_Alteruna_Synchronizable_Unserialize">Unserialize</a></td>
-<td> </td></tr>
+<td>Unserialize Synchronizable.</td></tr>
 </table>
 
 ## See Also
