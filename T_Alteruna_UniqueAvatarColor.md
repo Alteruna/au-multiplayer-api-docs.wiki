@@ -1,7 +1,7 @@
 # UniqueAvatarColor Class
 
 
-Change Hue to a unlike color based on avatar index.
+Change Hue to a unique color based on avatar index.
 
 
 
