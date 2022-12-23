@@ -1,13 +1,13 @@
 # BroadcastRemoteMethod(Int32, Object[]) Method
 
 
-Commits and Invoke a method with the `SynchronizableMethod` attribute on all users (exclusive) with given parameters.
+Calls method with the `SynchronizableMethod` attribute on evey client including sender with given parameters.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
 
 **C#**
 ``` C#

@@ -7,19 +7,20 @@ Write changes to a `ITransportStreamWriter` processor.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
 
 **C#**
 ``` C#
-public void Serialize(
-	ITransportStreamWriter processor
+public override void Serialize(
+	ITransportStreamWriter processor,
+	byte LOD
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  ITransportStreamWriter</dt><dd /></dl>
+<dl><dt>  ITransportStreamWriter</dt><dd /><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.byte" target="_blank" rel="noopener noreferrer">Byte</a></dt><dd> </dd></dl>
 
 ## See Also
 

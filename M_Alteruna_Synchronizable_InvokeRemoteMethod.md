@@ -1,13 +1,13 @@
 # InvokeRemoteMethod(Int32, Object[]) Method
 
 
-Invoke a method with the `SynchronizableMethod` attribute on all users (exclusive) with given parameters.
+Commits method with the `SynchronizableMethod` attribute on evey client excluding sender with given parameters.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
 
 **C#**
 ``` C#

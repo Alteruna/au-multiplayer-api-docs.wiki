@@ -7,17 +7,17 @@ Event invoked when a Synchronizable sends its data.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
 
 **C#**
 ``` C#
-public UnityEvent<Multiplayer, ServiceState, Synchronizable> PacketSent
+public UnityEvent<Multiplayer, ServiceState, CommunicationBridgeUID> PacketSent
 ```
 
 
 
 #### Field Value
-UnityEvent(<a href="T_Alteruna_Multiplayer">Multiplayer</a>, <a href="T_Alteruna_ServiceState">ServiceState</a>, <a href="T_Alteruna_Synchronizable">Synchronizable</a>)
+UnityEvent(<a href="T_Alteruna_Multiplayer">Multiplayer</a>, <a href="T_Alteruna_ServiceState">ServiceState</a>, <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a>)
 
 ## See Also
 

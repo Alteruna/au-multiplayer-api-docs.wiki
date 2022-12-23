@@ -9,8 +9,14 @@
 <td><a href="M_Alteruna_RigidbodySynchronizable_AssembleData">AssembleData</a></td>
 <td><br />(Overrides <a href="M_Alteruna_Synchronizable_AssembleData">Synchronizable.AssembleData(Writer, Byte)</a>)</td></tr>
 <tr>
+<td><a href="M_Alteruna_RigidbodySynchronizable_Awake">Awake</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="M_Alteruna_RigidbodySynchronizable_DisassembleData">DisassembleData</a></td>
 <td><br />(Overrides <a href="M_Alteruna_Synchronizable_DisassembleData">Synchronizable.DisassembleData(Reader, Byte)</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_RigidbodySynchronizable_FixedUpdate">FixedUpdate</a></td>
+<td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_RigidbodySynchronizable_MovePosition">MovePosition</a></td>
 <td><p>Moves the kinematic Rigidbody towards position.</p></td></tr>

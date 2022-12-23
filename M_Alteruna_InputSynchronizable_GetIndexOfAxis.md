@@ -7,7 +7,7 @@ Get index of a registered `keyCode`. If the target `keyCode` dos not exist it re
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
 
 **C#**
 ``` C#
@@ -24,6 +24,10 @@ public int GetIndexOfAxis(
 #### Return Value
 <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a>  
 `index` on success, `-1` on fail.
+
+#### Implements
+<a href="M_Alteruna_IInput_GetIndexOfAxis">IInput.GetIndexOfAxis(String)</a>  
+
 
 ## See Also
 

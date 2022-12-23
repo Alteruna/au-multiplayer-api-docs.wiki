@@ -5,10 +5,10 @@
 <table>
 <tr>
 <td><a href="M_Alteruna_AttributesSync_BroadcastRemoteMethod">BroadcastRemoteMethod(Int32, Object[])</a></td>
-<td>Commits and Invoke a method with the <code>SynchronizableMethod</code> attribute on all users (exclusive) with given parameters.</td></tr>
+<td>Calls method with the <code>SynchronizableMethod</code> attribute on evey client including sender with given parameters.</td></tr>
 <tr>
 <td><a href="M_Alteruna_AttributesSync_BroadcastRemoteMethod_1">BroadcastRemoteMethod(String, Object[])</a></td>
-<td>Invoke a method with the <code>SynchronizableMethod</code> attribute on all users (exclusive) with given parameters.</td></tr>
+<td>Calls method with the <code>SynchronizableMethod</code> attribute on evey client including sender with given parameters. with given parameters.</td></tr>
 </table>
 
 ## See Also

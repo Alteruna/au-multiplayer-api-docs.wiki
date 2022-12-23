@@ -1,13 +1,13 @@
 # GetMethodAttributeId Method
 
 
-Get id of method with the `SynchronizableMethod` attribute by name.
+Get index of method with the `SynchronizableMethod` attribute by name.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
 
 **C#**
 ``` C#
@@ -23,7 +23,7 @@ public int GetMethodAttributeId(
 
 #### Return Value
 <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a>  
-Id of method with the `SynchronizableMethod` attribute with target name.
+Index of method with the `SynchronizableMethod` attribute with target name.
 
 ## Exceptions
 <table>

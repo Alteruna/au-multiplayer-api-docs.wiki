@@ -1,19 +1,19 @@
-# InvokeRemoteMethod(Int32, UInt16[], Object[]) Method
+# InvokeRemoteMethod(Int32, UInt16, Object[]) Method
 
 
-Invoke a method with the `SynchronizableMethod` attribute on target users with given parameters.
+Invoke a method with the `SynchronizableMethod` attribute on target user with given parameters.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
 
 **C#**
 ``` C#
 public void InvokeRemoteMethod(
-	int id,
-	ushort[] users,
+	int id = 0,
+	ushort user = 65535,
 	params Object[] parameters
 )
 ```
@@ -21,7 +21,7 @@ public void InvokeRemoteMethod(
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>Id of method. Get the id by calling <a href="M_Alteruna_AttributesSync_GetMethodAttributeId">GetMethodAttributeId(string)</a>.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>[]</dt><dd>target users</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>[]</dt><dd>Argument(s) of a target method</dd></dl>
+<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a>  (Optional)</dt><dd>Id of method. Get the id by calling <a href="M_Alteruna_AttributesSync_GetMethodAttributeId">GetMethodAttributeId(string)</a>.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>  (Optional)</dt><dd>target user</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>[]</dt><dd>Argument(s) of a target method</dd></dl>
 
 ## Exceptions
 <table>

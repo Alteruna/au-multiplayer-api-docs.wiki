@@ -7,7 +7,7 @@ The component `Multiplayer` gives access to all functionality and communication 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
 
 **C#**
 ``` C#
@@ -56,7 +56,10 @@ public class Multiplayer : MonoBehaviour,
 <td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUser">GetUser</a></td>
-<td>Get User by index</td></tr>
+<td>Get User by index.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetUsers">GetUsers</a></td>
+<td>Get all Users from current room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_HasSynchroniable">HasSynchroniable</a></td>
 <td>Whether Alteruna Multiplayer currently has a Synchronizable with the specified UniqueID registered.</td></tr>
@@ -145,10 +148,16 @@ public class Multiplayer : MonoBehaviour,
 <td><a href="M_Alteruna_Multiplayer_SendToBucket">SendToBucket</a></td>
 <td>Synchronize a specific Synchronizable to all Users within a specific bucket.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_SetUsername">SetUsername</a></td>
+<td>Sets new username if the user is not in a room.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_Start">Start</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync">Sync</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync">Sync(Guid, Reliability)</a></td>
+<td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(Guid, List(UInt16), Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_Update">Update</a></td>

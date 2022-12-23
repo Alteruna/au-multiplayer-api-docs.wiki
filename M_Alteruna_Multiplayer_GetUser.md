@@ -1,13 +1,13 @@
 # GetUser Method
 
 
-Get User by index
+Get User by index.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.5
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
 
 **C#**
 ``` C#
@@ -23,7 +23,7 @@ public User GetUser(
 
 #### Return Value
 <a href="T_Alteruna_User">User</a>  
-User
+User or null
 
 ## See Also
 
