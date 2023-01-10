@@ -1,7 +1,25 @@
 # InputSynchronizable Class
 
 
-Synchronize inputs (255 buttons and 255 axis maximum) The input vales will update on this and other clients simultaneously. 
+Synchronize inputs (255 buttons and 255 axis maximum) The input vales will update on this and other clients simultaneously.
+
+
+
+## Definition
+**Namespace:** <a href="N_Alteruna">Alteruna</a>  
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+
+**C#**
+``` C#
+public class InputSynchronizable : CommunicationBridge, 
+	IInput
+```
+
+<table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  InputSynchronizable</td></tr>
+<tr><td><strong>Implements</strong></td><td><a href="T_Alteruna_IInput">IInput</a></td></tr>
+</table>
+
+
 
 ## Example
 Sync inputs and move transform based on those inputs. Note that this does not sync position, after a while the positions could become unsynced. 
@@ -30,24 +48,6 @@ public class SyncedPlayerMovement : MonoBehaviour
     }
  }
 ```
-
-
-
-
-## Definition
-**Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
-
-**C#**
-``` C#
-public class InputSynchronizable : CommunicationBridge, 
-	IInput
-```
-
-<table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  InputSynchronizable</td></tr>
-<tr><td><strong>Implements</strong></td><td><a href="T_Alteruna_IInput">IInput</a></td></tr>
-</table>
-
 
 
 ## Properties

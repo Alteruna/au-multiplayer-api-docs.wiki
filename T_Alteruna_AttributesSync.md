@@ -34,16 +34,15 @@ public class MyAttributesSyncClass : AttributesSync
 
 **C#**  
 ``` C#
-public class PlayAudioSync : AttributesSync
+public class MessageAll : AttributesSync
 {
     public void SendRpc()
     {
-        // default target is index 0.
-        BroadcastRemoteMethod(0, "Hello, world!");
+        // Invoke method by name. alternatively, we can call by index.
+        BroadcastRemoteMethod("Message", "Hello, world!");
     }
 
-    // We define our synced method here.
-    // As we only define one we know this one have index 0.
+    // the SynchronizableMethod attribute marks methods available for remote invocation.
     [SynchronizableMethod]
     private void Message(string msg)
     {
@@ -51,19 +50,20 @@ public class PlayAudioSync : AttributesSync
     }
 }
 ```
-
+ Note that only serializable objects can be passed as argument. Here is a simple example for syncing audio play using `BroadcastRemoteMethod`. 
 
 **C#**  
 ``` C#
 public class PlayAudioSync : AttributesSync
 {
+    // reference to AudioSource.
     public AudioSource AudioSource;
 
+    // public method that we call in event or from external scripts
     public void Play()
     {
-        // default target is index 0.
-        InvokeRemoteMethod();
-        PlayRemote();
+        // Invoke method with index 0 on all clients including sender.
+        BroadcastRemoteMethod();
     }
 
     // We define our synced method here.
@@ -75,7 +75,34 @@ public class PlayAudioSync : AttributesSync
     }
 }
 ```
- Note that in InvokeRemoteMethod, the second argument is target(s) by ushort or ushort[].
+ Using InvokeRemoteMethod, we can invoke RPC on one or more targets. The following example shows how we can send private messages to specified user(s). 
+
+**C#**  
+``` C#
+public class Message : AttributesSync
+{
+    // id is index of user
+    public void SendMessageToUser(ushort id, string message)
+    {
+        // Invoke method by index.
+        InvokeRemoteMethod(0, id, message);
+    }
+
+    public void SendMessageToUser(ushort[] ids, string message)
+    {
+        // Invoke method by index.
+        InvokeRemoteMethod(0, ids, message);
+    }
+
+    // Because this is the first method defined, we know its index is 0. The net noe would have index of 1.
+    [SynchronizableMethod]
+    private void Message(string msg)
+    {
+        Debug.Log(msg);
+    }
+}
+```
+
 
 ## Constructors
 <table>

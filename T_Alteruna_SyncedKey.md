@@ -1,6 +1,8 @@
 # SyncedKey Class
 
 
+Alternative way of implementing `InputSynchronizable`.
+
 
 
 ## Definition
@@ -16,6 +18,32 @@ public class SyncedKey
 </table>
 
 
+
+## Example
+Setup to sync the A key and listen to related event. 
+
+**C#**  
+``` C#
+// Reference to a InputSynchronizable
+public InputSynchronizable Input;
+// Key field.
+   private SyncedKey _myKey;
+
+   void Awake()
+   {
+       // Setup key.
+       _myKey = new SyncedKey(Input, KeyCode.A);
+
+       // Listen to key event.
+       _myKey.OnInputChanged.AddListener(KeyChange);
+}
+
+void KeyChange(SyncedKey key) {
+       // This is the same value as _myKey.Value.
+       Debug.log(key.Value);
+}
+```
+ You can also just as easy get the value directly from the `SyncedKey`.
 
 ## Constructors
 <table>
@@ -87,3 +115,5 @@ public class SyncedKey
 
 #### Reference
 <a href="N_Alteruna">Alteruna Namespace</a>  
+<a href="T_Alteruna_InputSynchronizable">InputSynchronizable</a>  
+<a href="T_Alteruna_IInput">IInput</a>  

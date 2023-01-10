@@ -1,7 +1,23 @@
 # Avatar Class
 
 
-`Avatar` is used to represent a player in a Room. 
+`Avatar` is used to represent a player in a Room.
+
+
+
+## Definition
+**Namespace:** <a href="N_Alteruna">Alteruna</a>  
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+
+**C#**
+``` C#
+public class Avatar : CommunicationBridge
+```
+
+<table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  Avatar</td></tr>
+</table>
+
+
 
 ## Example
 Avatars have events that can be used similar to OnEnable and OnDisable. The possession status can also be accessed with `Avatar.IsPossessed`
@@ -45,22 +61,6 @@ void Possessed(User user) {
     Cursor.visible = false;
 }
 ```
-
-
-
-
-## Definition
-**Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
-
-**C#**
-``` C#
-public class Avatar : CommunicationBridge
-```
-
-<table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  Avatar</td></tr>
-</table>
-
 
 
 ## Properties

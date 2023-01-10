@@ -18,51 +18,7 @@ Primary namespace for Alteruna Multiplayer
 <td>Synchronise target Method.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Avatar">Avatar</a></td>
-<td><code>Avatar</code> is used to represent a player in a Room. 
-
-## Example
-Avatars have events that can be used similar to OnEnable and OnDisable. The possession status can also be accessed with <code>Avatar.IsPossessed</code>
-
-**C#**  
-``` C#
-// Avatar reference
-public Avatar MyAvatar;
-
-void Awake() {
-    // Event for avatar possessed
-    MyAvatar.OnPossessed.AddListener(Possessed);
-
-    // OnUnpossessed is called on unposses and client disconnect.
-}
-
-// Log username on Possession
-void Possessed(User user) => Debug.Log("Possessed by " + user.Name);
-```
- When working with Avatars, the most useful information is to check for the controlled Avatar, this can be done using <code>Avatar.IsMe</code>. To make a fist person game, simply move the camera to the avatar with the <code>Avatar.IsMe</code> set to true. See following example. 
-
-**C#**  
-``` C#
-public Avatar MyAvatar;
-
-void Awake() {
-    MyAvatar.OnPossessed.AddListener(Possessed);
-}
-
-void Possessed(User user) {
-    // Return if not user's client.
-    if (!user.IsMe) return;
-
-    // Set camera as child to object
-    Camera myCamera = Camera.main;
-    myCamera.transform.position = transform.position + new Vector3(0, 0.4f, 0);
-    myCamera.transform.SetParent(transform);
-
-    // Lock cursor
-    Cursor.lockState = CursorLockMode.Locked;
-    Cursor.visible = false;
-}
-```
-</td></tr>
+<td><code>Avatar</code> is used to represent a player in a Room.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Bucket">Bucket</a></td>
 <td>Class <code>Bucket</code> is a collection of players used to define NetLOD behaviour.</td></tr>
@@ -83,36 +39,7 @@ void Possessed(User user) {
 <td> </td></tr>
 <tr>
 <td><a href="T_Alteruna_InputSynchronizable">InputSynchronizable</a></td>
-<td>Synchronize inputs (255 buttons and 255 axis maximum) The input vales will update on this and other clients simultaneously. 
-
-## Example
-Sync inputs and move transform based on those inputs. Note that this does not sync position, after a while the positions could become unsynced. 
-
-**C#**  
-``` C#
-using UnityEngine;
-using Alteruna;
-
-public class SyncedPlayerMovement : MonoBehaviour
-{
-    //reference to a InputSynchronizable object in the scene with a avatar.
-    public InputSynchronizable InputSync;
-    public float Speed = 5;
-
-    private void Start() {
-        InputSync.AddAxis(new[] {"Horizontal", "Vertical"});
-    }
-
-    private void Update() {
-        float scaledSpeed = Speed * Time.deltaTime;
-        transform.Translate(
-            scaledSpeed * InputSync.AxesValues[0],
-            scaledSpeed * InputSync.AxesValues[1],
-            0);
-    }
- }
-```
-</td></tr>
+<td>Synchronize inputs (255 buttons and 255 axis maximum) The input vales will update on this and other clients simultaneously.</td></tr>
 <tr>
 <td><a href="T_Alteruna_InterpolationTransformSynchronizable">InterpolationTransformSynchronizable</a></td>
 <td> </td></tr>
@@ -151,7 +78,7 @@ public class SyncedPlayerMovement : MonoBehaviour
 <td>Alternative way of implementing <code>InputSynchronizable</code>.</td></tr>
 <tr>
 <td><a href="T_Alteruna_SyncedKey">SyncedKey</a></td>
-<td> </td></tr>
+<td>Alternative way of implementing <code>InputSynchronizable</code>.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Synchronizable">Synchronizable</a></td>
 <td>Class <code>Synchronizable</code> defines a base containing data to be synchronized with other clients in the Room. Synchronizable also support attributes, but unlike <code>AttributesSync</code>, it does not auto commit changes in fields marked with the</td></tr>
