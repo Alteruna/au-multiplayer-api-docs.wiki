@@ -7,7 +7,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
 
 **C#**
 ``` C#
@@ -55,6 +55,9 @@ public class Rigidbody2DSynchronizable : Synchronizable
 <tr>
 <td><a href="M_Alteruna_Rigidbody2DSynchronizable_SetRotation">SetRotation</a></td>
 <td><p>Sets the rotation of the Rigidbody2D to angle (given in degrees).</p></td></tr>
+<tr>
+<td><a href="M_Alteruna_Rigidbody2DSynchronizable_Start">Start</a></td>
+<td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Rigidbody2DSynchronizable_SyncSettings">SyncSettings</a></td>
 <td> </td></tr>

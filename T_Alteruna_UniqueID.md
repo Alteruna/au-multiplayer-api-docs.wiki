@@ -7,14 +7,15 @@ Class `UniqueID` defines an application-wide unique ID for identifying objects t
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
 
 **C#**
 ``` C#
-public class UniqueID : MonoBehaviour
+public class UniqueID : MonoBehaviour, IUniqueID
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  UniqueID</td></tr>
+<tr><td><strong>Implements</strong></td><td><a href="T_Alteruna_IUniqueID">IUniqueID</a></td></tr>
 </table>
 
 

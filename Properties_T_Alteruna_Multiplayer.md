@@ -15,6 +15,9 @@
 <td><a href="P_Alteruna_Multiplayer_InRoom">InRoom</a></td>
 <td>Whether currently connected to a Room.</td></tr>
 <tr>
+<td><a href="P_Alteruna_Multiplayer_Instance">Instance</a></td>
+<td>Static singleton instance of the <code>Multiplayer</code> component. Note that this feature may not work as intended when used in combination with the multi-client tool.</td></tr>
+<tr>
 <td><a href="P_Alteruna_Multiplayer_IsConnected">IsConnected</a></td>
 <td>Whether currently connected to a server.</td></tr>
 <tr>

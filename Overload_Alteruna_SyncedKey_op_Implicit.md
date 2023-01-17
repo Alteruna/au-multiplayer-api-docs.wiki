@@ -5,13 +5,13 @@
 <table>
 <tr>
 <td><a href="M_Alteruna_SyncedKey_op_Implicit">Implicit(SyncedKey to Boolean)</a></td>
-<td> </td></tr>
+<td>Get value of key.</td></tr>
 <tr>
 <td><a href="M_Alteruna_SyncedKey_op_Implicit_1">Implicit(SyncedKey to Int32)</a></td>
-<td> </td></tr>
+<td>Get value of key.</td></tr>
 <tr>
 <td><a href="M_Alteruna_SyncedKey_op_Implicit_2">Implicit(SyncedKey to Single)</a></td>
-<td> </td></tr>
+<td>Get value of key.</td></tr>
 </table>
 
 ## See Also

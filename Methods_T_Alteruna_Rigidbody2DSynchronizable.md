@@ -21,6 +21,9 @@
 <td><a href="M_Alteruna_Rigidbody2DSynchronizable_SetRotation">SetRotation</a></td>
 <td><p>Sets the rotation of the Rigidbody2D to angle (given in degrees).</p></td></tr>
 <tr>
+<td><a href="M_Alteruna_Rigidbody2DSynchronizable_Start">Start</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="M_Alteruna_Rigidbody2DSynchronizable_SyncSettings">SyncSettings</a></td>
 <td> </td></tr>
 </table>

@@ -7,7 +7,7 @@ Class `Spawner` defines a component which can instantiate and destrot objects on
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
 
 **C#**
 ``` C#
@@ -28,7 +28,13 @@ public class Spawner : CommunicationBridge
 <td><a href="M_Alteruna_Spawner_Spawn">Spawn(Int32)</a></td>
 <td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Spawner_Spawn_6">Spawn(String)</a></td>
+<td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Spawner_Spawn_1">Spawn(Int32, Vector3)</a></td>
+<td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Spawner_Spawn_7">Spawn(String, Vector3)</a></td>
 <td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Spawner_Spawn_2">Spawn(Int32, Vector3, Quaternion)</a></td>
@@ -37,10 +43,22 @@ public class Spawner : CommunicationBridge
 <td><a href="M_Alteruna_Spawner_Spawn_4">Spawn(Int32, Vector3, Vector3)</a></td>
 <td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Spawner_Spawn_8">Spawn(String, Vector3, Quaternion)</a></td>
+<td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Spawner_Spawn_10">Spawn(String, Vector3, Vector3)</a></td>
+<td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Spawner_Spawn_3">Spawn(Int32, Vector3, Quaternion, Vector3)</a></td>
 <td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Spawner_Spawn_5">Spawn(Int32, Vector3, Vector3, Vector3)</a></td>
+<td><a href="M_Alteruna_Spawner_Spawn_9">Spawn(String, Vector3, Quaternion, Vector3)</a></td>
+<td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Spawner_Spawn_5">Spawn(Int32, Vector3, Vector3, Vector3, UInt16)</a></td>
+<td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Spawner_Spawn_11">Spawn(String, Vector3, Vector3, Vector3, UInt16)</a></td>
 <td>Spawn an new object for all <code>Users</code> in the Room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Spawner_Start">Start</a></td>
@@ -49,6 +67,9 @@ public class Spawner : CommunicationBridge
 
 ## Fields
 <table>
+<tr>
+<td><a href="F_Alteruna_Spawner_ForceSync">ForceSync</a></td>
+<td>When true, spawn previously spawned objects on joining client(s).</td></tr>
 <tr>
 <td><a href="F_Alteruna_Spawner_ObjectDespawned">ObjectDespawned</a></td>
 <td>Invoked when a <code>GameObject</code> was despawned by a <code>User</code> in the Room.</td></tr>

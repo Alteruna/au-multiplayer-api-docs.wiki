@@ -1,4 +1,4 @@
-# Spawn(Int32, Vector3, Vector3, Vector3) Method
+# Spawn(Int32, Vector3, Vector3, Vector3, UInt16) Method
 
 
 Spawn an new object for all `Users` in the Room.
@@ -7,7 +7,7 @@ Spawn an new object for all `Users` in the Room.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
 
 **C#**
 ``` C#
@@ -15,14 +15,15 @@ public GameObject Spawn(
 	int index,
 	Vector3 position,
 	Vector3 rotation,
-	Vector3 scale
+	Vector3 scale,
+	ushort target = 65535
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The index of the SpawnableObject to spawn.</dd><dt>  Vector3</dt><dd>The position which the <code>GameObject</code> will be spawned with.</dd><dt>  Vector3</dt><dd>The rotation which the <code>GameObject</code> will be spawned with.</dd><dt>  Vector3</dt><dd>The scale which the <code>GameObject</code> will be spawned with.</dd></dl>
+<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The index of the SpawnableObject to spawn.</dd><dt>  Vector3</dt><dd>The position which the <code>GameObject</code> will be spawned with.</dd><dt>  Vector3</dt><dd>The rotation which the <code>GameObject</code> will be spawned with.</dd><dt>  Vector3</dt><dd>The scale which the <code>GameObject</code> will be spawned with.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>  (Optional)</dt><dd> </dd></dl>
 
 #### Return Value
 GameObject

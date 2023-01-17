@@ -7,7 +7,7 @@ Event invoked when a Synchronizable releases its ownership.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
 
 **C#**
 ``` C#

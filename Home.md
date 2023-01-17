@@ -60,7 +60,7 @@ Primary namespace for Alteruna Multiplayer
 <td><code>Rigidbody2DSynchronizable</code> is a <code>Synchronizable</code> that synchronizes the state of a <code>Rigidbody2D</code> component.</td></tr>
 <tr>
 <td><a href="T_Alteruna_RigidbodySynchronizable">RigidbodySynchronizable</a></td>
-<td><code>RigidbodySynchronizable</code> is a <code>Synchronizable</code> that synchronizes the state of a <code>Rigidbody</code> component.</td></tr>
+<td>Control and synchronizes an object's position through physics simulation.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Room">Room</a></td>
 <td> </td></tr>
@@ -131,6 +131,9 @@ Primary namespace for Alteruna Multiplayer
 <tr>
 <td><a href="T_Alteruna_IServiceStateListener">IServiceStateListener</a></td>
 <td> </td></tr>
+<tr>
+<td><a href="T_Alteruna_IUniqueID">IUniqueID</a></td>
+<td>Class <code>UniqueID</code> defines an application-wide unique ID for identifying objects to be synced between Users in a Room.</td></tr>
 </table>
 
 ## Delegates

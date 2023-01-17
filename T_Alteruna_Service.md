@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
 
 **C#**
 ``` C#
@@ -38,6 +38,9 @@ public class Service
 
 ## Methods
 <table>
+<tr>
+<td><a href="M_Alteruna_Service_GetLastBlockResponse">GetLastBlockResponse</a></td>
+<td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_JoinMatchmaking">JoinMatchmaking()</a></td>
 <td> </td></tr>

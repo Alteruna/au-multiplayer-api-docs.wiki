@@ -6,16 +6,37 @@
 ## Methods
 <table>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_Awake">Awake</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_DeregisterCodec">DeregisterCodec</a></td>
 <td>Deregister a Synchronizable from Alteruna Multiplayer, so that it is no longer being synchronized.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetAllSynchronizables">GetAllSynchronizables</a></td>
 <td>Get a list of all currently registered Synchronizables.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_GetAvatar">GetAvatar()</a></td>
+<td>Get locally spawned Avatar.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetAvatar_1">GetAvatar(String)</a></td>
+<td>Get Avatar by name.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetAvatar_2">GetAvatar(UInt16)</a></td>
+<td>Get Avatar by index.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetAvatars">GetAvatars</a></td>
+<td>Get all Users from current room.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetLastBlockResponse">GetLastBlockResponse</a></td>
+<td>Get reason for connection block.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_GetSynchronizable">GetSynchronizable</a></td>
 <td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_GetUser">GetUser</a></td>
+<td><a href="M_Alteruna_Multiplayer_GetUser">GetUser(String)</a></td>
+<td>Get User by name.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetUser_1">GetUser(UInt16)</a></td>
 <td>Get User by index.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUsers">GetUsers</a></td>

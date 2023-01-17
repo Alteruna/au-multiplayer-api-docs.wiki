@@ -6,6 +6,9 @@
 ## Fields
 <table>
 <tr>
+<td><a href="F_Alteruna_Spawner_ForceSync">ForceSync</a></td>
+<td>When true, spawn previously spawned objects on joining client(s).</td></tr>
+<tr>
 <td><a href="F_Alteruna_Spawner_ObjectDespawned">ObjectDespawned</a></td>
 <td>Invoked when a <code>GameObject</code> was despawned by a <code>User</code> in the Room.</td></tr>
 <tr>

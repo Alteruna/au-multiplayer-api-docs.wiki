@@ -7,7 +7,7 @@ Alternative way of implementing `InputSynchronizable`.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
 
 **C#**
 ``` C#
@@ -24,18 +24,18 @@ Setup to sync the A key and listen to related event.
 
 **C#**  
 ``` C#
-// Reference to a InputSynchronizable
+// Reference to a InputSynchronizable.
 public InputSynchronizable Input;
 // Key field.
-   private SyncedKey _myKey;
+private SyncedKey _myKey;
 
-   void Awake()
-   {
-       // Setup key.
-       _myKey = new SyncedKey(Input, KeyCode.A);
+void Awake()
+{
+    // Setup key.
+    _myKey = new SyncedKey(Input, KeyCode.A);
 
-       // Listen to key event.
-       _myKey.OnInputChanged.AddListener(KeyChange);
+    // Listen to key event.
+    _myKey.OnInputChanged.AddListener(KeyChange);
 }
 
 void KeyChange(SyncedKey key) {
@@ -82,13 +82,13 @@ void KeyChange(SyncedKey key) {
 <table>
 <tr>
 <td><a href="M_Alteruna_SyncedKey_op_Implicit">Implicit(SyncedKey to Boolean)</a></td>
-<td> </td></tr>
+<td>Get value of key.</td></tr>
 <tr>
 <td><a href="M_Alteruna_SyncedKey_op_Implicit_1">Implicit(SyncedKey to Int32)</a></td>
-<td> </td></tr>
+<td>Get value of key.</td></tr>
 <tr>
 <td><a href="M_Alteruna_SyncedKey_op_Implicit_2">Implicit(SyncedKey to Single)</a></td>
-<td> </td></tr>
+<td>Get value of key.</td></tr>
 </table>
 
 ## Fields

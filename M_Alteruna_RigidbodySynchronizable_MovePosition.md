@@ -9,7 +9,7 @@ Moves the kinematic Rigidbody towards position.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.6
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
 
 **C#**
 ``` C#
@@ -29,3 +29,4 @@ public void MovePosition(
 #### Reference
 <a href="T_Alteruna_RigidbodySynchronizable">RigidbodySynchronizable Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  
+[!:https://docs.unity3d.com/ScriptReference/Rigidbody.MovePosition.html]  
