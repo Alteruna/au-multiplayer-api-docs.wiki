@@ -17,10 +17,6 @@ public Lockable Lockable { get; }
 #### Property Value
 Lockable
 
-#### Implements
-<a href="P_Alteruna_IAdaptiveSerializableUniqueID_Lockable">IAdaptiveSerializableUniqueID.Lockable</a>  
-
-
 ## See Also
 
 

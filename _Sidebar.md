@@ -98,8 +98,6 @@
       - [Local Property](P_Alteruna_Endpoint_Local)
       - [Name Property](P_Alteruna_Endpoint_Name)
   - [IAdaptiveSerializableUniqueID Interface](T_Alteruna_IAdaptiveSerializableUniqueID)
-    - [IAdaptiveSerializableUniqueID Properties](Properties_T_Alteruna_IAdaptiveSerializableUniqueID)
-      - [Lockable Property](P_Alteruna_IAdaptiveSerializableUniqueID_Lockable)
   - [IInput Interface](T_Alteruna_IInput)
     - [IInput Properties](Properties_T_Alteruna_IInput)
       - [AxesValues Property](P_Alteruna_IInput_AxesValues)
