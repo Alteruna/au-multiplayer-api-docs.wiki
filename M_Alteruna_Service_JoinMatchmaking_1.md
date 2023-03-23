@@ -1,11 +1,13 @@
 # JoinMatchmaking(UInt16) Method
 
 
+Join a Room through matchmaking using a pin.
+
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -17,7 +19,7 @@ public void JoinMatchmaking(
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a></dt><dd> </dd></dl>
+<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a></dt><dd>The pin to join the Room with.</dd></dl>
 
 ## See Also
 

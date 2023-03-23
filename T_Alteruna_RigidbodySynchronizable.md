@@ -7,7 +7,7 @@ Control and synchronizes an object's position through physics simulation.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -74,6 +74,15 @@ public class RigidbodySynchronizable : Synchronizable
 <td><a href="M_Alteruna_RigidbodySynchronizable_MoveRotation">MoveRotation</a></td>
 <td><p>Rotates the rigidbody to rotation.</p></td></tr>
 <tr>
+<td><a href="M_Alteruna_RigidbodySynchronizable_OnCollisionEnter">OnCollisionEnter</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_RigidbodySynchronizable_Reset">Reset</a></td>
+<td><br />(Overrides <a href="M_Alteruna_Synchronizable_Reset">Synchronizable.Reset()</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_RigidbodySynchronizable_Serialize">Serialize</a></td>
+<td><br />(Overrides <a href="M_Alteruna_Synchronizable_Serialize">Synchronizable.Serialize(ITransportStreamWriter, Byte, Boolean)</a>)</td></tr>
+<tr>
 <td><a href="M_Alteruna_RigidbodySynchronizable_SetPosition">SetPosition</a></td>
 <td><p>Moves the kinematic Rigidbody to a new position.</p></td></tr>
 <tr>
@@ -82,9 +91,6 @@ public class RigidbodySynchronizable : Synchronizable
 <tr>
 <td><a href="M_Alteruna_RigidbodySynchronizable_Sleep">Sleep</a></td>
 <td>Forces a rigidbody to sleep at least one frame.</td></tr>
-<tr>
-<td><a href="M_Alteruna_RigidbodySynchronizable_Start">Start</a></td>
-<td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_RigidbodySynchronizable_SyncSettings">SyncSettings</a></td>
 <td>Syncs settings to all clients. Required for changing settings during runtime.</td></tr>
@@ -97,6 +103,9 @@ public class RigidbodySynchronizable : Synchronizable
 <table>
 <tr>
 <td><a href="F_Alteruna_RigidbodySynchronizable_FullSyncEveryNSync">FullSyncEveryNSync</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="F_Alteruna_RigidbodySynchronizable_Rigidbody">Rigidbody</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="F_Alteruna_RigidbodySynchronizable_SyncEveryNUpdates">SyncEveryNUpdates</a></td>

@@ -7,7 +7,7 @@ Get a Synchronizable through its UniqueID.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -24,10 +24,6 @@ public IAdaptiveSerializable GetSynchronizable(
 #### Return Value
 IAdaptiveSerializable  
 The Synchronizable or null.
-
-#### Implements
-<a href="M_Alteruna_IServiceStateListener_GetSynchronizable">IServiceStateListener.GetSynchronizable(Guid)</a>  
-
 
 ## See Also
 

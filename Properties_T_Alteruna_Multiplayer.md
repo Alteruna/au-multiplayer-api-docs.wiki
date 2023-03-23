@@ -6,6 +6,9 @@
 ## Properties
 <table>
 <tr>
+<td><a href="P_Alteruna_Multiplayer_ApplicationID">ApplicationID</a></td>
+<td>The Application ID of this application.</td></tr>
+<tr>
 <td><a href="P_Alteruna_Multiplayer_AvailableRooms">AvailableRooms</a></td>
 <td>A list of all the currently available Rooms on the server.</td></tr>
 <tr>
@@ -20,6 +23,9 @@
 <tr>
 <td><a href="P_Alteruna_Multiplayer_IsConnected">IsConnected</a></td>
 <td>Whether currently connected to a server.</td></tr>
+<tr>
+<td><a href="P_Alteruna_Multiplayer_LowestUserIndex">LowestUserIndex</a></td>
+<td>The index of the user with the lowest index. Updates after the other joined and room joined events.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Multiplayer_Me">Me</a></td>
 <td>The User representing the local player.</td></tr>

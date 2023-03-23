@@ -7,7 +7,7 @@ This method informs the `SynchronizableManager` that this synchronizable has new
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#

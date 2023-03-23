@@ -7,27 +7,22 @@ Get a list of all currently registered Synchronizables.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
-public void GetAllSynchronizables(
-	List<SynchronizableElement> synchronizables
-)
+public List<SynchronizableElement> GetAllSynchronizables()
 ```
 
 
 
-#### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_blank" rel="noopener noreferrer">List</a>(SynchronizableElement)</dt><dd>The list to be appended with all Synchronizables.</dd></dl>
-
-#### Implements
-<a href="M_Alteruna_IServiceStateListener_GetAllSynchronizables">IServiceStateListener.GetAllSynchronizables(List(SynchronizableElement))</a>  
-
+#### Return Value
+<a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_blank" rel="noopener noreferrer">List</a>(SynchronizableElement)
 
 ## See Also
 
 
 #### Reference
 <a href="T_Alteruna_Multiplayer">Multiplayer Class</a>  
+<a href="Overload_Alteruna_Multiplayer_GetAllSynchronizables">GetAllSynchronizables Overload</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

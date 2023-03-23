@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -24,7 +24,7 @@ public class Room
 <td>The ID of this <code>Room</code>.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Room_InviteOnly">InviteOnly</a></td>
-<td>Defines if this <code>Room</code> requires a pin to enter.</td></tr>
+<td>Defines if this <code>Room</code> should appear in room lists.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Room_Local">Local</a></td>
 <td>Defines if this <code>Room</code> is hosted locally.</td></tr>
@@ -35,12 +35,24 @@ public class Room
 <td><a href="P_Alteruna_Room_Name">Name</a></td>
 <td>The name of this <code>Room</code>.</td></tr>
 <tr>
+<td><a href="P_Alteruna_Room_OnDemand">OnDemand</a></td>
+<td>Defines if this <code>Room</code> will automatically close when empty.</td></tr>
+<tr>
+<td><a href="P_Alteruna_Room_Pincode">Pincode</a></td>
+<td>Defines if this <code>Room</code> requires a pin to enter.</td></tr>
+<tr>
 <td><a href="P_Alteruna_Room_Users">Users</a></td>
 <td>The Users currently in this <code>Room</code>.</td></tr>
 </table>
 
 ## Methods
 <table>
+<tr>
+<td><a href="M_Alteruna_Room_Destroy">Destroy</a></td>
+<td>Destroy room from server.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Room_GetUserCount">GetUserCount</a></td>
+<td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Room_Join">Join()</a></td>
 <td>Attempt to join this <code>Room</code>.</td></tr>

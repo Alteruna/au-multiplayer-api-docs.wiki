@@ -9,11 +9,11 @@
 <td><a href="F_Alteruna_Spawner_ForceSync">ForceSync</a></td>
 <td>When true, spawn previously spawned objects on joining client(s).</td></tr>
 <tr>
-<td><a href="F_Alteruna_Spawner_ObjectDespawned">ObjectDespawned</a></td>
-<td>Invoked when a <code>GameObject</code> was despawned by a <code>User</code> in the Room.</td></tr>
+<td><a href="F_Alteruna_Spawner_OnObjectDespawn">OnObjectDespawn</a></td>
+<td>Invoked before <code>GameObject</code> gets despawned by a <code>User</code> in the Room.</td></tr>
 <tr>
-<td><a href="F_Alteruna_Spawner_ObjectSpawned">ObjectSpawned</a></td>
-<td>Invoked when a <code>GameObject</code> has been spawned by a <code>User</code> in the Room.</td></tr>
+<td><a href="F_Alteruna_Spawner_OnObjectSpawn">OnObjectSpawn</a></td>
+<td>Invoked after <code>GameObject</code> has been spawned by a <code>User</code> in the Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Spawner_SpawnableObjects">SpawnableObjects</a></td>
 <td>List of <code>GameObjects</code> which can be spawned during the game.</td></tr>

@@ -1,4 +1,4 @@
-# InvokeRemoteMethod(String, UInt16, Object[]) Method
+# InvokeRemoteMethod(String, UserId, Object[]) Method
 
 
 Invoke a method with the `SynchronizableMethod` attribute on target user with given parameters.
@@ -7,13 +7,13 @@ Invoke a method with the `SynchronizableMethod` attribute on target user with gi
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
 public void InvokeRemoteMethod(
 	string methodName,
-	ushort user = 65535,
+	UserId user,
 	params Object[] parameters
 )
 ```
@@ -21,7 +21,7 @@ public void InvokeRemoteMethod(
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>Name of target method.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>  (Optional)</dt><dd>target user</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>[]</dt><dd>Argument(s) of a target method</dd></dl>
+<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>Name of target method.</dd><dt>  <a href="T_Alteruna_UserId">UserId</a></dt><dd>target user</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>[]</dt><dd>Argument(s) of a target method</dd></dl>
 
 ## Remarks
 For a more optimized call method use InvokeRemoteMethod(int, params ... )

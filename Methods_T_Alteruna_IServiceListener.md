@@ -24,6 +24,9 @@
 <td><a href="M_Alteruna_IServiceListener_OnRoomJoined">OnRoomJoined</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="M_Alteruna_IServiceListener_OnRoomJoinRejected">OnRoomJoinRejected</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="M_Alteruna_IServiceListener_OnRoomLeft">OnRoomLeft</a></td>
 <td> </td></tr>
 <tr>

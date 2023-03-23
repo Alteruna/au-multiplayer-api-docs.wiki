@@ -7,7 +7,7 @@ Adds a torque to the rigidbody.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -53,3 +53,4 @@ public class ExampleClass : MonoBehaviour
 <a href="T_Alteruna_RigidbodySynchronizable">RigidbodySynchronizable Class</a>  
 <a href="Overload_Alteruna_RigidbodySynchronizable_AddTorque">AddTorque Overload</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  
+[!:https://docs.unity3d.com/ScriptReference/Rigidbody.AddTorque.html]  

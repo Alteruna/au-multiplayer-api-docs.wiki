@@ -7,7 +7,7 @@ Whether Alteruna Multiplayer currently has a Synchronizable with the specified U
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -24,10 +24,6 @@ public bool HasSynchroniable(
 #### Return Value
 <a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>  
 True if the Synchronizable exists, else false.
-
-#### Implements
-<a href="M_Alteruna_IServiceStateListener_HasSynchroniable">IServiceStateListener.HasSynchroniable(Guid)</a>  
-
 
 ## See Also
 

@@ -33,8 +33,11 @@
 <td><a href="M_Alteruna_Synchronizable_InvokeRemoteMethod_1">InvokeRemoteMethod(String, Object[])</a></td>
 <td>Commits method with the <code>SynchronizableMethod</code> attribute on evey client excluding sender with given parameters. with given parameters.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Synchronizable_Reset">Reset</a></td>
+<td><br />(Overrides <a href="M_Alteruna_CommunicationBridgeUID_Reset">CommunicationBridgeUID.Reset()</a>)</td></tr>
+<tr>
 <td><a href="M_Alteruna_Synchronizable_Serialize">Serialize</a></td>
-<td>Serialize Synchronizable.<br />(Overrides <a href="M_Alteruna_CommunicationBridgeUID_Serialize">CommunicationBridgeUID.Serialize(ITransportStreamWriter, Byte)</a>)</td></tr>
+<td>Serialize Synchronizable.<br />(Overrides <a href="M_Alteruna_CommunicationBridgeUID_Serialize">CommunicationBridgeUID.Serialize(ITransportStreamWriter, Byte, Boolean)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_Synchronizable_SyncUpdate">SyncUpdate</a></td>
 <td>Update the internals of the <code>Synchronizable</code>.</td></tr>

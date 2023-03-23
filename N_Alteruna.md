@@ -44,6 +44,9 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_InterpolationTransformSynchronizable">InterpolationTransformSynchronizable</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="T_Alteruna_Lockable">Lockable</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="T_Alteruna_Multiplayer">Multiplayer</a></td>
 <td>The component <code>Multiplayer</code> gives access to all functionality and communication for Alteruna Multiplayer.</td></tr>
 <tr>
@@ -72,7 +75,7 @@ Primary namespace for Alteruna Multiplayer
 <td> </td></tr>
 <tr>
 <td><a href="T_Alteruna_Spawner">Spawner</a></td>
-<td>Class <code>Spawner</code> defines a component which can instantiate and destrot objects on all clients in the Room simultaneously.</td></tr>
+<td>Class <code>Spawner</code> defines a component which can instantiate and destroy objects on all clients in the Room simultaneously.</td></tr>
 <tr>
 <td><a href="T_Alteruna_SyncedAxis">SyncedAxis</a></td>
 <td>Alternative way of implementing <code>InputSynchronizable</code>.</td></tr>
@@ -81,7 +84,7 @@ Primary namespace for Alteruna Multiplayer
 <td>Alternative way of implementing <code>InputSynchronizable</code>.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Synchronizable">Synchronizable</a></td>
-<td>Class <code>Synchronizable</code> defines a base containing data to be synchronized with other clients in the Room. Synchronizable also support attributes, but unlike <code>AttributesSync</code>, it does not auto commit changes in fields marked with the</td></tr>
+<td>Class <code>Synchronizable</code> defines a base containing data to be synchronized with other clients in the Room. Synchronizable also support attributes, but unlike <code>AttributesSync</code>, it does not auto commit changes in fields marked with the <code>SynchronizableField</code> attribute.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Synchronizable_SynchronizableField">Synchronizable.SynchronizableField</a></td>
 <td>Synchronise target field.</td></tr>
@@ -90,16 +93,16 @@ Primary namespace for Alteruna Multiplayer
 <td>Synchronise target Method.</td></tr>
 <tr>
 <td><a href="T_Alteruna_TransformSynchronizable">TransformSynchronizable</a></td>
-<td>Class <code>TransformSynchronizable</code> defines a component which synchronizes its gameobjects transform with other clients in the Playroom.</td></tr>
+<td>Class <code>TransformSynchronizable</code> defines a component which synchronizes its game objects transform with other clients in the Playroom.</td></tr>
+<tr>
+<td><a href="T_Alteruna_TransformSynchronizable2D">TransformSynchronizable2D</a></td>
+<td>Class <code>TransformSynchronizable2D</code> defines a component which synchronizes its game objects transform with other clients in the Playroom.</td></tr>
 <tr>
 <td><a href="T_Alteruna_UniqueAvatarChild">UniqueAvatarChild</a></td>
 <td>Instantiate a prefab as a child from a array. If avatar index goes beyond the lenght of the array, it will loop.</td></tr>
 <tr>
 <td><a href="T_Alteruna_UniqueAvatarColor">UniqueAvatarColor</a></td>
 <td>Change Hue to a unique color based on avatar index.</td></tr>
-<tr>
-<td><a href="T_Alteruna_UniqueID">UniqueID</a></td>
-<td>Class <code>UniqueID</code> defines an application-wide unique ID for identifying objects to be synced between Users in a Room.</td></tr>
 <tr>
 <td><a href="T_Alteruna_UnityLog">UnityLog</a></td>
 <td>Class <code>UnityLog</code> is responsible for logging internal messages and events.</td></tr>
@@ -122,6 +125,9 @@ Primary namespace for Alteruna Multiplayer
 
 ## Interfaces
 <table>
+<tr>
+<td><a href="T_Alteruna_IAdaptiveSerializableUniqueID">IAdaptiveSerializableUniqueID</a></td>
+<td>Combines the IAdaptiveSerializable and the IUniqueID interface.</td></tr>
 <tr>
 <td><a href="T_Alteruna_IInput">IInput</a></td>
 <td> </td></tr>
@@ -151,6 +157,12 @@ Primary namespace for Alteruna Multiplayer
 
 ## Enumerations
 <table>
+<tr>
+<td><a href="T_Alteruna_AttributesSync_LocalBehavior">AttributesSync.LocalBehavior</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="T_Alteruna_AvatarBehavior">AvatarBehavior</a></td>
+<td> </td></tr>
 <tr>
 <td><a href="T_Alteruna_InterpolationTransformSynchronizable_InterpolationMethodType">InterpolationTransformSynchronizable.InterpolationMethodType</a></td>
 <td> </td></tr>

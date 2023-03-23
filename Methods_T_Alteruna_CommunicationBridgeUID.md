@@ -9,6 +9,9 @@
 <td><a href="M_Alteruna_CommunicationBridgeUID_GetUID">GetUID</a></td>
 <td>Get the UniqueID of this <code>Synchronizable</code></td></tr>
 <tr>
+<td><a href="M_Alteruna_CommunicationBridgeUID_MakeUID">MakeUID</a></td>
+<td>Initialize UID.</td></tr>
+<tr>
 <td><a href="M_Alteruna_CommunicationBridgeUID_OnDestroy">OnDestroy</a></td>
 <td> </td></tr>
 <tr>

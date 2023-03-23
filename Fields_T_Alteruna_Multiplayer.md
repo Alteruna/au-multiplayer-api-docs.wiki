@@ -6,11 +6,11 @@
 ## Fields
 <table>
 <tr>
-<td><a href="F_Alteruna_Multiplayer_ApplicationID">ApplicationID</a></td>
-<td>The Application ID of this application.</td></tr>
-<tr>
 <td><a href="F_Alteruna_Multiplayer_AvatarPrefab">AvatarPrefab</a></td>
 <td>The prefab to spawn as an Avatar if SpawnAvatarOnJoin is true.</td></tr>
+<tr>
+<td><a href="F_Alteruna_Multiplayer_AvatarSpawning">AvatarSpawning</a></td>
+<td>Whether an Avatar should be spawned when joining a Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_AvatarSpawnLocation">AvatarSpawnLocation</a></td>
 <td>The location at which to spawn Avatars.</td></tr>
@@ -29,6 +29,9 @@
 <tr>
 <td><a href="F_Alteruna_Multiplayer_ForceSynced">ForceSynced</a></td>
 <td>Event invoked when a Synchronizable is synced forcefully.</td></tr>
+<tr>
+<td><a href="F_Alteruna_Multiplayer_JoinRejected">JoinRejected</a></td>
+<td>Event invoked on join event rejected with a rejection reason.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_LockAquired">LockAquired</a></td>
 <td>Event invoked when a Synchronizable successfully recieves ownership.</td></tr>
@@ -71,9 +74,6 @@
 <tr>
 <td><a href="F_Alteruna_Multiplayer_RoomListUpdated">RoomListUpdated</a></td>
 <td>Event invoked after the AvailableRooms list is updated by the server.</td></tr>
-<tr>
-<td><a href="F_Alteruna_Multiplayer_SpawnAvatarOnJoin">SpawnAvatarOnJoin</a></td>
-<td>Whether an Avatar should be spawned when joining a Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_SpawnAvatarPerIndex">SpawnAvatarPerIndex</a></td>
 <td>Weather Avatars should be spawned in different locations based on their index in the Room.</td></tr>

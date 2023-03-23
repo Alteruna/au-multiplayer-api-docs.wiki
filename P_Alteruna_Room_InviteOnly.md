@@ -1,13 +1,13 @@
 # InviteOnly Property
 
 
-Defines if this `Room` requires a pin to enter.
+Defines if this `Room` should appear in room lists.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#

@@ -7,20 +7,19 @@ Register a Synchronizable to be synchronized through Alteruna Multiplayer.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
 public void RegisterSynchronizable(
-	Guid id,
-	CommunicationBridgeUID synchronizable
+	IAdaptiveSerializableUniqueID synchronizable
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.guid" target="_blank" rel="noopener noreferrer">Guid</a></dt><dd>The UniqueID of the Synchronizable.</dd><dt>  <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a></dt><dd>The Synchronizable to be registered.</dd></dl>
+<dl><dt>  <a href="T_Alteruna_IAdaptiveSerializableUniqueID">IAdaptiveSerializableUniqueID</a></dt><dd>The Synchronizable to be registered.</dd></dl>
 
 ## See Also
 

@@ -7,17 +7,17 @@ Event invoked when a Synchronizable recieves data from another User.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
-public UnityEvent<Multiplayer, ServiceState, CommunicationBridgeUID> PacketReceived
+public UnityEvent<Multiplayer, ServiceState, IAdaptiveSerializableUniqueID> PacketReceived
 ```
 
 
 
 #### Field Value
-UnityEvent(<a href="T_Alteruna_Multiplayer">Multiplayer</a>, <a href="T_Alteruna_ServiceState">ServiceState</a>, <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a>)
+UnityEvent(<a href="T_Alteruna_Multiplayer">Multiplayer</a>, <a href="T_Alteruna_ServiceState">ServiceState</a>, <a href="T_Alteruna_IAdaptiveSerializableUniqueID">IAdaptiveSerializableUniqueID</a>)
 
 ## See Also
 

@@ -18,7 +18,7 @@
 <td><a href="M_Alteruna_IServiceStateListener_OnForceSynced">OnForceSynced</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_IServiceStateListener_OnLockAquired">OnLockAquired</a></td>
+<td><a href="M_Alteruna_IServiceStateListener_OnLockAcquired">OnLockAcquired</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceStateListener_OnLockDenied">OnLockDenied</a></td>

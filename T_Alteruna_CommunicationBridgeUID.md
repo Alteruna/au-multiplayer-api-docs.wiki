@@ -7,15 +7,17 @@ Holds references and methods for communications with active `Multiplayer` and `U
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
-public abstract class CommunicationBridgeUID : CommunicationBridge
+public abstract class CommunicationBridgeUID : CommunicationBridge, 
+	IAdaptiveSerializableUniqueID, IUniqueID
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  CommunicationBridgeUID</td></tr>
 <tr><td><strong>Derived</strong></td><td><a href="T_Alteruna_AttributesSync">Alteruna.AttributesSync</a><br /><a href="T_Alteruna_Synchronizable">Alteruna.Synchronizable</a></td></tr>
+<tr><td><strong>Implements</strong></td><td><a href="T_Alteruna_IAdaptiveSerializableUniqueID">IAdaptiveSerializableUniqueID</a>, <a href="T_Alteruna_IUniqueID">IUniqueID</a></td></tr>
 </table>
 
 
@@ -32,6 +34,15 @@ public abstract class CommunicationBridgeUID : CommunicationBridge
 <tr>
 <td><a href="P_Alteruna_CommunicationBridgeUID_HasOwnership">HasOwnership</a></td>
 <td>Describes whether we have ownership of this Synchronizable.</td></tr>
+<tr>
+<td><a href="P_Alteruna_CommunicationBridgeUID_Lockable">Lockable</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="P_Alteruna_CommunicationBridgeUID_UID">UID</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="P_Alteruna_CommunicationBridgeUID_UIDString">UIDString</a></td>
+<td> </td></tr>
 </table>
 
 ## Methods
@@ -39,6 +50,9 @@ public abstract class CommunicationBridgeUID : CommunicationBridge
 <tr>
 <td><a href="M_Alteruna_CommunicationBridgeUID_GetUID">GetUID</a></td>
 <td>Get the UniqueID of this <code>Synchronizable</code></td></tr>
+<tr>
+<td><a href="M_Alteruna_CommunicationBridgeUID_MakeUID">MakeUID</a></td>
+<td>Initialize UID.</td></tr>
 <tr>
 <td><a href="M_Alteruna_CommunicationBridgeUID_OnDestroy">OnDestroy</a></td>
 <td> </td></tr>
@@ -62,6 +76,16 @@ public abstract class CommunicationBridgeUID : CommunicationBridge
 <td>Attempt to take ownership of this <code>Synchronizable</code></td></tr>
 <tr>
 <td><a href="M_Alteruna_CommunicationBridgeUID_Unserialize">Unserialize</a></td>
+<td> </td></tr>
+</table>
+
+## Operators
+<table>
+<tr>
+<td><a href="M_Alteruna_CommunicationBridgeUID_op_Implicit_1">Implicit(CommunicationBridgeUID to SynchronizableElement)</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_CommunicationBridgeUID_op_Implicit">Implicit(CommunicationBridgeUID to KeyValuePair(Guid, CommunicationBridgeUID))</a></td>
 <td> </td></tr>
 </table>
 

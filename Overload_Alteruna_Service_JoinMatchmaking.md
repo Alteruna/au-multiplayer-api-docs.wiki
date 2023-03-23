@@ -5,10 +5,10 @@
 <table>
 <tr>
 <td><a href="M_Alteruna_Service_JoinMatchmaking">JoinMatchmaking()</a></td>
-<td> </td></tr>
+<td>Join a Room through matchmaking.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_JoinMatchmaking_1">JoinMatchmaking(UInt16)</a></td>
-<td> </td></tr>
+<td>Join a Room through matchmaking using a pin.</td></tr>
 </table>
 
 ## See Also

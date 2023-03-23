@@ -30,6 +30,9 @@
 <td><a href="M_Alteruna_InterpolationTransformSynchronizable_OnValidate">OnValidate</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="M_Alteruna_InterpolationTransformSynchronizable_Reset">Reset</a></td>
+<td><br />(Overrides <a href="M_Alteruna_Synchronizable_Reset">Synchronizable.Reset()</a>)</td></tr>
+<tr>
 <td><a href="M_Alteruna_InterpolationTransformSynchronizable_SetInterpolationMethod">SetInterpolationMethod</a></td>
 <td><p>Set interpolation method of interpolation transform synchronizable to interpolation method</p></td></tr>
 <tr>

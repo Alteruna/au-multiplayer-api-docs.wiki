@@ -7,22 +7,23 @@ The component `Multiplayer` gives access to all functionality and communication 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
-public class Multiplayer : MonoBehaviour, 
-	IServiceListener, IServiceStateListener
+public class Multiplayer : MonoBehaviour
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  Multiplayer</td></tr>
-<tr><td><strong>Implements</strong></td><td><a href="T_Alteruna_IServiceListener">IServiceListener</a>, <a href="T_Alteruna_IServiceStateListener">IServiceStateListener</a></td></tr>
 </table>
 
 
 
 ## Properties
 <table>
+<tr>
+<td><a href="P_Alteruna_Multiplayer_ApplicationID">ApplicationID</a></td>
+<td>The Application ID of this application.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Multiplayer_AvailableRooms">AvailableRooms</a></td>
 <td>A list of all the currently available Rooms on the server.</td></tr>
@@ -39,6 +40,9 @@ public class Multiplayer : MonoBehaviour,
 <td><a href="P_Alteruna_Multiplayer_IsConnected">IsConnected</a></td>
 <td>Whether currently connected to a server.</td></tr>
 <tr>
+<td><a href="P_Alteruna_Multiplayer_LowestUserIndex">LowestUserIndex</a></td>
+<td>The index of the user with the lowest index. Updates after the other joined and room joined events.</td></tr>
+<tr>
 <td><a href="P_Alteruna_Multiplayer_Me">Me</a></td>
 <td>The User representing the local player.</td></tr>
 <tr>
@@ -52,10 +56,16 @@ public class Multiplayer : MonoBehaviour,
 <td><a href="M_Alteruna_Multiplayer_Awake">Awake</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_CreateRoom">CreateRoom</a></td>
+<td>Create a new room.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_DeregisterCodec">DeregisterCodec</a></td>
 <td>Deregister a Synchronizable from Alteruna Multiplayer, so that it is no longer being synchronized.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_GetAllSynchronizables">GetAllSynchronizables</a></td>
+<td><a href="M_Alteruna_Multiplayer_GetAllSynchronizables">GetAllSynchronizables()</a></td>
+<td>Get a list of all currently registered Synchronizables.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetAllSynchronizables_1">GetAllSynchronizables(List(SynchronizableElement))</a></td>
 <td>Get a list of all currently registered Synchronizables.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetAvatar">GetAvatar()</a></td>
@@ -100,8 +110,11 @@ public class Multiplayer : MonoBehaviour,
 <td><a href="M_Alteruna_Multiplayer_JoinMatchmaking_1">JoinMatchmaking(UInt16)</a></td>
 <td>Join a Room through matchmaking using a pin.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_JoinOnDemandRoom">JoinOnDemandRoom</a></td>
-<td>Join a dynamically created Room.</td></tr>
+<td><a href="M_Alteruna_Multiplayer_JoinOnDemandRoom">JoinOnDemandRoom()</a></td>
+<td>Create and Join a Room. The Room will close when the last player leaves the room.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_JoinOnDemandRoom_1">JoinOnDemandRoom(UInt32)</a></td>
+<td>Join Room by id, if it does not exist, create one and then join it. The Room will close when the last player leaves the room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_JoinRoom">JoinRoom(Room)</a></td>
 <td>Join an available Room.</td></tr>
@@ -109,53 +122,11 @@ public class Multiplayer : MonoBehaviour,
 <td><a href="M_Alteruna_Multiplayer_JoinRoom_1">JoinRoom(Room, UInt16)</a></td>
 <td>Join an available Room using a pin.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_LockRoom">LockRoom</a></td>
+<td>Lock current room.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_MulticastRemoteProcedure">MulticastRemoteProcedure</a></td>
 <td>Invoke a Remote Procedure Call (RPC) for multiple Users.</td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnEndpointConnected">OnEndpointConnected</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnEndpointDisconnected">OnEndpointDisconnected</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnForceSynced">OnForceSynced</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnLockAquired">OnLockAquired</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnLockDenied">OnLockDenied</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnLockRequested">OnLockRequested</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnNetworkError">OnNetworkError</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnOtherUserJoined">OnOtherUserJoined</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnOtherUserLeft">OnOtherUserLeft</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnPacketRouted">OnPacketRouted</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnPacketSent">OnPacketSent</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnRoomJoined">OnRoomJoined</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnRoomLeft">OnRoomLeft</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnRoomListUpdated">OnRoomListUpdated</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_OnUnlocked">OnUnlocked</a></td>
-<td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_RefreshRoomList">RefreshRoomList</a></td>
 <td>Refresh the AvailableRooms list containing the currently available Rooms on the server.</td></tr>
@@ -175,6 +146,12 @@ public class Multiplayer : MonoBehaviour,
 <td><a href="M_Alteruna_Multiplayer_SetUsername">SetUsername</a></td>
 <td>Sets new username if the user is not in a room.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_SoftReset">SoftReset</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_SpawnAvatar">SpawnAvatar</a></td>
+<td>Spawn your avatar.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_Start">Start</a></td>
 <td> </td></tr>
 <tr>
@@ -184,6 +161,9 @@ public class Multiplayer : MonoBehaviour,
 <td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(Guid, List(UInt16), Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_UnlockRoom">UnlockRoom</a></td>
+<td>Unlock current room.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_Update">Update</a></td>
 <td> </td></tr>
 </table>
@@ -191,11 +171,11 @@ public class Multiplayer : MonoBehaviour,
 ## Fields
 <table>
 <tr>
-<td><a href="F_Alteruna_Multiplayer_ApplicationID">ApplicationID</a></td>
-<td>The Application ID of this application.</td></tr>
-<tr>
 <td><a href="F_Alteruna_Multiplayer_AvatarPrefab">AvatarPrefab</a></td>
 <td>The prefab to spawn as an Avatar if SpawnAvatarOnJoin is true.</td></tr>
+<tr>
+<td><a href="F_Alteruna_Multiplayer_AvatarSpawning">AvatarSpawning</a></td>
+<td>Whether an Avatar should be spawned when joining a Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_AvatarSpawnLocation">AvatarSpawnLocation</a></td>
 <td>The location at which to spawn Avatars.</td></tr>
@@ -214,6 +194,9 @@ public class Multiplayer : MonoBehaviour,
 <tr>
 <td><a href="F_Alteruna_Multiplayer_ForceSynced">ForceSynced</a></td>
 <td>Event invoked when a Synchronizable is synced forcefully.</td></tr>
+<tr>
+<td><a href="F_Alteruna_Multiplayer_JoinRejected">JoinRejected</a></td>
+<td>Event invoked on join event rejected with a rejection reason.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_LockAquired">LockAquired</a></td>
 <td>Event invoked when a Synchronizable successfully recieves ownership.</td></tr>
@@ -256,9 +239,6 @@ public class Multiplayer : MonoBehaviour,
 <tr>
 <td><a href="F_Alteruna_Multiplayer_RoomListUpdated">RoomListUpdated</a></td>
 <td>Event invoked after the AvailableRooms list is updated by the server.</td></tr>
-<tr>
-<td><a href="F_Alteruna_Multiplayer_SpawnAvatarOnJoin">SpawnAvatarOnJoin</a></td>
-<td>Whether an Avatar should be spawned when joining a Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_SpawnAvatarPerIndex">SpawnAvatarPerIndex</a></td>
 <td>Weather Avatars should be spawned in different locations based on their index in the Room.</td></tr>

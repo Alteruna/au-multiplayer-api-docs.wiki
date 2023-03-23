@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -39,17 +39,29 @@ public class Service
 ## Methods
 <table>
 <tr>
+<td><a href="M_Alteruna_Service_CreateRoom">CreateRoom</a></td>
+<td>Create a new room.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Service_DestroyRoom">DestroyRoom(Room)</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Service_DestroyRoom_1">DestroyRoom(UInt32)</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="M_Alteruna_Service_GetLastBlockResponse">GetLastBlockResponse</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_JoinMatchmaking">JoinMatchmaking()</a></td>
-<td> </td></tr>
+<td>Join a Room through matchmaking.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_JoinMatchmaking_1">JoinMatchmaking(UInt16)</a></td>
-<td> </td></tr>
+<td>Join a Room through matchmaking using a pin.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Service_JoinOnDemandRoom">JoinOnDemandRoom</a></td>
-<td> </td></tr>
+<td><a href="M_Alteruna_Service_JoinOnDemandRoom">JoinOnDemandRoom()</a></td>
+<td>Create and Join a Room. The Room will close when the last player leaves the room.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Service_JoinOnDemandRoom_1">JoinOnDemandRoom(UInt32)</a></td>
+<td>Join Room by id, if it does not exist, create one and then join it. The Room will close when the last player leaves the room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_JoinRoom">JoinRoom(Room)</a></td>
 <td> </td></tr>
@@ -60,11 +72,17 @@ public class Service
 <td><a href="M_Alteruna_Service_LeaveCurrentRoom">LeaveCurrentRoom</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="M_Alteruna_Service_LockRoom">LockRoom</a></td>
+<td>Lock current room.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Service_RefreshAvailableRooms">RefreshAvailableRooms</a></td>
-<td> </td></tr>
+<td>Refresh the AvailableRooms list containing the currently available Rooms on the server.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_Start">Start</a></td>
 <td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Service_UnlockRoom">UnlockRoom</a></td>
+<td>Unlock current room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_Update">Update</a></td>
 <td> </td></tr>

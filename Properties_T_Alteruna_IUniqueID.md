@@ -7,10 +7,10 @@
 <table>
 <tr>
 <td><a href="P_Alteruna_IUniqueID_UID">UID</a></td>
-<td> </td></tr>
+<td>Get or set the Guid of the UID.</td></tr>
 <tr>
 <td><a href="P_Alteruna_IUniqueID_UIDString">UIDString</a></td>
-<td> </td></tr>
+<td>Get or set the Guid of the UID as strong</td></tr>
 </table>
 
 ## See Also

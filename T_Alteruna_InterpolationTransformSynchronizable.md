@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -50,6 +50,9 @@ public class InterpolationTransformSynchronizable : Synchronizable
 <tr>
 <td><a href="M_Alteruna_InterpolationTransformSynchronizable_OnValidate">OnValidate</a></td>
 <td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_InterpolationTransformSynchronizable_Reset">Reset</a></td>
+<td><br />(Overrides <a href="M_Alteruna_Synchronizable_Reset">Synchronizable.Reset()</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_InterpolationTransformSynchronizable_SetInterpolationMethod">SetInterpolationMethod</a></td>
 <td><p>Set interpolation method of interpolation transform synchronizable to interpolation method</p></td></tr>

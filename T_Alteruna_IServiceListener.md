@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -33,6 +33,9 @@ public interface IServiceListener
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceListener_OnRoomJoined">OnRoomJoined</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_IServiceListener_OnRoomJoinRejected">OnRoomJoinRejected</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceListener_OnRoomLeft">OnRoomLeft</a></td>

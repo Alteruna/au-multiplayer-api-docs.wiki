@@ -1,19 +1,19 @@
-# InvokeRemoteMethod(String, List&lt;UInt16&gt;, Object[]) Method
+# InvokeRemoteMethod(Int32, UInt16, Object[]) Method
 
 
-Invoke a method with the `SynchronizableMethod` attribute on target users with given parameters.
+Invoke a method with the `SynchronizableMethod` attribute on target user with given parameters.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
 public void InvokeRemoteMethod(
-	string methodName,
-	List<ushort> users,
+	int id = 0,
+	ushort user = 65535,
 	params Object[] parameters
 )
 ```
@@ -21,16 +21,13 @@ public void InvokeRemoteMethod(
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>Name of target method.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_blank" rel="noopener noreferrer">List</a>(<a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>)</dt><dd>target user</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>[]</dt><dd>Argument(s) of a target method</dd></dl>
-
-## Remarks
-For a more optimized call method use InvokeRemoteMethod(int, params ... )
+<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a>  (Optional)</dt><dd>Id of method. Get the id by calling <a href="M_Alteruna_AttributesSync_GetMethodAttributeId">GetMethodAttributeId(string)</a>.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>  (Optional)</dt><dd>target user</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>[]</dt><dd>Argument(s) of a target method</dd></dl>
 
 ## Exceptions
 <table>
 <tr>
-<td><a href="https://learn.microsoft.com/dotnet/api/system.argumentexception" target="_blank" rel="noopener noreferrer">ArgumentException</a></td>
-<td>Thrown when methodName does not mach a name of a registered method.</td></tr>
+<td><a href="https://learn.microsoft.com/dotnet/api/system.indexoutofrangeexception" target="_blank" rel="noopener noreferrer">IndexOutOfRangeException</a></td>
+<td>Thrown when id is grater or equal to the amount of registered methods</td></tr>
 <tr>
 <td><a href="https://learn.microsoft.com/dotnet/api/system.argumentexception" target="_blank" rel="noopener noreferrer">ArgumentException</a></td>
 <td>Thrown when parameters count of target method does not match count of given parameters</td></tr>

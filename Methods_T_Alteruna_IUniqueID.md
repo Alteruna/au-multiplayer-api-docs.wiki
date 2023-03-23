@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td><a href="M_Alteruna_IUniqueID_MakeUID">MakeUID</a></td>
-<td> </td></tr>
+<td>Initialize the UID.</td></tr>
 </table>
 
 ## See Also

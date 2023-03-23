@@ -8,6 +8,9 @@
 <tr>
 <td><a href="P_Alteruna_SyncedKey_Key">Key</a></td>
 <td>Registered Keycode input. On set, reregister if already registered.</td></tr>
+<tr>
+<td><a href="P_Alteruna_SyncedKey_Value">Value</a></td>
+<td>Value of target input key.</td></tr>
 </table>
 
 ## See Also

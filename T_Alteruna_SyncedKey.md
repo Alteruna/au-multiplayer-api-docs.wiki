@@ -7,7 +7,7 @@ Alternative way of implementing `InputSynchronizable`.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -60,6 +60,9 @@ void KeyChange(SyncedKey key) {
 <tr>
 <td><a href="P_Alteruna_SyncedKey_Key">Key</a></td>
 <td>Registered Keycode input. On set, reregister if already registered.</td></tr>
+<tr>
+<td><a href="P_Alteruna_SyncedKey_Value">Value</a></td>
+<td>Value of target input key.</td></tr>
 </table>
 
 ## Methods
@@ -100,14 +103,14 @@ void KeyChange(SyncedKey key) {
 <td><a href="F_Alteruna_SyncedKey_InputManager">InputManager</a></td>
 <td>Connected <code>IInput</code>.</td></tr>
 <tr>
+<td><a href="F_Alteruna_SyncedKey_KeyState">KeyState</a></td>
+<td>The raw value of target key unaffected by mode.</td></tr>
+<tr>
 <td><a href="F_Alteruna_SyncedKey_mode">mode</a></td>
 <td>key mode.</td></tr>
 <tr>
 <td><a href="F_Alteruna_SyncedKey_OnInputChanged">OnInputChanged</a></td>
 <td>Invokes when value get changed.</td></tr>
-<tr>
-<td><a href="F_Alteruna_SyncedKey_Value">Value</a></td>
-<td>Value of target input key.</td></tr>
 </table>
 
 ## See Also

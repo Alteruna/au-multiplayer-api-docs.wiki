@@ -7,7 +7,7 @@ Synchronize methods and fields using attributes.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.1.7
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
 
 **C#**
 ``` C#
@@ -129,23 +129,29 @@ public class Message : AttributesSync
 <td><a href="M_Alteruna_AttributesSync_GetMethodAttributeName">GetMethodAttributeName</a></td>
 <td>Get name of method with the <code>SynchronizableMethod</code> attribute by index.</td></tr>
 <tr>
-<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod">InvokeRemoteMethod(Int32, List(UInt16), Object[])</a></td>
-<td>Invoke a method with the <code>SynchronizableMethod</code> attribute on target users with given parameters.</td></tr>
-<tr>
-<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod_1">InvokeRemoteMethod(Int32, UInt16, Object[])</a></td>
+<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod">InvokeRemoteMethod(Int32, UserId, Object[])</a></td>
 <td>Invoke a method with the <code>SynchronizableMethod</code> attribute on target user with given parameters.</td></tr>
 <tr>
-<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod_2">InvokeRemoteMethod(String, List(UInt16), Object[])</a></td>
+<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod_1">InvokeRemoteMethod(Int32, List(UInt16), Object[])</a></td>
 <td>Invoke a method with the <code>SynchronizableMethod</code> attribute on target users with given parameters.</td></tr>
 <tr>
-<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod_3">InvokeRemoteMethod(String, UInt16, Object[])</a></td>
+<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod_2">InvokeRemoteMethod(Int32, UInt16, Object[])</a></td>
+<td>Invoke a method with the <code>SynchronizableMethod</code> attribute on target user with given parameters.</td></tr>
+<tr>
+<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod_3">InvokeRemoteMethod(String, UserId, Object[])</a></td>
+<td>Invoke a method with the <code>SynchronizableMethod</code> attribute on target user with given parameters.</td></tr>
+<tr>
+<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod_4">InvokeRemoteMethod(String, List(UInt16), Object[])</a></td>
+<td>Invoke a method with the <code>SynchronizableMethod</code> attribute on target users with given parameters.</td></tr>
+<tr>
+<td><a href="M_Alteruna_AttributesSync_InvokeRemoteMethod_5">InvokeRemoteMethod(String, UInt16, Object[])</a></td>
 <td>Invoke a method with the <code>SynchronizableMethod</code> attribute on target user with given parameters.</td></tr>
 <tr>
 <td><a href="M_Alteruna_AttributesSync_LateUpdate">LateUpdate</a></td>
 <td>Handle changes fields.</td></tr>
 <tr>
 <td><a href="M_Alteruna_AttributesSync_Serialize">Serialize</a></td>
-<td>Write changes to a <code>ITransportStreamWriter</code> processor.<br />(Overrides <a href="M_Alteruna_CommunicationBridgeUID_Serialize">CommunicationBridgeUID.Serialize(ITransportStreamWriter, Byte)</a>)</td></tr>
+<td>Write changes to a <code>ITransportStreamWriter</code> processor.<br />(Overrides <a href="M_Alteruna_CommunicationBridgeUID_Serialize">CommunicationBridgeUID.Serialize(ITransportStreamWriter, Byte, Boolean)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_AttributesSync_UncommittedFields">UncommittedFields</a></td>
 <td>Check if there is any uncommitted changes to any fields.</td></tr>
@@ -157,8 +163,11 @@ public class Message : AttributesSync
 ## Fields
 <table>
 <tr>
+<td><a href="F_Alteruna_AttributesSync_LocalMethodBehavior">LocalMethodBehavior</a></td>
+<td>Chose how local methods behave when sending.</td></tr>
+<tr>
 <td><a href="F_Alteruna_AttributesSync_Reliability">Reliability</a></td>
-<td>Chose how to send data. Reliable or Unreliable</td></tr>
+<td>Chose how to send data. Reliable or Unreliable.</td></tr>
 </table>
 
 ## See Also
