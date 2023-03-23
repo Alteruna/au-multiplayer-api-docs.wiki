@@ -44,9 +44,6 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_InterpolationTransformSynchronizable">InterpolationTransformSynchronizable</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="T_Alteruna_Lockable">Lockable</a></td>
-<td> </td></tr>
-<tr>
 <td><a href="T_Alteruna_Multiplayer">Multiplayer</a></td>
 <td>The component <code>Multiplayer</code> gives access to all functionality and communication for Alteruna Multiplayer.</td></tr>
 <tr>

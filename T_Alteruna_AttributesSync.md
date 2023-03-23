@@ -104,13 +104,6 @@ public class Message : AttributesSync
 ```
 
 
-## Constructors
-<table>
-<tr>
-<td><a href="M_Alteruna_AttributesSync__ctor">AttributesSync</a></td>
-<td> </td></tr>
-</table>
-
 ## Methods
 <table>
 <tr>

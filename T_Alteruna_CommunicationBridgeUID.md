@@ -22,13 +22,6 @@ public abstract class CommunicationBridgeUID : CommunicationBridge,
 
 
 
-## Constructors
-<table>
-<tr>
-<td><a href="M_Alteruna_CommunicationBridgeUID__ctor">CommunicationBridgeUID</a></td>
-<td> </td></tr>
-</table>
-
 ## Properties
 <table>
 <tr>

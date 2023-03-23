@@ -19,13 +19,6 @@ public class TransformSynchronizable2D : TransformSynchronizable
 
 
 
-## Constructors
-<table>
-<tr>
-<td><a href="M_Alteruna_TransformSynchronizable2D__ctor">TransformSynchronizable2D</a></td>
-<td> </td></tr>
-</table>
-
 ## Methods
 <table>
 <tr>

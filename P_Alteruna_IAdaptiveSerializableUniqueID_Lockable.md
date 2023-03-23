@@ -15,7 +15,7 @@ Lockable Lockable { get; }
 
 
 #### Property Value
-<a href="T_Alteruna_Lockable">Lockable</a>
+Lockable
 
 ## See Also
 

@@ -17,13 +17,6 @@ public class InterpolationTransformSynchronizable : Synchronizable
 
 
 
-## Constructors
-<table>
-<tr>
-<td><a href="M_Alteruna_InterpolationTransformSynchronizable__ctor">InterpolationTransformSynchronizable</a></td>
-<td> </td></tr>
-</table>
-
 ## Methods
 <table>
 <tr>
