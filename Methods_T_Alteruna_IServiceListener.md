@@ -32,6 +32,9 @@
 <tr>
 <td><a href="M_Alteruna_IServiceListener_OnRoomListUpdated">OnRoomListUpdated</a></td>
 <td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_IServiceListener_OnSessionsReply">OnSessionsReply</a></td>
+<td> </td></tr>
 </table>
 
 ## See Also

@@ -1,0 +1,29 @@
+# Teleport Method
+
+
+Set position of transform and sync it to all clients.
+
+
+
+## Definition
+**Namespace:** <a href="N_Alteruna">Alteruna</a>  
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+
+**C#**
+``` C#
+public void Teleport(
+	Vector2 pos
+)
+```
+
+
+
+#### Parameters
+<dl><dt>  Vector2</dt><dd>new position</dd></dl>
+
+## See Also
+
+
+#### Reference
+<a href="T_Alteruna_TransformSynchronizable2D">TransformSynchronizable2D Class</a>  
+<a href="N_Alteruna">Alteruna Namespace</a>  

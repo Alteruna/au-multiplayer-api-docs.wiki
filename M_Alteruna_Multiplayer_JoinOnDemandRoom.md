@@ -1,13 +1,13 @@
 # JoinOnDemandRoom Method
 
 
-Create and Join a Room. The Room will close when the last player leaves the room.
+Create and Join a Room. The Room will close when the last player leaves the room. Use `CreateRoom` for more control.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
 
 **C#**
 ``` C#

@@ -1,13 +1,13 @@
-# Spawn(String, Vector3, Vector3, Vector3, UInt16) Method
+# Spawn(String, Vector3, Vector3, Vector3) Method
 
 
-Spawn an new object for all `Users` in the Room.
+Spawn an new object from name for all `Users` in the Room using position, rotation, and scale.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
 
 **C#**
 ``` C#
@@ -15,15 +15,14 @@ public GameObject Spawn(
 	string name,
 	Vector3 position,
 	Vector3 rotation,
-	Vector3 scale,
-	ushort target = 65535
+	Vector3 scale
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>name or Asset path.</dd><dt>  Vector3</dt><dd>The position which the <code>GameObject</code> will be spawned with.</dd><dt>  Vector3</dt><dd>The rotation which the <code>GameObject</code> will be spawned with.</dd><dt>  Vector3</dt><dd>The scale which the <code>GameObject</code> will be spawned with.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>  (Optional)</dt><dd> </dd></dl>
+<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd>name or Asset path.</dd><dt>  Vector3</dt><dd>The position which the <code>GameObject</code> will be spawned with.</dd><dt>  Vector3</dt><dd>The rotation which the <code>GameObject</code> will be spawned with.</dd><dt>  Vector3</dt><dd>The scale which the <code>GameObject</code> will be spawned with.</dd></dl>
 
 #### Return Value
 GameObject

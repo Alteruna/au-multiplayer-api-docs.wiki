@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
 
 **C#**
 ``` C#
@@ -16,6 +16,13 @@ public class InterpolationTransformSynchronizable : Synchronizable
 </table>
 
 
+
+## Properties
+<table>
+<tr>
+<td><a href="P_Alteruna_InterpolationTransformSynchronizable_position">position</a></td>
+<td> </td></tr>
+</table>
 
 ## Methods
 <table>
@@ -68,6 +75,9 @@ public class InterpolationTransformSynchronizable : Synchronizable
 
 ## Fields
 <table>
+<tr>
+<td><a href="F_Alteruna_InterpolationTransformSynchronizable_ClientPrediction">ClientPrediction</a></td>
+<td>Enabling this can reduces the perceived latency. It is intended to be used when <code>MovePosition</code> is frequently called.</td></tr>
 <tr>
 <td><a href="F_Alteruna_InterpolationTransformSynchronizable_InterpolationMethod">InterpolationMethod</a></td>
 <td>Behavior of transform</td></tr>

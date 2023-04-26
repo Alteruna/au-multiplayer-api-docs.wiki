@@ -1,13 +1,13 @@
 # JoinOnDemandRoom(UInt32) Method
 
 
-Join Room by id, if it does not exist, create one and then join it. The Room will close when the last player leaves the room.
+Join Room by id. The Room will close when the last player leaves the room.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
 
 **C#**
 ``` C#

@@ -9,12 +9,12 @@ Rotates the transform to rotation.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
 
 **C#**
 ``` C#
 public void MoveRotation(
-	Vector3 rotation
+	Vector3 rot
 )
 ```
 

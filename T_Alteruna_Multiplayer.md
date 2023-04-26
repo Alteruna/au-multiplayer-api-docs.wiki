@@ -7,7 +7,7 @@ The component `Multiplayer` gives access to all functionality and communication 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
 
 **C#**
 ``` C#
@@ -104,6 +104,9 @@ public class Multiplayer : MonoBehaviour
 <td><a href="M_Alteruna_Multiplayer_InvokeRemoteProcedure_1">InvokeRemoteProcedure(String, UInt16, ProcedureParameters, ISerializable, Reliability, RemoteProcedureReply, RemoteProcedureAck)</a></td>
 <td>Invoke a Remote Procedure Call (RPC).</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_JoinFirstAvailable">JoinFirstAvailable</a></td>
+<td>Join any available room. Only join rooms that is not full, does not have pin code, and is not invite only.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_JoinMatchmaking">JoinMatchmaking()</a></td>
 <td>Join a Room through matchmaking.</td></tr>
 <tr>
@@ -111,10 +114,10 @@ public class Multiplayer : MonoBehaviour
 <td>Join a Room through matchmaking using a pin.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_JoinOnDemandRoom">JoinOnDemandRoom()</a></td>
-<td>Create and Join a Room. The Room will close when the last player leaves the room.</td></tr>
+<td>Create and Join a Room. The Room will close when the last player leaves the room. Use <code>CreateRoom</code> for more control.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_JoinOnDemandRoom_1">JoinOnDemandRoom(UInt32)</a></td>
-<td>Join Room by id, if it does not exist, create one and then join it. The Room will close when the last player leaves the room.</td></tr>
+<td>Join Room by id. The Room will close when the last player leaves the room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_JoinRoom">JoinRoom(Room)</a></td>
 <td>Join an available Room.</td></tr>
@@ -218,6 +221,9 @@ public class Multiplayer : MonoBehaviour
 <tr>
 <td><a href="F_Alteruna_Multiplayer_NetworkError">NetworkError</a></td>
 <td>Event invoked if any network related errors occur.</td></tr>
+<tr>
+<td><a href="F_Alteruna_Multiplayer_NetworkPrefs">NetworkPrefs</a></td>
+<td> </td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OtherUserJoined">OtherUserJoined</a></td>
 <td>Event invoked after another User joined the Room.</td></tr>

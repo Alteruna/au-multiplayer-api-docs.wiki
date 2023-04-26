@@ -21,6 +21,9 @@
 <td><a href="M_Alteruna_TransformSynchronizable_Start">Start</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="M_Alteruna_TransformSynchronizable_Teleport">Teleport</a></td>
+<td>Set position of transform and sync it to all clients.</td></tr>
+<tr>
 <td><a href="M_Alteruna_TransformSynchronizable_Update">Update</a></td>
 <td> </td></tr>
 </table>

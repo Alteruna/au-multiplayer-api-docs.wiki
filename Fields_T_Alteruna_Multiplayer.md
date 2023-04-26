@@ -54,6 +54,9 @@
 <td><a href="F_Alteruna_Multiplayer_NetworkError">NetworkError</a></td>
 <td>Event invoked if any network related errors occur.</td></tr>
 <tr>
+<td><a href="F_Alteruna_Multiplayer_NetworkPrefs">NetworkPrefs</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="F_Alteruna_Multiplayer_OtherUserJoined">OtherUserJoined</a></td>
 <td>Event invoked after another User joined the Room.</td></tr>
 <tr>

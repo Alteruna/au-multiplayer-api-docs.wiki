@@ -7,7 +7,7 @@ Class `TransformSynchronizable` defines a component which synchronizes its game 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
 
 **C#**
 ``` C#
@@ -37,6 +37,9 @@ public class TransformSynchronizable : Synchronizable
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable_Start">Start</a></td>
 <td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_TransformSynchronizable_Teleport">Teleport</a></td>
+<td>Set position of transform and sync it to all clients.</td></tr>
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable_Update">Update</a></td>
 <td> </td></tr>

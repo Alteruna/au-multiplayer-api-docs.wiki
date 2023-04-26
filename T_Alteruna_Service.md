@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
 
 **C#**
 ``` C#
@@ -61,7 +61,7 @@ public class Service
 <td>Create and Join a Room. The Room will close when the last player leaves the room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_JoinOnDemandRoom_1">JoinOnDemandRoom(UInt32)</a></td>
-<td>Join Room by id, if it does not exist, create one and then join it. The Room will close when the last player leaves the room.</td></tr>
+<td>Join Room by id. The Room will close when the last player leaves the room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_JoinRoom">JoinRoom(Room)</a></td>
 <td> </td></tr>

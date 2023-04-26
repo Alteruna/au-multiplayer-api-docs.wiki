@@ -7,7 +7,7 @@ Handle changes fields.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
 
 **C#**
 ``` C#
@@ -27,11 +27,7 @@ Writing your own LateUpdate by hiding the base LateUpdate.
 void LateUpdate()
 {
     // Check for any uncommitted changes in fields.
-    if (UncommittedFields())
-    {
-        // Commit changes.
-        Commit();
-    }
+    base.LateUpdate();
 }
 ```
 
