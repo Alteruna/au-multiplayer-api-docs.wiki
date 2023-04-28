@@ -6,13 +6,7 @@
 ## Fields
 <table>
 <tr>
-<td><a href="F_Alteruna_RigidbodySynchronizable_FullSyncEveryNSync">FullSyncEveryNSync</a></td>
-<td> </td></tr>
-<tr>
 <td><a href="F_Alteruna_RigidbodySynchronizable_Rigidbody">Rigidbody</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="F_Alteruna_RigidbodySynchronizable_SyncEveryNUpdates">SyncEveryNUpdates</a></td>
 <td> </td></tr>
 </table>
 

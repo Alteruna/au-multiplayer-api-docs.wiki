@@ -1,4 +1,4 @@
-# Start Method
+# SynchronizableCommon Constructor
 
 
 
@@ -9,7 +9,7 @@
 
 **C#**
 ``` C#
-public void Start()
+public SynchronizableCommon()
 ```
 
 
@@ -18,5 +18,5 @@ public void Start()
 
 
 #### Reference
-<a href="T_Alteruna_Rigidbody2DSynchronizable">Rigidbody2DSynchronizable Class</a>  
+<a href="T_Alteruna_SynchronizableCommon">SynchronizableCommon Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

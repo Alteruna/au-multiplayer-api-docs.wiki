@@ -15,7 +15,7 @@ public abstract class Synchronizable : CommunicationBridgeUID
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a>  →  Synchronizable</td></tr>
-<tr><td><strong>Derived</strong></td><td><a href="T_Alteruna_InterpolationTransformSynchronizable">Alteruna.InterpolationTransformSynchronizable</a><br /><a href="T_Alteruna_Rigidbody2DSynchronizable">Alteruna.Rigidbody2DSynchronizable</a><br /><a href="T_Alteruna_RigidbodySynchronizable">Alteruna.RigidbodySynchronizable</a><br /><a href="T_Alteruna_TransformSynchronizable">Alteruna.TransformSynchronizable</a></td></tr>
+<tr><td><strong>Derived</strong></td><td><a href="T_Alteruna_InterpolationTransformSynchronizable">Alteruna.InterpolationTransformSynchronizable</a><br /><a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">Alteruna.SynchronizableCommon.RigidbodySynchronizableCommon</a><br /><a href="T_Alteruna_TransformSynchronizable">Alteruna.TransformSynchronizable</a></td></tr>
 </table>
 
 

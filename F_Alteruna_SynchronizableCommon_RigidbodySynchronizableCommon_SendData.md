@@ -1,5 +1,7 @@
-# SendData Property
+# SendData Field
 
+
+Only one client can control the object at a time. Enabling this will disable it on all other clients.
 
 
 
@@ -9,17 +11,17 @@
 
 **C#**
 ``` C#
-public bool SendData { get; set; }
+public bool SendData
 ```
 
 
 
-#### Property Value
+#### Field Value
 <a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>
 
 ## See Also
 
 
 #### Reference
-<a href="T_Alteruna_Rigidbody2DSynchronizable">Rigidbody2DSynchronizable Class</a>  
+<a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

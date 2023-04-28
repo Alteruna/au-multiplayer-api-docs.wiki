@@ -1,5 +1,7 @@
-# SyncEveryNUpdates Field
+# FullSyncEveryNSync Field
 
+
+sync velocity and position every Nth sync.
 
 
 
@@ -9,7 +11,7 @@
 
 **C#**
 ``` C#
-public int SyncEveryNUpdates
+public int FullSyncEveryNSync
 ```
 
 
@@ -21,5 +23,5 @@ public int SyncEveryNUpdates
 
 
 #### Reference
-<a href="T_Alteruna_RigidbodySynchronizable">RigidbodySynchronizable Class</a>  
+<a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

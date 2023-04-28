@@ -11,7 +11,7 @@ Forces a rigidbody to wake up.
 
 **C#**
 ``` C#
-public void WakeUp()
+public override void WakeUp()
 ```
 
 

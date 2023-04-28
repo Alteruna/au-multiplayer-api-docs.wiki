@@ -11,7 +11,7 @@ Forces a rigidbody to sleep at least one frame.
 
 **C#**
 ``` C#
-public void Sleep()
+public override void Sleep()
 ```
 
 

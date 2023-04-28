@@ -25,5 +25,5 @@ public override void Serialize(
 
 
 #### Reference
-<a href="T_Alteruna_RigidbodySynchronizable">RigidbodySynchronizable Class</a>  
+<a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

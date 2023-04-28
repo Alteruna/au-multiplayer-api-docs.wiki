@@ -1,4 +1,4 @@
-# SyncSettings Method
+# Awake Method
 
 
 
@@ -9,7 +9,7 @@
 
 **C#**
 ``` C#
-public void SyncSettings()
+public void Awake()
 ```
 
 
@@ -18,5 +18,5 @@ public void SyncSettings()
 
 
 #### Reference
-<a href="T_Alteruna_Rigidbody2DSynchronizable">Rigidbody2DSynchronizable Class</a>  
+<a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

@@ -11,7 +11,7 @@ Is the rigidbody sleeping?
 
 **C#**
 ``` C#
-public bool IsSleeping()
+public override bool IsSleeping()
 ```
 
 

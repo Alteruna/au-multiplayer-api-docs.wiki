@@ -1,4 +1,4 @@
-# FullSyncEveryNSync Field
+# IgnoredLayers Field
 
 
 
@@ -9,17 +9,17 @@
 
 **C#**
 ``` C#
-public int FullSyncEveryNSync
+public static LayerMask IgnoredLayers
 ```
 
 
 
 #### Field Value
-<a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a>
+LayerMask
 
 ## See Also
 
 
 #### Reference
-<a href="T_Alteruna_RigidbodySynchronizable">RigidbodySynchronizable Class</a>  
+<a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

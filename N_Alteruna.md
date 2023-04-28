@@ -89,6 +89,12 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_Synchronizable_SynchronizableMethod">Synchronizable.SynchronizableMethod</a></td>
 <td>Synchronise target Method.</td></tr>
 <tr>
+<td><a href="T_Alteruna_SynchronizableCommon">SynchronizableCommon</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon</a></td>
+<td>Common Rigidbody synchronizable methods and.</td></tr>
+<tr>
 <td><a href="T_Alteruna_TransformSynchronizable">TransformSynchronizable</a></td>
 <td>Class <code>TransformSynchronizable</code> defines a component which synchronizes its game objects transform with other clients in the Playroom.</td></tr>
 <tr>

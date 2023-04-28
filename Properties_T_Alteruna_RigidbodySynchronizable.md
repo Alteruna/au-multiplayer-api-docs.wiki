@@ -15,9 +15,6 @@
 <td><a href="P_Alteruna_RigidbodySynchronizable_rotation">rotation</a></td>
 <td><p>The rotation of the Rigidbody.</p></td></tr>
 <tr>
-<td><a href="P_Alteruna_RigidbodySynchronizable_SendData">SendData</a></td>
-<td> </td></tr>
-<tr>
 <td><a href="P_Alteruna_RigidbodySynchronizable_velocity">velocity</a></td>
 <td><p>The velocity vector of the rigidbody. It represents the rate of change of Rigidbody position.</p></td></tr>
 </table>

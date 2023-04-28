@@ -9,7 +9,7 @@
 
 **C#**
 ``` C#
-public void OnCollisionEnter(
+public override void OnCollisionEnter(
 	Collision collision
 )
 ```

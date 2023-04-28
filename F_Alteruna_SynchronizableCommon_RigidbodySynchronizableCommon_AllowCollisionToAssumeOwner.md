@@ -1,5 +1,7 @@
-# SendData Property
+# AllowCollisionToAssumeOwner Field
 
+
+When false, collisions will not cause the object to switch which client is simulated on.
 
 
 
@@ -9,17 +11,17 @@
 
 **C#**
 ``` C#
-public bool SendData { get; set; }
+public bool AllowCollisionToAssumeOwner
 ```
 
 
 
-#### Property Value
+#### Field Value
 <a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>
 
 ## See Also
 
 
 #### Reference
-<a href="T_Alteruna_RigidbodySynchronizable">RigidbodySynchronizable Class</a>  
+<a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

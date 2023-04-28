@@ -1,4 +1,4 @@
-# FullSyncEveryNSync Field
+# OnCollisionEnter2D Method
 
 
 
@@ -9,13 +9,15 @@
 
 **C#**
 ``` C#
-public int FullSyncEveryNSync
+public override void OnCollisionEnter2D(
+	Collision2D collision
+)
 ```
 
 
 
-#### Field Value
-<a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a>
+#### Parameters
+<dl><dt>  Collision2D</dt><dd> </dd></dl>
 
 ## See Also
 
