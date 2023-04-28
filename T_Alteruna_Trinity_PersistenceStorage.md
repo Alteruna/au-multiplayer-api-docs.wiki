@@ -1,7 +1,7 @@
 # PersistenceStorage Class
 
 
-Works similar to Unity's Network prefs, but stores data in cloud.
+Works similar to Unity's PlayerPrefs, but stores data in cloud.
 
 
 
