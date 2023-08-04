@@ -1,13 +1,13 @@
 # RoomListUpdated Field
 
 
-Event invoked after the AvailableRooms list is updated by the server.
+Event invoked when the AvailableRooms list is modified.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#

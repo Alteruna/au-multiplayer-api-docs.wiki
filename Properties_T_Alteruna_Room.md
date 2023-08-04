@@ -28,7 +28,7 @@
 <td>Defines if this <code>Room</code> requires a pin to enter.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Room_Users">Users</a></td>
-<td>The Users currently in this <code>Room</code>.</td></tr>
+<td>The Users currently in this <code>Room</code>. Only gets populated if in the same <code>Room</code>.</td></tr>
 </table>
 
 ## See Also

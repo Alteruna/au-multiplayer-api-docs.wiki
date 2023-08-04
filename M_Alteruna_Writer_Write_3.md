@@ -1,23 +1,23 @@
-# Write(Int32) Method
+# Write(Guid) Method
 
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
 public void Write(
-	int value
+	Guid guid
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd> </dd></dl>
+<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.guid" target="_blank" rel="noopener noreferrer">Guid</a></dt><dd> </dd></dl>
 
 ## See Also
 

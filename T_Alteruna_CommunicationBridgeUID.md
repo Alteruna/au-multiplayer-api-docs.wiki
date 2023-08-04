@@ -7,7 +7,7 @@ Holds references and methods for communications with active `Multiplayer` and `U
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -60,6 +60,9 @@ public abstract class CommunicationBridgeUID : CommunicationBridge,
 <td>Release ownership of this <code>Synchronizable so that others can take ownership of it.</code></td></tr>
 <tr>
 <td><a href="M_Alteruna_CommunicationBridgeUID_Reset">Reset</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_CommunicationBridgeUID_ResetUid">ResetUid</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_CommunicationBridgeUID_Serialize">Serialize</a></td>

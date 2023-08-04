@@ -6,7 +6,7 @@
 ## Fields
 <table>
 <tr>
-<td><a href="F_Alteruna_Avatar_IsMe">IsMe</a></td>
+<td><a href="F_Alteruna_Avatar_IsOwner">IsOwner</a></td>
 <td>Describes if this <code>Avatar</code> represents the local player or not.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Avatar_IsPossessed">IsPossessed</a></td>
@@ -17,9 +17,6 @@
 <tr>
 <td><a href="F_Alteruna_Avatar_OnUnpossessed">OnUnpossessed</a></td>
 <td>On Avatar unpossess.</td></tr>
-<tr>
-<td><a href="F_Alteruna_Avatar_Possessor">Possessor</a></td>
-<td><code>User</code> that posses the <code>Avatar</code>. Null when unprocessed.</td></tr>
 </table>
 
 ## See Also

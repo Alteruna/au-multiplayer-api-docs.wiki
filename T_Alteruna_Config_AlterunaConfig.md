@@ -1,0 +1,43 @@
+# AlterunaConfig Class
+
+
+Configuration for Alteruna. The settings are accessed from the project settings under Alteruna Multiplayer.
+
+
+
+## Definition
+**Namespace:** <a href="N_Alteruna_Config">Alteruna.Config</a>  
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+
+**C#**
+``` C#
+public class AlterunaConfig : ScriptableObject
+```
+
+<table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  ScriptableObject  →  AlterunaConfig</td></tr>
+</table>
+
+
+
+## Constructors
+<table>
+<tr>
+<td><a href="M_Alteruna_Config_AlterunaConfig__ctor">AlterunaConfig</a></td>
+<td> </td></tr>
+</table>
+
+## Properties
+<table>
+<tr>
+<td><a href="P_Alteruna_Config_AlterunaConfig_ConnectOnStart">ConnectOnStart</a></td>
+<td>Automatically connect to alteruna services on start.</td></tr>
+<tr>
+<td><a href="P_Alteruna_Config_AlterunaConfig_SimpleAttributes">SimpleAttributes</a></td>
+<td>Simple attributes changed the method of invoking attributes for all clients. Simply calling the method will resolve in the attribute being invoked on all clients (inclusive).</td></tr>
+</table>
+
+## See Also
+
+
+#### Reference
+<a href="N_Alteruna_Config">Alteruna.Config Namespace</a>  

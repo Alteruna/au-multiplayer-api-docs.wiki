@@ -1,11 +1,13 @@
 # Service Class
 
 
+Alteruna service class.
+
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -87,7 +89,10 @@ public class Service
 <td><a href="M_Alteruna_Service_Update">Update</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_Service_VerifyApplicationID">VerifyApplicationID</a></td>
+<td><a href="M_Alteruna_Service_VerifyApplicationID">VerifyApplicationID(Guid, LogBase)</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Service_VerifyApplicationID_1">VerifyApplicationID(String, LogBase)</a></td>
 <td> </td></tr>
 </table>
 

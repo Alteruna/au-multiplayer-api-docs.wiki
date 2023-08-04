@@ -7,7 +7,7 @@ Class `UnityReader` is used to write Unity types to a `Reader`.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -22,11 +22,38 @@ public static class UnityReader
 ## Methods
 <table>
 <tr>
+<td><a href="M_Alteruna_UnityReader_ReadBounds">ReadBounds</a></td>
+<td>Read Bounds from a Reader.</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadBoundsInt">ReadBoundsInt</a></td>
+<td>Read BoundsInt from a Reader.</td></tr>
+<tr>
 <td><a href="M_Alteruna_UnityReader_ReadColor">ReadColor</a></td>
 <td>Read Color from a Reader.</td></tr>
 <tr>
+<td><a href="M_Alteruna_UnityReader_ReadColor32">ReadColor32</a></td>
+<td>Read Color32 from a Reader.</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadPlane">ReadPlane</a></td>
+<td>Read Plane from a Reader.</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadPose">ReadPose</a></td>
+<td>Read Pose from a Reader.</td></tr>
+<tr>
 <td><a href="M_Alteruna_UnityReader_ReadQuaternion">ReadQuaternion</a></td>
 <td>Read Quaternion from a Reader.</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadRay">ReadRay</a></td>
+<td>Read Ray from a Reader.</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadRay2D">ReadRay2D</a></td>
+<td>Read Ray2D from a Reader.</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadRect">ReadRect</a></td>
+<td>Read Rect from a Reader.</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityReader_ReadRectInt">ReadRectInt</a></td>
+<td>Read RectInt from a Reader.</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityReader_ReadVector2">ReadVector2</a></td>
 <td>Read Vector2 from a Reader.</td></tr>

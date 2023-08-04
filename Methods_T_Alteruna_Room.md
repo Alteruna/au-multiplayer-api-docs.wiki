@@ -10,7 +10,7 @@
 <td>Destroy room from server.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Room_GetUserCount">GetUserCount</a></td>
-<td> </td></tr>
+<td>Amount of users in this <code>Room</code>.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Room_Join">Join()</a></td>
 <td>Attempt to join this <code>Room</code>.</td></tr>

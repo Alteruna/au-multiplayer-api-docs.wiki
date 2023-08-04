@@ -1,4 +1,7 @@
 # HasSynchroniable Method
+<blockquote><strong>Note: This API is now obsolete.</strong></blockquote>
+
+
 
 
 Whether Alteruna Multiplayer currently has a Synchronizable with the specified UniqueID registered.
@@ -7,10 +10,11 @@ Whether Alteruna Multiplayer currently has a Synchronizable with the specified U
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
+[ObsoleteAttribute("Use IsRegistered instead.")]
 public bool HasSynchroniable(
 	Guid id
 )

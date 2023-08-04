@@ -24,7 +24,7 @@ Primary namespace for Alteruna Multiplayer
 <td>Class <code>Bucket</code> is a collection of players used to define NetLOD behaviour.</td></tr>
 <tr>
 <td><a href="T_Alteruna_BucketBehavior">BucketBehavior</a></td>
-<td> </td></tr>
+<td>Behavior of a LOD bucket.</td></tr>
 <tr>
 <td><a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a></td>
 <td> </td></tr>
@@ -33,16 +33,16 @@ Primary namespace for Alteruna Multiplayer
 <td>Holds references and methods for communications with active <code>Multiplayer</code> and <code>UID</code> components.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Encryption">Encryption</a></td>
-<td> </td></tr>
+<td>Simple encryption that does not make increase the size of the data transmitted.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Endpoint">Endpoint</a></td>
-<td> </td></tr>
+<td>Device endpoint.</td></tr>
 <tr>
 <td><a href="T_Alteruna_InputSynchronizable">InputSynchronizable</a></td>
 <td>Synchronize inputs (255 buttons and 255 axis maximum) The input vales will update on this and other clients simultaneously.</td></tr>
 <tr>
 <td><a href="T_Alteruna_InterpolationTransformSynchronizable">InterpolationTransformSynchronizable</a></td>
-<td> </td></tr>
+<td>Interpolate transform position and rotation using selected interpolation method.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Multiplayer">Multiplayer</a></td>
 <td>The component <code>Multiplayer</code> gives access to all functionality and communication for Alteruna Multiplayer.</td></tr>
@@ -63,13 +63,13 @@ Primary namespace for Alteruna Multiplayer
 <td>Control and synchronizes an object's position through physics simulation.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Room">Room</a></td>
-<td> </td></tr>
+<td>The <code>Room</code> class defines a room in the network. Users can join and leave rooms and send data to all other users in the same room.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Service">Service</a></td>
-<td> </td></tr>
+<td>Alteruna service class.</td></tr>
 <tr>
 <td><a href="T_Alteruna_ServiceState">ServiceState</a></td>
-<td> </td></tr>
+<td>Handle states and events for alternate service.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Spawner">Spawner</a></td>
 <td>Class <code>Spawner</code> defines a component which can instantiate and destroy objects on all clients in the Room simultaneously.</td></tr>
@@ -90,7 +90,7 @@ Primary namespace for Alteruna Multiplayer
 <td>Synchronise target Method.</td></tr>
 <tr>
 <td><a href="T_Alteruna_SynchronizableCommon">SynchronizableCommon</a></td>
-<td> </td></tr>
+<td>Contains common classes for synchronizables that should not be used directly used in a Unity project.</td></tr>
 <tr>
 <td><a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon</a></td>
 <td>Common Rigidbody synchronizable methods and.</td></tr>
@@ -133,45 +133,45 @@ Primary namespace for Alteruna Multiplayer
 <td>Combines the IAdaptiveSerializable and the IUniqueID interface.</td></tr>
 <tr>
 <td><a href="T_Alteruna_IInput">IInput</a></td>
-<td> </td></tr>
+<td>Alteruna Input interface. Can be used to create a custom synced input system.</td></tr>
 <tr>
 <td><a href="T_Alteruna_IServiceListener">IServiceListener</a></td>
-<td> </td></tr>
+<td>Service event listener interface.</td></tr>
 <tr>
 <td><a href="T_Alteruna_IServiceStateListener">IServiceStateListener</a></td>
-<td> </td></tr>
+<td>Service state event listener interface.</td></tr>
 <tr>
 <td><a href="T_Alteruna_IUniqueID">IUniqueID</a></td>
-<td>Class <code>UniqueID</code> defines an application-wide unique ID for identifying objects to be synced between Users in a Room.</td></tr>
+<td>Class <code>UniqueID</code> defines an application-wide unique ID for identifying objects deciding where to rout data in a Room.</td></tr>
 </table>
 
 ## Delegates
 <table>
 <tr>
 <td><a href="T_Alteruna_RemoteProcedure">RemoteProcedure</a></td>
-<td> </td></tr>
+<td>RPC delegate.</td></tr>
 <tr>
 <td><a href="T_Alteruna_RemoteProcedureAck">RemoteProcedureAck</a></td>
-<td> </td></tr>
+<td>RPC ack delegate.</td></tr>
 <tr>
 <td><a href="T_Alteruna_RemoteProcedureReply">RemoteProcedureReply</a></td>
-<td> </td></tr>
+<td>RPC reply delegate.</td></tr>
 </table>
 
 ## Enumerations
 <table>
 <tr>
 <td><a href="T_Alteruna_AttributesSync_LocalBehavior">AttributesSync.LocalBehavior</a></td>
-<td> </td></tr>
+<td>Behaviour of local invocation of remote methods.</td></tr>
 <tr>
 <td><a href="T_Alteruna_AvatarBehavior">AvatarBehavior</a></td>
-<td> </td></tr>
+<td>Behavior for avatar spawning.</td></tr>
 <tr>
 <td><a href="T_Alteruna_InterpolationTransformSynchronizable_InterpolationMethodType">InterpolationTransformSynchronizable.InterpolationMethodType</a></td>
-<td> </td></tr>
+<td>Methods for interpolate, extrapolate, and other.</td></tr>
 <tr>
 <td><a href="T_Alteruna_InterpolationTransformSynchronizable_LocalBehaviourType">InterpolationTransformSynchronizable.LocalBehaviourType</a></td>
-<td> </td></tr>
+<td>Behavior of how to polate transform locally.</td></tr>
 <tr>
 <td><a href="T_Alteruna_SyncedKey_KeyMode">SyncedKey.KeyMode</a></td>
 <td>Key behavior mode</td></tr>

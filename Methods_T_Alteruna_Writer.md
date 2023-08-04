@@ -15,19 +15,25 @@
 <td><a href="M_Alteruna_Writer_Write_2">Write(Byte[])</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_Writer_Write_3">Write(Int32)</a></td>
+<td><a href="M_Alteruna_Writer_Write_3">Write(Guid)</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_Writer_Write_4">Write(Single)</a></td>
+<td><a href="M_Alteruna_Writer_Write_4">Write(Int16)</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_Writer_Write_5">Write(String)</a></td>
+<td><a href="M_Alteruna_Writer_Write_5">Write(Int32)</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_Writer_Write_6">Write(UInt16)</a></td>
+<td><a href="M_Alteruna_Writer_Write_6">Write(Single)</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_Writer_Write_7">Write(UInt32)</a></td>
+<td><a href="M_Alteruna_Writer_Write_7">Write(String)</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Writer_Write_8">Write(UInt16)</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Writer_Write_9">Write(UInt32)</a></td>
 <td> </td></tr>
 </table>
 
@@ -35,24 +41,51 @@
 <table>
 <tr>
 <td><a href="M_Alteruna_UnityWriter_Write">Write</a></td>
-<td>Write a Color (RGBA) to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<td>Write a Bounds to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityWriter_Write_1">Write</a></td>
-<td>Write a Quaternion to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<td>Write a BoundsInt to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityWriter_Write_2">Write</a></td>
-<td>Write a Vector2 to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<td>Write a Color (RGBA) to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityWriter_Write_3">Write</a></td>
-<td>Write a Vector2Int to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<td>Write a Color32 (RGBA) to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityWriter_Write_4">Write</a></td>
-<td>Write a Vector3 to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<td>Write a Plane to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityWriter_Write_5">Write</a></td>
-<td>Write a Vector3Int to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<td>Write a Pose to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UnityWriter_Write_6">Write</a></td>
+<td>Write a Quaternion to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityWriter_Write_7">Write</a></td>
+<td>Write a Ray to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityWriter_Write_8">Write</a></td>
+<td>Write a Ray2D to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityWriter_Write_9">Write</a></td>
+<td>Write a Rect to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityWriter_Write_10">Write</a></td>
+<td>Write a RectInt to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityWriter_Write_11">Write</a></td>
+<td>Write a Vector2 to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityWriter_Write_12">Write</a></td>
+<td>Write a Vector2Int to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityWriter_Write_13">Write</a></td>
+<td>Write a Vector3 to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityWriter_Write_14">Write</a></td>
+<td>Write a Vector3Int to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
+<tr>
+<td><a href="M_Alteruna_UnityWriter_Write_15">Write</a></td>
 <td>Write a Vector4 to a Writer.<br />(Defined by <a href="T_Alteruna_UnityWriter">UnityWriter</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_Encryption_WriteEncrypted">WriteEncrypted</a></td>

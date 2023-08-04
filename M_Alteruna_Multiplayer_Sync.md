@@ -1,4 +1,4 @@
-# Sync(Guid, Reliability) Method
+# Sync(CommunicationBridgeUID, Reliability) Method
 
 
 Synchronize a specific Synchronizable through Alteruna Multiplayer.
@@ -7,12 +7,12 @@ Synchronize a specific Synchronizable through Alteruna Multiplayer.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
 public void Sync(
-	Guid id,
+	CommunicationBridgeUID communicationBridgeUid,
 	Reliability reliability = Reliability.Unreliable
 )
 ```
@@ -20,7 +20,7 @@ public void Sync(
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.guid" target="_blank" rel="noopener noreferrer">Guid</a></dt><dd>The UniqueID of the Synchronizable to synchronize.</dd><dt>  Reliability  (Optional)</dt><dd> </dd></dl>
+<dl><dt>  <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a></dt><dd>Class inherent from CommunicationBridgeUID.</dd><dt>  Reliability  (Optional)</dt><dd> </dd></dl>
 
 ## See Also
 

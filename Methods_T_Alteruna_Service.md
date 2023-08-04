@@ -54,7 +54,10 @@
 <td><a href="M_Alteruna_Service_Update">Update</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_Service_VerifyApplicationID">VerifyApplicationID</a></td>
+<td><a href="M_Alteruna_Service_VerifyApplicationID">VerifyApplicationID(Guid, LogBase)</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Service_VerifyApplicationID_1">VerifyApplicationID(String, LogBase)</a></td>
 <td> </td></tr>
 </table>
 

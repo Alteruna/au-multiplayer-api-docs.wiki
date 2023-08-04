@@ -12,6 +12,9 @@
 <td><a href="M_Alteruna_IServiceListener_OnEndpointDisconnected">OnEndpointDisconnected</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="M_Alteruna_IServiceListener_OnLatencyUpdate">OnLatencyUpdate</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="M_Alteruna_IServiceListener_OnNetworkError">OnNetworkError</a></td>
 <td> </td></tr>
 <tr>

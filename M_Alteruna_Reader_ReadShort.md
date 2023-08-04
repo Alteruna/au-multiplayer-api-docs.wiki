@@ -1,0 +1,25 @@
+# ReadShort Method
+
+
+
+
+## Definition
+**Namespace:** <a href="N_Alteruna">Alteruna</a>  
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+
+**C#**
+``` C#
+public short ReadShort()
+```
+
+
+
+#### Return Value
+<a href="https://learn.microsoft.com/dotnet/api/system.int16" target="_blank" rel="noopener noreferrer">Int16</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_Alteruna_Reader">Reader Class</a>  
+<a href="N_Alteruna">Alteruna Namespace</a>  

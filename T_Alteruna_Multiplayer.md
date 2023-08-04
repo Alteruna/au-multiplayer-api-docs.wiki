@@ -7,7 +7,7 @@ The component `Multiplayer` gives access to all functionality and communication 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -21,9 +21,6 @@ public class Multiplayer : MonoBehaviour
 
 ## Properties
 <table>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_ApplicationID">ApplicationID</a></td>
-<td>The Application ID of this application.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Multiplayer_AvailableRooms">AvailableRooms</a></td>
 <td>A list of all the currently available Rooms on the server.</td></tr>
@@ -53,8 +50,8 @@ public class Multiplayer : MonoBehaviour
 ## Methods
 <table>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Awake">Awake</a></td>
-<td> </td></tr>
+<td><a href="M_Alteruna_Multiplayer_Connect">Connect</a></td>
+<td>Connect to the Alteruna service manually when the config ConnectOnStart is disabled.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_CreateRoom">CreateRoom</a></td>
 <td>Create a new room.</td></tr>
@@ -80,29 +77,47 @@ public class Multiplayer : MonoBehaviour
 <td><a href="M_Alteruna_Multiplayer_GetAvatars">GetAvatars</a></td>
 <td>Get all Users from current room.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_GetGameObjectById_1">GetGameObjectById(Guid)</a></td>
+<td>Get a Unity GameObject through its UID.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetGameObjectById">GetGameObjectById(IUniqueID)</a></td>
+<td>Get a Unity GameObject through its UniqueID.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_GetLastBlockResponse">GetLastBlockResponse</a></td>
 <td>Get reason for connection block.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetSynchronizable">GetSynchronizable</a></td>
 <td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_GetUser">GetUser(String)</a></td>
+<td><a href="M_Alteruna_Multiplayer_GetUser">GetUser()</a></td>
+<td>Get your own User.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetUser_1">GetUser(Int32)</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetUser_2">GetUser(String)</a></td>
 <td>Get User by name.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_GetUser_1">GetUser(UInt16)</a></td>
+<td><a href="M_Alteruna_Multiplayer_GetUser_3">GetUser(UInt16)</a></td>
 <td>Get User by index.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUsers">GetUsers</a></td>
 <td>Get all Users from current room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_HasSynchroniable">HasSynchroniable</a></td>
-<td>Whether Alteruna Multiplayer currently has a Synchronizable with the specified UniqueID registered.</td></tr>
+<td>Whether Alteruna Multiplayer currently has a Synchronizable with the specified UniqueID registered.<br /><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_InvokeRemoteProcedure">InvokeRemoteProcedure(String, UserId, ProcedureParameters, ISerializable, Reliability, RemoteProcedureReply, RemoteProcedureAck)</a></td>
 <td>Invoke a Remote Procedure Call (RPC).</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_InvokeRemoteProcedure_1">InvokeRemoteProcedure(String, UInt16, ProcedureParameters, ISerializable, Reliability, RemoteProcedureReply, RemoteProcedureAck)</a></td>
 <td>Invoke a Remote Procedure Call (RPC).</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_IsRegistered_1">IsRegistered(Guid)</a></td>
+<td>Check is specified UID registered.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_IsRegistered">IsRegistered(IUniqueID)</a></td>
+<td>Check is specified the UniqueID registered.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_JoinFirstAvailable">JoinFirstAvailable</a></td>
 <td>Join any available room. Only join rooms that is not full, does not have pin code, and is not invite only.</td></tr>
@@ -143,32 +158,44 @@ public class Multiplayer : MonoBehaviour
 <td><a href="M_Alteruna_Multiplayer_ReplyRemoteProcedure">ReplyRemoteProcedure</a></td>
 <td>Reply to a Remote Procedure Called by another User.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_SendToBucket">SendToBucket</a></td>
-<td>Synchronize a specific Synchronizable to all Users within a specific bucket.</td></tr>
+<td><a href="M_Alteruna_Multiplayer_SendToBucket">SendToBucket(CommunicationBridgeUID, Int32)</a></td>
+<td>Synchronize a specific CommunicationBridgeUID to all Users within a specific bucket.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_SendToBucket_3">SendToBucket(Guid, Int32)</a></td>
+<td>Synchronize a specific UID to all Users within a specific bucket.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_SendToBucket_1">SendToBucket(IAdaptiveSerializableUniqueID, Int32)</a></td>
+<td>Synchronize a specific object implementing IAdaptiveSerializableUniqueID to all Users within a specific bucket.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_SendToBucket_2">SendToBucket(IUniqueID, Int32)</a></td>
+<td>Synchronize a specific object implementing IUniqueID to all Users within a specific bucket.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_SetUsername">SetUsername</a></td>
 <td>Sets new username if the user is not in a room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_SoftReset">SoftReset</a></td>
-<td> </td></tr>
+<td>Reset some internal fields regrading connection to their default values.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_SpawnAvatar">SpawnAvatar</a></td>
 <td>Spawn your avatar.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Start">Start</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_Sync">Sync(Guid, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync">Sync(CommunicationBridgeUID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(Guid, List(UInt16), Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_3">Sync(Guid, Reliability)</a></td>
+<td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(IAdaptiveSerializableUniqueID, Reliability)</a></td>
+<td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_Sync_2">Sync(IUniqueID, Reliability)</a></td>
+<td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_Sync_4">Sync(Guid, List(UInt16), Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_UnlockRoom">UnlockRoom</a></td>
 <td>Unlock current room.</td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_Update">Update</a></td>
-<td> </td></tr>
 </table>
 
 ## Fields
@@ -178,7 +205,7 @@ public class Multiplayer : MonoBehaviour
 <td>The prefab to spawn as an Avatar if SpawnAvatarOnJoin is true.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_AvatarSpawning">AvatarSpawning</a></td>
-<td>Whether an Avatar should be spawned when joining a Room.</td></tr>
+<td>Avatar spawning behavior.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_AvatarSpawnLocation">AvatarSpawnLocation</a></td>
 <td>The location at which to spawn Avatars.</td></tr>
@@ -196,22 +223,22 @@ public class Multiplayer : MonoBehaviour
 <td>Event invoked after disconnecting from a server.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_ForceSynced">ForceSynced</a></td>
-<td>Event invoked when a Synchronizable is synced forcefully.</td></tr>
+<td>Forced synced event.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_JoinRejected">JoinRejected</a></td>
 <td>Event invoked on join event rejected with a rejection reason.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_LockAquired">LockAquired</a></td>
-<td>Event invoked when a Synchronizable successfully recieves ownership.</td></tr>
+<td>Event invoked when successfully receives ownership for any object.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_LockDenied">LockDenied</a></td>
-<td>Event invoked when an attempt to gain ownership over a Synchronizable is denied.</td></tr>
+<td>Event invoked when an attempt to gain ownership over a object is denied.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_LockRequested">LockRequested</a></td>
-<td>Event invoked when a Synchronizable requests ownership.</td></tr>
+<td>Event invoked on ownership requests.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_LockUnlocked">LockUnlocked</a></td>
-<td>Event invoked when a Synchronizable releases its ownership.</td></tr>
+<td>Event invoked when a object releases its ownership.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_LogLevel">LogLevel</a></td>
 <td>The lowest level of logs to print to the console.</td></tr>
@@ -223,28 +250,28 @@ public class Multiplayer : MonoBehaviour
 <td>Event invoked if any network related errors occur.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_NetworkPrefs">NetworkPrefs</a></td>
-<td> </td></tr>
+<td>Similar to Unity's PlayerPrefs, but stores data in the cloud. It is recommended to use its asynchronous methods.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OtherUserJoined">OtherUserJoined</a></td>
-<td>Event invoked after another User joined the Room.</td></tr>
+<td>Event invoked when other User joined the Room. When joining a room, this event will be invoked for every User already in the Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OtherUserLeft">OtherUserLeft</a></td>
 <td>Event invoked after another User left the Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_PacketReceived">PacketReceived</a></td>
-<td>Event invoked when a Synchronizable recieves data from another User.</td></tr>
+<td>Receive packet event.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_PacketSent">PacketSent</a></td>
-<td>Event invoked when a Synchronizable sends its data.</td></tr>
+<td>Send packet event.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_RoomJoined">RoomJoined</a></td>
 <td>Event invoked after successfully joining a Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_RoomLeft">RoomLeft</a></td>
-<td>Event invoked after successfully leaving a room.</td></tr>
+<td>Event invoked on successfully leaving a room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_RoomListUpdated">RoomListUpdated</a></td>
-<td>Event invoked after the AvailableRooms list is updated by the server.</td></tr>
+<td>Event invoked when the AvailableRooms list is modified.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_SpawnAvatarPerIndex">SpawnAvatarPerIndex</a></td>
 <td>Weather Avatars should be spawned in different locations based on their index in the Room.</td></tr>

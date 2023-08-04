@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -22,7 +22,7 @@ public class CommunicationBridge : MonoBehaviour
 <table>
 <tr>
 <td><a href="M_Alteruna_CommunicationBridge_OnEnable">OnEnable</a></td>
-<td> </td></tr>
+<td>Collects <code>Multiplayer</code> reference.</td></tr>
 <tr>
 <td><a href="M_Alteruna_CommunicationBridge_Reset">Reset</a></td>
 <td> </td></tr>
@@ -44,7 +44,7 @@ void OnEnable() => SetMultiplayerComponent();
 <table>
 <tr>
 <td><a href="F_Alteruna_CommunicationBridge_Multiplayer">Multiplayer</a></td>
-<td> </td></tr>
+<td>Reference to Multiplayer controller component. sets in <code>OnEnable</code> unless hidden.</td></tr>
 </table>
 
 ## See Also

@@ -1,11 +1,13 @@
 # ServiceState Class
 
 
+Handle states and events for alternate service.
+
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -21,37 +23,28 @@ public class ServiceState
 <table>
 <tr>
 <td><a href="M_Alteruna_ServiceState_GetCodecForId">GetCodecForId</a></td>
-<td> </td></tr>
+<td>Get <code>AdaptiveSerializable</code> for a given codec id.</td></tr>
 <tr>
 <td><a href="M_Alteruna_ServiceState_InvokeRemoteProcedure">InvokeRemoteProcedure(String, UserId, ProcedureParameters, ISerializable, Reliability, RemoteProcedureReply, RemoteProcedureAck)</a></td>
-<td> </td></tr>
+<td>Invoke a Remote Procedure Call (RPC).</td></tr>
 <tr>
 <td><a href="M_Alteruna_ServiceState_InvokeRemoteProcedure_1">InvokeRemoteProcedure(String, UInt16, ProcedureParameters, ISerializable, Reliability, RemoteProcedureReply, RemoteProcedureAck)</a></td>
-<td> </td></tr>
+<td>Invoke a Remote Procedure Call (RPC).</td></tr>
 <tr>
 <td><a href="M_Alteruna_ServiceState_MulticastRemoteProcedure">MulticastRemoteProcedure</a></td>
-<td> </td></tr>
+<td>Invoke a Remote Procedure Call (RPC) for multiple Users.</td></tr>
 <tr>
 <td><a href="M_Alteruna_ServiceState_RegisterRemoteProcedure">RegisterRemoteProcedure</a></td>
-<td> </td></tr>
+<td>Register a Remote Procedure.</td></tr>
 <tr>
 <td><a href="M_Alteruna_ServiceState_ReplyRemoteProcedure">ReplyRemoteProcedure</a></td>
-<td> </td></tr>
+<td>Reply to a Remote Procedure Called by another User.</td></tr>
 <tr>
 <td><a href="M_Alteruna_ServiceState_Sync">Sync(Guid, IAdaptiveSerializable, Reliability)</a></td>
-<td> </td></tr>
+<td>Adds given UID and <code>IAdaptiveSerializable</code> to the service state's upcoming package.</td></tr>
 <tr>
 <td><a href="M_Alteruna_ServiceState_Sync_1">Sync(Guid, IAdaptiveSerializable, List(UInt16), Reliability)</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_ServiceState_TryLockResource">TryLockResource</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_ServiceState_UnlockResource">UnlockResource</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_ServiceState_WaitLockResource">WaitLockResource</a></td>
-<td> </td></tr>
+<td>Adds given UID and <code>IAdaptiveSerializable</code> to the service state's upcoming package to given users.</td></tr>
 </table>
 
 ## Fields

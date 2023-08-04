@@ -1,11 +1,13 @@
 # Room Class
 
 
+The `Room` class defines a room in the network. Users can join and leave rooms and send data to all other users in the same room.
+
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -42,7 +44,7 @@ public class Room
 <td>Defines if this <code>Room</code> requires a pin to enter.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Room_Users">Users</a></td>
-<td>The Users currently in this <code>Room</code>.</td></tr>
+<td>The Users currently in this <code>Room</code>. Only gets populated if in the same <code>Room</code>.</td></tr>
 </table>
 
 ## Methods
@@ -52,7 +54,7 @@ public class Room
 <td>Destroy room from server.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Room_GetUserCount">GetUserCount</a></td>
-<td> </td></tr>
+<td>Amount of users in this <code>Room</code>.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Room_Join">Join()</a></td>
 <td>Attempt to join this <code>Room</code>.</td></tr>

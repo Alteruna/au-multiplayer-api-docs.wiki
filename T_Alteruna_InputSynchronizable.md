@@ -7,7 +7,7 @@ Synchronize inputs (255 buttons and 255 axis maximum) The input vales will updat
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -87,11 +87,20 @@ public class SyncedPlayerMovement : MonoBehaviour
 <td><a href="M_Alteruna_InputSynchronizable_GetIndexOfKey">GetIndexOfKey</a></td>
 <td>Get index of a registered <code>keyCode</code>. If the target <code>keyCode</code> dos not exist it returns <code>-1</code></td></tr>
 <tr>
+<td><a href="M_Alteruna_InputSynchronizable_Posses">Posses</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="M_Alteruna_InputSynchronizable_TryGetIndexOfAxis">TryGetIndexOfAxis</a></td>
 <td>Attempts to get index of a registered <code>keyCode</code>. If the target <code>keyCode</code> dos not exist, return <code>false</code> and <code>index</code> will be 0</td></tr>
 <tr>
 <td><a href="M_Alteruna_InputSynchronizable_TryGetIndexOfKey">TryGetIndexOfKey</a></td>
 <td>Attempts to get index of a registered <code>keyCode</code>. If the target <code>keyCode</code> dos not exist, return <code>false</code> and <code>index</code> will be 0</td></tr>
+<tr>
+<td><a href="M_Alteruna_InputSynchronizable_Unposses">Unposses()</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_InputSynchronizable_Unposses_1">Unposses(User)</a></td>
+<td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_InputSynchronizable_Update">Update</a></td>
 <td> </td></tr>
@@ -99,9 +108,6 @@ public class SyncedPlayerMovement : MonoBehaviour
 
 ## Fields
 <table>
-<tr>
-<td><a href="F_Alteruna_InputSynchronizable_Avatar">Avatar</a></td>
-<td>A reference to a avatar owner object.</td></tr>
 <tr>
 <td><a href="F_Alteruna_InputSynchronizable_UseLocalInput">UseLocalInput</a></td>
 <td>Whether to use local input or use reply as input. When false, all clients including the sender will receive inputs simultaneously. (assuming identical connection)</td></tr>

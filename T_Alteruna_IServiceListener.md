@@ -1,11 +1,13 @@
 # IServiceListener Interface
 
 
+Service event listener interface.
+
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -21,6 +23,9 @@ public interface IServiceListener
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceListener_OnEndpointDisconnected">OnEndpointDisconnected</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_IServiceListener_OnLatencyUpdate">OnLatencyUpdate</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceListener_OnNetworkError">OnNetworkError</a></td>

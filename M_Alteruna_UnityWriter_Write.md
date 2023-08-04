@@ -1,26 +1,26 @@
-# Write(Writer, Color) Method
+# Write(Writer, Bounds) Method
 
 
-Write a Color (RGBA) to a Writer.
+Write a Bounds to a Writer.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
 public static void Write(
 	this Writer writer,
-	Color color
+	Bounds bounds
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_Writer">Writer</a></dt><dd>Writer</dd><dt>  Color</dt><dd>Value</dd></dl>
+<dl><dt>  <a href="T_Alteruna_Writer">Writer</a></dt><dd>Writer</dd><dt>  Bounds</dt><dd>Value</dd></dl>
 
 #### Usage Note
 In Visual Basic and C#, you can call this method as an instance method on any object of type <a href="T_Alteruna_Writer">Writer</a>. When you use instance method syntax to call this method, omit the first parameter. For more information, see <a href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods" target="_blank" rel="noopener noreferrer">

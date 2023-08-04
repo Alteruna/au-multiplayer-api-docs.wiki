@@ -9,10 +9,10 @@
 <td><a href="F_Alteruna_UniqueAvatarColor_Avatar">Avatar</a></td>
 <td>A reference to a avatar owner object.</td></tr>
 <tr>
-<td><a href="F_Alteruna_UniqueAvatarColor_meshes">meshes</a></td>
+<td><a href="F_Alteruna_UniqueAvatarColor_Renderers">Renderers</a></td>
 <td>References to mesh renderers to be affected by hue changes.</td></tr>
 <tr>
-<td><a href="F_Alteruna_UniqueAvatarColor_sprites">sprites</a></td>
+<td><a href="F_Alteruna_UniqueAvatarColor_Sprites">Sprites</a></td>
 <td>References to sprite renderers to be affected by hue changes.</td></tr>
 </table>
 

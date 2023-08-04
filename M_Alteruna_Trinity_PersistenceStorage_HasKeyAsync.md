@@ -7,7 +7,7 @@ Check if a key exists asynchronously.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna_Trinity">Alteruna.Trinity</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#

@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -22,4 +22,5 @@ public Object ReadObject()
 
 #### Reference
 <a href="T_Alteruna_Reader">Reader Class</a>  
+<a href="Overload_Alteruna_Reader_ReadObject">ReadObject Overload</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

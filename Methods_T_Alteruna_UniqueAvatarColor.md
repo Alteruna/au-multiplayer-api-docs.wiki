@@ -6,11 +6,14 @@
 ## Methods
 <table>
 <tr>
-<td><a href="M_Alteruna_UniqueAvatarColor_Awake">Awake</a></td>
+<td><a href="M_Alteruna_UniqueAvatarColor_Start">Start</a></td>
 <td>Register event and update hew of already possessed.</td></tr>
 <tr>
-<td><a href="M_Alteruna_UniqueAvatarColor_UpdateHue">UpdateHue</a></td>
+<td><a href="M_Alteruna_UniqueAvatarColor_UpdateHue">UpdateHue()</a></td>
 <td>Manually update color of objects referenced inside the <code>UniqueAvatarColor</code>.</td></tr>
+<tr>
+<td><a href="M_Alteruna_UniqueAvatarColor_UpdateHue_1">UpdateHue(UInt16)</a></td>
+<td>Manually set color of objects referenced inside the <code>UniqueAvatarColor</code>.</td></tr>
 </table>
 
 ## See Also

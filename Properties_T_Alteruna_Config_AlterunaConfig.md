@@ -1,0 +1,21 @@
+# AlterunaConfig Properties
+
+
+
+
+## Properties
+<table>
+<tr>
+<td><a href="P_Alteruna_Config_AlterunaConfig_ConnectOnStart">ConnectOnStart</a></td>
+<td>Automatically connect to alteruna services on start.</td></tr>
+<tr>
+<td><a href="P_Alteruna_Config_AlterunaConfig_SimpleAttributes">SimpleAttributes</a></td>
+<td>Simple attributes changed the method of invoking attributes for all clients. Simply calling the method will resolve in the attribute being invoked on all clients (inclusive).</td></tr>
+</table>
+
+## See Also
+
+
+#### Reference
+<a href="T_Alteruna_Config_AlterunaConfig">AlterunaConfig Class</a>  
+<a href="N_Alteruna_Config">Alteruna.Config Namespace</a>  

@@ -7,7 +7,7 @@ Get string by key. If the key does not exist or the request fails, the default v
 
 ## Definition
 **Namespace:** <a href="N_Alteruna_Trinity">Alteruna.Trinity</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#

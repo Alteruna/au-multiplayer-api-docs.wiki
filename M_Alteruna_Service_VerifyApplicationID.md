@@ -1,16 +1,16 @@
-# VerifyApplicationID Method
+# VerifyApplicationID(Guid, LogBase) Method
 
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
 public bool VerifyApplicationID(
-	string applicationID,
+	Guid applicationID,
 	LogBase log = null
 )
 ```
@@ -18,7 +18,7 @@ public bool VerifyApplicationID(
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a></dt><dd> </dd><dt>  LogBase  (Optional)</dt><dd> </dd></dl>
+<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.guid" target="_blank" rel="noopener noreferrer">Guid</a></dt><dd> </dd><dt>  LogBase  (Optional)</dt><dd> </dd></dl>
 
 #### Return Value
 <a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>
@@ -28,4 +28,5 @@ public bool VerifyApplicationID(
 
 #### Reference
 <a href="T_Alteruna_Service">Service Class</a>  
+<a href="Overload_Alteruna_Service_VerifyApplicationID">VerifyApplicationID Overload</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

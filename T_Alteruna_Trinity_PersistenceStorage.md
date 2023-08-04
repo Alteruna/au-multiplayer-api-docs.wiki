@@ -7,7 +7,7 @@ Works similar to Unity's PlayerPrefs, but stores data in cloud.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna_Trinity">Alteruna.Trinity</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -59,7 +59,7 @@ public class PersistenceStorage
 <td>Check if a key exists asynchronously.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Trinity_PersistenceStorage_List">List</a></td>
-<td>Get a dictionary of all keys and values. If called on the main thread, consider using <a href="M_Alteruna_Trinity_PersistenceStorage_ListAsync">ListAsync(StorageType)</a> instead.</td></tr>
+<td>Get a dictionary of all keys and values. If called on the main thread, consider using <a href="M_Alteruna_Trinity_PersistenceStorage_ListAsync">ListAsync(PersistenceStorage.StorageType)</a> instead.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Trinity_PersistenceStorage_List32">List32</a></td>
 <td>Get a dictionary of all 32-bit or lower keys as Int32 and values. If called on the main thread, consider using <a href="M_Alteruna_Trinity_PersistenceStorage_List32Async">List32Async()</a> instead.</td></tr>

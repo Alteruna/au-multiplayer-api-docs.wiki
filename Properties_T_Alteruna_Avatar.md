@@ -6,11 +6,14 @@
 ## Properties
 <table>
 <tr>
-<td><a href="P_Alteruna_Avatar_Possessed">Possessed</a></td>
-<td>Due for removal in 1.2.0<br /><strong>Obsolete.</strong></td></tr>
+<td><a href="P_Alteruna_Avatar_IsMe">IsMe</a></td>
+<td>Deprecated. Use <a href="F_Alteruna_Avatar_IsOwner">IsOwner</a> instead.<br /><strong>Obsolete.</strong></td></tr>
 <tr>
-<td><a href="P_Alteruna_Avatar_Unpossessed">Unpossessed</a></td>
-<td>Due for removal in 1.2.0<br /><strong>Obsolete.</strong></td></tr>
+<td><a href="P_Alteruna_Avatar_Owner">Owner</a></td>
+<td><code>User</code> that posses the <code>Avatar</code>. Null when unprocessed.</td></tr>
+<tr>
+<td><a href="P_Alteruna_Avatar_Possessor">Possessor</a></td>
+<td><code>User</code> that posses the <code>Avatar</code>. Null when unprocessed.</td></tr>
 </table>
 
 ## See Also

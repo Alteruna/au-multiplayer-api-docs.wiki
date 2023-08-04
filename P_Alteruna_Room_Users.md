@@ -1,13 +1,13 @@
 # Users Property
 
 
-The Users currently in this `Room`.
+The Users currently in this `Room`. Only gets populated if in the same `Room`.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -25,3 +25,4 @@ public List<User> Users { get; }
 #### Reference
 <a href="T_Alteruna_Room">Room Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  
+<a href="M_Alteruna_Room_GetUserCount">GetUserCount()</a>  

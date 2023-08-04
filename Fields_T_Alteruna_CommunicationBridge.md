@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td><a href="F_Alteruna_CommunicationBridge_Multiplayer">Multiplayer</a></td>
-<td> </td></tr>
+<td>Reference to Multiplayer controller component. sets in <code>OnEnable</code> unless hidden.</td></tr>
 </table>
 
 ## See Also

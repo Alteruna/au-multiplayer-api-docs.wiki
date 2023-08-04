@@ -9,6 +9,12 @@
 <td><a href="P_Alteruna_User_Index">Index</a></td>
 <td>Index of user</td></tr>
 <tr>
+<td><a href="P_Alteruna_User_IsHost">IsHost</a></td>
+<td>Get if user is considered being the host.</td></tr>
+<tr>
+<td><a href="P_Alteruna_User_Latency">Latency</a></td>
+<td>Get latency of user.</td></tr>
+<tr>
 <td><a href="P_Alteruna_User_Name">Name</a></td>
 <td>Name of user</td></tr>
 </table>

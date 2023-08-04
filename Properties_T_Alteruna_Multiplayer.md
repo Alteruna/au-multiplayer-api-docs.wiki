@@ -6,9 +6,6 @@
 ## Properties
 <table>
 <tr>
-<td><a href="P_Alteruna_Multiplayer_ApplicationID">ApplicationID</a></td>
-<td>The Application ID of this application.</td></tr>
-<tr>
 <td><a href="P_Alteruna_Multiplayer_AvailableRooms">AvailableRooms</a></td>
 <td>A list of all the currently available Rooms on the server.</td></tr>
 <tr>

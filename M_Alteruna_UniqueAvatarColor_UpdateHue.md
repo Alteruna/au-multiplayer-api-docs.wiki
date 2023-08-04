@@ -7,7 +7,7 @@ Manually update color of objects referenced inside the `UniqueAvatarColor`.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
 
 **C#**
 ``` C#
@@ -21,4 +21,5 @@ public void UpdateHue()
 
 #### Reference
 <a href="T_Alteruna_UniqueAvatarColor">UniqueAvatarColor Class</a>  
+<a href="Overload_Alteruna_UniqueAvatarColor_UpdateHue">UpdateHue Overload</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  
