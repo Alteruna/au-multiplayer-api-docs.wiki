@@ -1,6 +1,8 @@
 # CommunicationBridge Class
 
 
+Holds references and methods for communications with active `Multiplayer` component.
+
 
 
 ## Definition

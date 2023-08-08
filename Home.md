@@ -27,7 +27,7 @@ Primary namespace for Alteruna Multiplayer
 <td>Behavior of a LOD bucket.</td></tr>
 <tr>
 <td><a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a></td>
-<td> </td></tr>
+<td>Holds references and methods for communications with active <code>Multiplayer</code> component.</td></tr>
 <tr>
 <td><a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a></td>
 <td>Holds references and methods for communications with active <code>Multiplayer</code> and <code>UID</code> components.</td></tr>
