@@ -33,6 +33,9 @@
 <td><a href="M_Alteruna_IServiceStateListener_OnPacketSent">OnPacketSent</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="M_Alteruna_IServiceStateListener_OnRpcReceived">OnRpcReceived</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="M_Alteruna_IServiceStateListener_OnUnlocked">OnUnlocked</a></td>
 <td> </td></tr>
 </table>

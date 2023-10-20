@@ -37,13 +37,16 @@
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_LeaveCurrentRoom">LeaveCurrentRoom</a></td>
-<td> </td></tr>
+<td>Send to leave request to current room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_LockRoom">LockRoom</a></td>
 <td>Lock current room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_RefreshAvailableRooms">RefreshAvailableRooms</a></td>
 <td>Refresh the AvailableRooms list containing the currently available Rooms on the server.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Service_SetRoomName">SetRoomName</a></td>
+<td>Rename currently joined room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_Start">Start</a></td>
 <td> </td></tr>

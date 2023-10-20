@@ -27,8 +27,8 @@
 <td><a href="M_Alteruna_InputSynchronizable_GetIndexOfKey">GetIndexOfKey</a></td>
 <td>Get index of a registered <code>keyCode</code>. If the target <code>keyCode</code> dos not exist it returns <code>-1</code></td></tr>
 <tr>
-<td><a href="M_Alteruna_InputSynchronizable_Posses">Posses</a></td>
-<td> </td></tr>
+<td><a href="M_Alteruna_InputSynchronizable_Possessed">Possessed</a></td>
+<td><br />(Overrides <a href="M_Alteruna_CommunicationBridge_Possessed">CommunicationBridge.Possessed(Boolean, User)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_InputSynchronizable_TryGetIndexOfAxis">TryGetIndexOfAxis</a></td>
 <td>Attempts to get index of a registered <code>keyCode</code>. If the target <code>keyCode</code> dos not exist, return <code>false</code> and <code>index</code> will be 0</td></tr>
@@ -36,11 +36,8 @@
 <td><a href="M_Alteruna_InputSynchronizable_TryGetIndexOfKey">TryGetIndexOfKey</a></td>
 <td>Attempts to get index of a registered <code>keyCode</code>. If the target <code>keyCode</code> dos not exist, return <code>false</code> and <code>index</code> will be 0</td></tr>
 <tr>
-<td><a href="M_Alteruna_InputSynchronizable_Unposses">Unposses()</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_InputSynchronizable_Unposses_1">Unposses(User)</a></td>
-<td> </td></tr>
+<td><a href="M_Alteruna_InputSynchronizable_Unpossessed">Unpossessed</a></td>
+<td><br />(Overrides <a href="M_Alteruna_CommunicationBridge_Unpossessed">CommunicationBridge.Unpossessed()</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_InputSynchronizable_Update">Update</a></td>
 <td> </td></tr>

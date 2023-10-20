@@ -1,13 +1,13 @@
 # CommunicationBridgeUID Class
 
 
-Holds references and methods for communications with active `Multiplayer` and `UID` components.
+Holds references and methods for communications with active `Multiplayer` and `UID` components. Can be used to as object reference when sending packages to other clients.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -90,3 +90,4 @@ public abstract class CommunicationBridgeUID : CommunicationBridge,
 
 #### Reference
 <a href="N_Alteruna">Alteruna Namespace</a>  
+<a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  

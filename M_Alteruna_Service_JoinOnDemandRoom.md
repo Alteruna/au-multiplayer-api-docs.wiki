@@ -7,7 +7,7 @@ Create and Join a Room. The Room will close when the last player leaves the room
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#

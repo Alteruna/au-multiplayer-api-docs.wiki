@@ -7,7 +7,7 @@ Configuration for Alteruna. The settings are accessed from the project settings 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna_Config">Alteruna.Config</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -34,6 +34,9 @@ public class AlterunaConfig : ScriptableObject
 <tr>
 <td><a href="P_Alteruna_Config_AlterunaConfig_SimpleAttributes">SimpleAttributes</a></td>
 <td>Simple attributes changed the method of invoking attributes for all clients. Simply calling the method will resolve in the attribute being invoked on all clients (inclusive).</td></tr>
+<tr>
+<td><a href="P_Alteruna_Config_AlterunaConfig_Transport">Transport</a></td>
+<td>Target network transportation layer to utilize. WebSocket only works in WebGL builds. TCP is compatible with WebSocket.</td></tr>
 </table>
 
 ## See Also

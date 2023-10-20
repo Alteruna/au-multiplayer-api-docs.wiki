@@ -7,7 +7,7 @@ Get name and index in a string. Returns "Unprocessed" when IsPossessed is false.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -18,7 +18,7 @@ public override string ToString()
 
 #### Return Value
 <a href="https://learn.microsoft.com/dotnet/api/system.string" target="_blank" rel="noopener noreferrer">String</a>  
-possessors User.ToString() when possessed, otherwise returns "Unprocessed".
+possessors User.ToString() when possessed, otherwise returns "Unpossessed".
 
 ## See Also
 

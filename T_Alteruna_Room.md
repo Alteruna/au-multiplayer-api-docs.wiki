@@ -7,7 +7,7 @@ The `Room` class defines a room in the network. Users can join and leave rooms a
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -63,7 +63,7 @@ public class Room
 <td>Attempt to join this <code>Room</code> using a pin.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Room_Leave">Leave</a></td>
-<td>Attempt to leave this <code>Room</code>.</td></tr>
+<td>Send to leave request to current <code>Room</code>.</td></tr>
 </table>
 
 ## See Also

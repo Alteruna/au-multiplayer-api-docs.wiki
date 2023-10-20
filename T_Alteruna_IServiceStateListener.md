@@ -7,7 +7,7 @@ Service state event listener interface.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -44,6 +44,9 @@ public interface IServiceStateListener
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceStateListener_OnPacketSent">OnPacketSent</a></td>
+<td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_IServiceStateListener_OnRpcReceived">OnRpcReceived</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceStateListener_OnUnlocked">OnUnlocked</a></td>

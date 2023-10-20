@@ -7,7 +7,7 @@ Common Rigidbody synchronizable methods and.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -50,6 +50,9 @@ public class RigidbodySynchronizableCommon : Synchronizable
 <tr>
 <td><a href="M_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon_OnCollisionEnter2D">OnCollisionEnter2D</a></td>
 <td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon_Possessed">Possessed</a></td>
+<td><br />(Overrides <a href="M_Alteruna_CommunicationBridge_Possessed">CommunicationBridge.Possessed(Boolean, User)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon_Serialize">Serialize</a></td>
 <td><br />(Overrides <a href="M_Alteruna_Synchronizable_Serialize">Synchronizable.Serialize(ITransportStreamWriter, Byte, Boolean)</a>)</td></tr>

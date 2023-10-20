@@ -7,7 +7,7 @@ Synchronize inputs (255 buttons and 255 axis maximum) The input vales will updat
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -87,8 +87,8 @@ public class SyncedPlayerMovement : MonoBehaviour
 <td><a href="M_Alteruna_InputSynchronizable_GetIndexOfKey">GetIndexOfKey</a></td>
 <td>Get index of a registered <code>keyCode</code>. If the target <code>keyCode</code> dos not exist it returns <code>-1</code></td></tr>
 <tr>
-<td><a href="M_Alteruna_InputSynchronizable_Posses">Posses</a></td>
-<td> </td></tr>
+<td><a href="M_Alteruna_InputSynchronizable_Possessed">Possessed</a></td>
+<td><br />(Overrides <a href="M_Alteruna_CommunicationBridge_Possessed">CommunicationBridge.Possessed(Boolean, User)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_InputSynchronizable_TryGetIndexOfAxis">TryGetIndexOfAxis</a></td>
 <td>Attempts to get index of a registered <code>keyCode</code>. If the target <code>keyCode</code> dos not exist, return <code>false</code> and <code>index</code> will be 0</td></tr>
@@ -96,11 +96,8 @@ public class SyncedPlayerMovement : MonoBehaviour
 <td><a href="M_Alteruna_InputSynchronizable_TryGetIndexOfKey">TryGetIndexOfKey</a></td>
 <td>Attempts to get index of a registered <code>keyCode</code>. If the target <code>keyCode</code> dos not exist, return <code>false</code> and <code>index</code> will be 0</td></tr>
 <tr>
-<td><a href="M_Alteruna_InputSynchronizable_Unposses">Unposses()</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="M_Alteruna_InputSynchronizable_Unposses_1">Unposses(User)</a></td>
-<td> </td></tr>
+<td><a href="M_Alteruna_InputSynchronizable_Unpossessed">Unpossessed</a></td>
+<td><br />(Overrides <a href="M_Alteruna_CommunicationBridge_Unpossessed">CommunicationBridge.Unpossessed()</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_InputSynchronizable_Update">Update</a></td>
 <td> </td></tr>

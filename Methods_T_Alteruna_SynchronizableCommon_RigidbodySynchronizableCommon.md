@@ -27,6 +27,9 @@
 <td><a href="M_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon_OnCollisionEnter2D">OnCollisionEnter2D</a></td>
 <td> </td></tr>
 <tr>
+<td><a href="M_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon_Possessed">Possessed</a></td>
+<td><br />(Overrides <a href="M_Alteruna_CommunicationBridge_Possessed">CommunicationBridge.Possessed(Boolean, User)</a>)</td></tr>
+<tr>
 <td><a href="M_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon_Serialize">Serialize</a></td>
 <td><br />(Overrides <a href="M_Alteruna_Synchronizable_Serialize">Synchronizable.Serialize(ITransportStreamWriter, Byte, Boolean)</a>)</td></tr>
 <tr>

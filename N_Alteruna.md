@@ -27,10 +27,10 @@ Primary namespace for Alteruna Multiplayer
 <td>Behavior of a LOD bucket.</td></tr>
 <tr>
 <td><a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a></td>
-<td>Holds references and methods for communications with active <code>Multiplayer</code> component.</td></tr>
+<td>Holds references and methods for communications with active <code>Multiplayer</code> component. Unlike <code>CommunicationBridgeUID</code>, this component does not have a unique identifier (UID).</td></tr>
 <tr>
 <td><a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a></td>
-<td>Holds references and methods for communications with active <code>Multiplayer</code> and <code>UID</code> components.</td></tr>
+<td>Holds references and methods for communications with active <code>Multiplayer</code> and <code>UID</code> components. Can be used to as object reference when sending packages to other clients.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Encryption">Encryption</a></td>
 <td>Simple encryption that does not make increase the size of the data transmitted.</td></tr>
@@ -113,6 +113,9 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_UnityReader">UnityReader</a></td>
 <td>Class <code>UnityReader</code> is used to write Unity types to a <code>Reader</code>.</td></tr>
 <tr>
+<td><a href="T_Alteruna_UnityWebRequestExtension">UnityWebRequestExtension</a></td>
+<td> </td></tr>
+<tr>
 <td><a href="T_Alteruna_UnityWriter">UnityWriter</a></td>
 <td>Class <code>UnityWriter</code> is used to write Unity types to a <code>Writer</code>.</td></tr>
 <tr>
@@ -121,6 +124,9 @@ Primary namespace for Alteruna Multiplayer
 <tr>
 <td><a href="T_Alteruna_UtcTime">UtcTime</a></td>
 <td>Useful time related fields using global time. Note that its its common for the system time to be inaccurate, expect a difference by 5 seconds. If the machine time is not automatically updated, it can be up to much more.</td></tr>
+<tr>
+<td><a href="T_Alteruna_VoiceSynchronizable">VoiceSynchronizable</a></td>
+<td>Synchronizable component for voice chat.</td></tr>
 <tr>
 <td><a href="T_Alteruna_Writer">Writer</a></td>
 <td>Class <code>Reader</code> is used to read data recieved from another User.</td></tr>
@@ -178,4 +184,7 @@ Primary namespace for Alteruna Multiplayer
 <tr>
 <td><a href="T_Alteruna_UserId">UserId</a></td>
 <td>User Indexes to target multiple users.</td></tr>
+<tr>
+<td><a href="T_Alteruna_VoiceSynchronizable_EncryptionType">VoiceSynchronizable.EncryptionType</a></td>
+<td>Encoding types for data compression.</td></tr>
 </table>

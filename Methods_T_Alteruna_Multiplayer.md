@@ -96,6 +96,12 @@
 <td><a href="M_Alteruna_Multiplayer_JoinRoom_1">JoinRoom(Room, UInt16)</a></td>
 <td>Join an available Room using a pin.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_LoadScene">LoadScene(Int32)</a></td>
+<td>Load a scene by index and move Multiplayer object and all Avatars to the new scene.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_LoadScene_1">LoadScene(String)</a></td>
+<td>Load a scene by name and move Multiplayer object and all Avatars to the new scene.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_LockRoom">LockRoom</a></td>
 <td>Lock current room.</td></tr>
 <tr>
@@ -125,6 +131,9 @@
 <tr>
 <td><a href="M_Alteruna_Multiplayer_SendToBucket_2">SendToBucket(IUniqueID, Int32)</a></td>
 <td>Synchronize a specific object implementing IUniqueID to all Users within a specific bucket.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_SetRoomName">SetRoomName</a></td>
+<td>Rename currently joined room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_SetUsername">SetUsername</a></td>
 <td>Sets new username if the user is not in a room.</td></tr>

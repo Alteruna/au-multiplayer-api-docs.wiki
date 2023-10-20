@@ -7,7 +7,7 @@ Alteruna service class.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -72,13 +72,16 @@ public class Service
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_LeaveCurrentRoom">LeaveCurrentRoom</a></td>
-<td> </td></tr>
+<td>Send to leave request to current room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_LockRoom">LockRoom</a></td>
 <td>Lock current room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_RefreshAvailableRooms">RefreshAvailableRooms</a></td>
 <td>Refresh the AvailableRooms list containing the currently available Rooms on the server.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Service_SetRoomName">SetRoomName</a></td>
+<td>Rename currently joined room.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Service_Start">Start</a></td>
 <td> </td></tr>

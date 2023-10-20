@@ -7,14 +7,14 @@ Change Hue to a unique color based on avatar index.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
-public class UniqueAvatarColor : MonoBehaviour
+public class UniqueAvatarColor : CommunicationBridge
 ```
 
-<table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  UniqueAvatarColor</td></tr>
+<table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  UniqueAvatarColor</td></tr>
 </table>
 
 
@@ -22,8 +22,11 @@ public class UniqueAvatarColor : MonoBehaviour
 ## Methods
 <table>
 <tr>
-<td><a href="M_Alteruna_UniqueAvatarColor_Start">Start</a></td>
-<td>Register event and update hew of already possessed.</td></tr>
+<td><a href="M_Alteruna_UniqueAvatarColor_HueToId">HueToId</a></td>
+<td>Set heu of a color based on index.</td></tr>
+<tr>
+<td><a href="M_Alteruna_UniqueAvatarColor_Possessed">Possessed</a></td>
+<td><br />(Overrides <a href="M_Alteruna_CommunicationBridge_Possessed">CommunicationBridge.Possessed(Boolean, User)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_UniqueAvatarColor_UpdateHue">UpdateHue()</a></td>
 <td>Manually update color of objects referenced inside the <code>UniqueAvatarColor</code>.</td></tr>
@@ -34,9 +37,6 @@ public class UniqueAvatarColor : MonoBehaviour
 
 ## Fields
 <table>
-<tr>
-<td><a href="F_Alteruna_UniqueAvatarColor_Avatar">Avatar</a></td>
-<td>A reference to a avatar owner object.</td></tr>
 <tr>
 <td><a href="F_Alteruna_UniqueAvatarColor_Renderers">Renderers</a></td>
 <td>References to mesh renderers to be affected by hue changes.</td></tr>

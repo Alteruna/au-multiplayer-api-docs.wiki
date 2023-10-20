@@ -7,7 +7,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -93,7 +93,7 @@ void Possessed(User user) {
 <table>
 <tr>
 <td><a href="F_Alteruna_Avatar_IsOwner">IsOwner</a></td>
-<td>Describes if this <code>Avatar</code> represents the local player or not.</td></tr>
+<td>True when the <code>Avatar</code> represents the local player.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Avatar_IsPossessed">IsPossessed</a></td>
 <td>True when possessed by a <code>User</code>.</td></tr>

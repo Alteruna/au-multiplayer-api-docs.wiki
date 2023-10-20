@@ -19,7 +19,7 @@
 <td>Attempt to join this <code>Room</code> using a pin.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Room_Leave">Leave</a></td>
-<td>Attempt to leave this <code>Room</code>.</td></tr>
+<td>Send to leave request to current <code>Room</code>.</td></tr>
 </table>
 
 ## See Also

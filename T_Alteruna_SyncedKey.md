@@ -7,7 +7,7 @@ Alternative way of implementing `InputSynchronizable`.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.2.3
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
 
 **C#**
 ``` C#
@@ -120,3 +120,4 @@ void KeyChange(SyncedKey key) {
 <a href="N_Alteruna">Alteruna Namespace</a>  
 <a href="T_Alteruna_InputSynchronizable">InputSynchronizable</a>  
 <a href="T_Alteruna_IInput">IInput</a>  
+<a href="T_Alteruna_SyncedAxis">SyncedAxis</a>  
