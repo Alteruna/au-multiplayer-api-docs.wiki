@@ -1,4 +1,4 @@
-# SendToBucket(IUniqueID, Int32) Method
+# SendToBucket(IUniqueID, Int32, Reliability) Method
 
 
 Synchronize a specific object implementing IUniqueID to all Users within a specific bucket.
@@ -13,14 +13,15 @@ Synchronize a specific object implementing IUniqueID to all Users within a speci
 ``` C#
 public void SendToBucket(
 	IUniqueID uniqueId,
-	int bucketIndex
+	int bucketIndex,
+	Reliability reliability = Reliability.Unreliable
 )
 ```
 
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_IUniqueID">IUniqueID</a></dt><dd>Object implementing the IUniqueID interface.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The index of the bucket to synchronize the Synchronizable in.</dd></dl>
+<dl><dt>  <a href="T_Alteruna_IUniqueID">IUniqueID</a></dt><dd>Object implementing the IUniqueID interface.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a></dt><dd>The index of the bucket to synchronize the Synchronizable in.</dd><dt>  Reliability  (Optional)</dt><dd> </dd></dl>
 
 ## See Also
 

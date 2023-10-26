@@ -28,6 +28,9 @@ public class Room
 <td><a href="P_Alteruna_Room_InviteOnly">InviteOnly</a></td>
 <td>Defines if this <code>Room</code> should appear in room lists.</td></tr>
 <tr>
+<td><a href="P_Alteruna_Room_IsLocked">IsLocked</a></td>
+<td>Get if this <code>Room</code> is locked. True when the room state is busy.</td></tr>
+<tr>
 <td><a href="P_Alteruna_Room_Local">Local</a></td>
 <td>Defines if this <code>Room</code> is hosted locally.</td></tr>
 <tr>

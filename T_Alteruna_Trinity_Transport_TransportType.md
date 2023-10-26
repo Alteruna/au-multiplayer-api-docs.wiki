@@ -23,7 +23,7 @@ public enum TransportType
 <td>0</td>
 <td> </td></tr>
 <tr>
-<td>LightNetLib</td>
+<td>LiteNetLib</td>
 <td>1</td>
 <td> </td></tr>
 <tr>

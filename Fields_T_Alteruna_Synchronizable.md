@@ -11,6 +11,9 @@
 <tr>
 <td><a href="F_Alteruna_Synchronizable_MAX_LOD">MAX_LOD</a></td>
 <td>The highest NetLOD value a Synchronizable can have.</td></tr>
+<tr>
+<td><a href="F_Alteruna_Synchronizable_Reliability">Reliability</a></td>
+<td>Reliability of the Synchronizable.</td></tr>
 </table>
 
 ## See Also
