@@ -48,6 +48,9 @@
 <td><a href="P_Alteruna_Multiplayer_LowestUserIndex">LowestUserIndex</a></td>
 <td>The index of the user with the lowest index. Updates after the other joined and room joined events.</td></tr>
 <tr>
+<td><a href="P_Alteruna_Multiplayer_MaxPlayers">MaxPlayers</a></td>
+<td>The global maximum amount of players allowed in a single Room. Rooms can be created with a lower player limit, but not higher.</td></tr>
+<tr>
 <td><a href="P_Alteruna_Multiplayer_Me">Me</a></td>
 <td>The User representing the local player.</td></tr>
 <tr>

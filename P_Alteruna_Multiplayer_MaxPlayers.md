@@ -1,7 +1,7 @@
-# MaxPlayers Field
+# MaxPlayers Property
 
 
-The maximum amount of players allowed in a single Room.
+The global maximum amount of players allowed in a single Room. Rooms can be created with a lower player limit, but not higher.
 
 
 
@@ -11,12 +11,12 @@ The maximum amount of players allowed in a single Room.
 
 **C#**
 ``` C#
-public ushort MaxPlayers
+public ushort MaxPlayers { get; }
 ```
 
 
 
-#### Field Value
+#### Property Value
 <a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>
 
 ## See Also

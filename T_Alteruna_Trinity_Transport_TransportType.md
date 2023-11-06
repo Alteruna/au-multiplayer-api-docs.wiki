@@ -23,13 +23,13 @@ public enum TransportType
 <td>0</td>
 <td> </td></tr>
 <tr>
-<td>LiteNetLib</td>
+<td>Default</td>
 <td>1</td>
-<td> </td></tr>
+<td>Can send unreliable or reliable.</td></tr>
 <tr>
 <td>TCP</td>
 <td>2</td>
-<td> </td></tr>
+<td>Only send as reliable TCP.</td></tr>
 <tr>
 <td>WebSocket</td>
 <td>3</td>

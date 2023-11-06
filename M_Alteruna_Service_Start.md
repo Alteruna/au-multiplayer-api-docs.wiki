@@ -15,7 +15,7 @@ public void Start(
 	string userName,
 	LogBase log,
 	ushort maxPlayers,
-	TransportType transportType = TransportType.LiteNetLib
+	TransportType transportType = TransportType.Default
 )
 ```
 

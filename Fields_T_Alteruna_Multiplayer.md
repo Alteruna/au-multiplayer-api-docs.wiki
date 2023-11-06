@@ -24,9 +24,6 @@
 <td><a href="F_Alteruna_Multiplayer_LogLevel">LogLevel</a></td>
 <td>The lowest level of logs to print to the console.</td></tr>
 <tr>
-<td><a href="F_Alteruna_Multiplayer_MaxPlayers">MaxPlayers</a></td>
-<td>The maximum amount of players allowed in a single Room.</td></tr>
-<tr>
 <td><a href="F_Alteruna_Multiplayer_NetworkPrefs">NetworkPrefs</a></td>
 <td>Similar to Unity's PlayerPrefs, but stores data in the cloud. It is recommended to use its asynchronous methods.</td></tr>
 <tr>
