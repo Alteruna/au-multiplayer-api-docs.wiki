@@ -7,7 +7,7 @@ Configuration for Alteruna. The settings are accessed from the project settings 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna_Config">Alteruna.Config</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
@@ -29,8 +29,17 @@ public class AlterunaConfig : ScriptableObject
 ## Properties
 <table>
 <tr>
+<td><a href="P_Alteruna_Config_AlterunaConfig_AllowMultiplayerSingleton">AllowMultiplayerSingleton</a></td>
+<td>Allow the usage of singleton for location the multiplayer reference.</td></tr>
+<tr>
 <td><a href="P_Alteruna_Config_AlterunaConfig_ConnectOnStart">ConnectOnStart</a></td>
 <td>Automatically connect to alteruna services on start.</td></tr>
+<tr>
+<td><a href="P_Alteruna_Config_AlterunaConfig_DisableCamerasOnNonOwnedAvatars">DisableCamerasOnNonOwnedAvatars</a></td>
+<td>When true, cameras will be automatically disabled on avatars that are not owned by the local client.</td></tr>
+<tr>
+<td><a href="P_Alteruna_Config_AlterunaConfig_EnableLOD">EnableLOD</a></td>
+<td>Enable the network level of detail system.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Config_AlterunaConfig_SimpleAttributes">SimpleAttributes</a></td>
 <td>Simple attributes changed the method of invoking attributes for all clients. Simply calling the method will resolve in the attribute being invoked on all clients (inclusive).</td></tr>

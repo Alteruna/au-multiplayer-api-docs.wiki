@@ -1,4 +1,4 @@
-# IsOwner Field
+# IsOwner Property
 
 
 True when the `Avatar` represents the local player.
@@ -7,16 +7,16 @@ True when the `Avatar` represents the local player.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
-public bool IsOwner
+public bool IsOwner { get; }
 ```
 
 
 
-#### Field Value
+#### Property Value
 <a href="https://learn.microsoft.com/dotnet/api/system.boolean" target="_blank" rel="noopener noreferrer">Boolean</a>
 
 ## See Also

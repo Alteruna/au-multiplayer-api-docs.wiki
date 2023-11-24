@@ -7,7 +7,7 @@ Control and synchronizes an object's position through physics simulation.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
@@ -24,6 +24,9 @@ public class RigidbodySynchronizable : SynchronizableCommon.RigidbodySynchroniza
 <tr>
 <td><a href="P_Alteruna_RigidbodySynchronizable_angularVelocity">angularVelocity</a></td>
 <td><p>The angular velocity vector of the rigidbody measured in radians per second.</p></td></tr>
+<tr>
+<td><a href="P_Alteruna_RigidbodySynchronizable_isKinematic">isKinematic</a></td>
+<td><p>Controls whether physics affects the rigidbody.</p></td></tr>
 <tr>
 <td><a href="P_Alteruna_RigidbodySynchronizable_position">position</a></td>
 <td><p>The position of the rigidbody.</p></td></tr>

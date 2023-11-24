@@ -7,17 +7,17 @@ The LOD level of the bucket.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
-public int NetLOD
+public ushort NetLOD
 ```
 
 
 
 #### Field Value
-<a href="https://learn.microsoft.com/dotnet/api/system.int32" target="_blank" rel="noopener noreferrer">Int32</a>
+<a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>
 
 ## See Also
 

@@ -7,13 +7,13 @@
 <table>
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable2D_AssembleData">AssembleData</a></td>
-<td><br />(Overrides <a href="M_Alteruna_TransformSynchronizable_AssembleData">TransformSynchronizable.AssembleData(Writer, Byte)</a>)</td></tr>
+<td><br />(Overrides <a href="M_Alteruna_SynchronizableCommon_TransformSynchronizableCommon_AssembleData">SynchronizableCommon.TransformSynchronizableCommon.AssembleData(Writer, Byte)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable2D_DisassembleData">DisassembleData</a></td>
-<td><br />(Overrides <a href="M_Alteruna_TransformSynchronizable_DisassembleData">TransformSynchronizable.DisassembleData(Reader, Byte)</a>)</td></tr>
+<td><br />(Overrides <a href="M_Alteruna_SynchronizableCommon_TransformSynchronizableCommon_DisassembleData">SynchronizableCommon.TransformSynchronizableCommon.DisassembleData(Reader, Byte)</a>)</td></tr>
 <tr>
-<td><a href="M_Alteruna_TransformSynchronizable2D_FixedUpdate">FixedUpdate</a></td>
-<td> </td></tr>
+<td><a href="M_Alteruna_TransformSynchronizable2D_Reset">Reset</a></td>
+<td><br />(Overrides <a href="M_Alteruna_SynchronizableCommon_TransformSynchronizableCommon_Reset">SynchronizableCommon.TransformSynchronizableCommon.Reset()</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable2D_Start">Start</a></td>
 <td> </td></tr>

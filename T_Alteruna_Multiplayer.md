@@ -7,7 +7,7 @@ The component `Multiplayer` gives access to all functionality and communication 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
@@ -236,8 +236,17 @@ public class Multiplayer : MonoBehaviour
 <td><a href="M_Alteruna_Multiplayer_SoftReset">SoftReset</a></td>
 <td>Reset some internal fields regrading connection to their default values.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_SpawnAvatar">SpawnAvatar</a></td>
+<td><a href="M_Alteruna_Multiplayer_SpawnAvatar">SpawnAvatar()</a></td>
 <td>Spawn your avatar.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_SpawnAvatar_1">SpawnAvatar(Transform)</a></td>
+<td>Spawn Avatar at the position and oration of a transform.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_SpawnAvatar_2">SpawnAvatar(Vector3, Quaternion)</a></td>
+<td>Spawn Avatar using position and rotation.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_SpawnAvatar_3">SpawnAvatar(Vector3, Vector3)</a></td>
+<td>Spawn Avatar using position and rotation.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_Sync">Sync(CommunicationBridgeUID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>

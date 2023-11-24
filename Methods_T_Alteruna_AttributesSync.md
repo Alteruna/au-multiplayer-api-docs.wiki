@@ -15,6 +15,9 @@
 <td><a href="M_Alteruna_AttributesSync_Commit">Commit</a></td>
 <td>Send all changes to all users.</td></tr>
 <tr>
+<td><a href="M_Alteruna_AttributesSync_ForceSync">ForceSync</a></td>
+<td>Force all fields to be synced as if they where changed.</td></tr>
+<tr>
 <td><a href="M_Alteruna_AttributesSync_GetMethodAttributeId">GetMethodAttributeId</a></td>
 <td>Get index of method with the <code>SynchronizableMethod</code> attribute by name.</td></tr>
 <tr>

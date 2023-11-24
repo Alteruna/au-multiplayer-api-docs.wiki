@@ -1,20 +1,16 @@
 # IsMe Property
-<blockquote><strong>Note: This API is now obsolete.</strong></blockquote>
 
 
-
-
-Deprecated. Use <a href="F_Alteruna_Avatar_IsOwner">IsOwner</a> instead.
+True when the `Avatar` represents the local player.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
-[ObsoleteAttribute("IsMe is deprecated, use IsOwner instead.")]
 public bool IsMe { get; }
 ```
 

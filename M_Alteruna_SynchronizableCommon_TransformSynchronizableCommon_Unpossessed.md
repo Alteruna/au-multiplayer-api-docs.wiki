@@ -5,7 +5,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
@@ -18,5 +18,5 @@ public override void Unpossessed()
 
 
 #### Reference
-<a href="T_Alteruna_TransformSynchronizable">TransformSynchronizable Class</a>  
+<a href="T_Alteruna_SynchronizableCommon_TransformSynchronizableCommon">SynchronizableCommon.TransformSynchronizableCommon Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

@@ -23,9 +23,6 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_Bucket">Bucket</a></td>
 <td>Class <code>Bucket</code> is a collection of players used to define NetLOD behaviour.</td></tr>
 <tr>
-<td><a href="T_Alteruna_BucketBehavior">BucketBehavior</a></td>
-<td>Behavior of a LOD bucket.</td></tr>
-<tr>
 <td><a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a></td>
 <td>Holds references and methods for communications with active <code>Multiplayer</code> component. Unlike <code>CommunicationBridgeUID</code>, this component does not have a unique identifier (UID).</td></tr>
 <tr>
@@ -95,6 +92,9 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon</a></td>
 <td>Common Rigidbody synchronizable methods and.</td></tr>
 <tr>
+<td><a href="T_Alteruna_SynchronizableCommon_TransformSynchronizableCommon">SynchronizableCommon.TransformSynchronizableCommon</a></td>
+<td>Common Transform Synchronizable methods.</td></tr>
+<tr>
 <td><a href="T_Alteruna_TransformSynchronizable">TransformSynchronizable</a></td>
 <td>Class <code>TransformSynchronizable</code> defines a component which synchronizes its game objects transform with other clients in the Playroom.</td></tr>
 <tr>
@@ -130,6 +130,13 @@ Primary namespace for Alteruna Multiplayer
 <tr>
 <td><a href="T_Alteruna_Writer">Writer</a></td>
 <td>Class <code>Reader</code> is used to read data recieved from another User.</td></tr>
+</table>
+
+## Structures
+<table>
+<tr>
+<td><a href="T_Alteruna_BucketBehavior">BucketBehavior</a></td>
+<td>Behavior of a LOD bucket.</td></tr>
 </table>
 
 ## Interfaces

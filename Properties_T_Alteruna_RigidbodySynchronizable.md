@@ -9,6 +9,9 @@
 <td><a href="P_Alteruna_RigidbodySynchronizable_angularVelocity">angularVelocity</a></td>
 <td><p>The angular velocity vector of the rigidbody measured in radians per second.</p></td></tr>
 <tr>
+<td><a href="P_Alteruna_RigidbodySynchronizable_isKinematic">isKinematic</a></td>
+<td><p>Controls whether physics affects the rigidbody.</p></td></tr>
+<tr>
 <td><a href="P_Alteruna_RigidbodySynchronizable_position">position</a></td>
 <td><p>The position of the rigidbody.</p></td></tr>
 <tr>

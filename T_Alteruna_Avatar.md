@@ -7,7 +7,7 @@
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
@@ -67,7 +67,10 @@ void Possessed(User user) {
 <table>
 <tr>
 <td><a href="P_Alteruna_Avatar_IsMe">IsMe</a></td>
-<td>Deprecated. Use <a href="F_Alteruna_Avatar_IsOwner">IsOwner</a> instead.<br /><strong>Obsolete.</strong></td></tr>
+<td>True when the <code>Avatar</code> represents the local player.</td></tr>
+<tr>
+<td><a href="P_Alteruna_Avatar_IsOwner">IsOwner</a></td>
+<td>True when the <code>Avatar</code> represents the local player.</td></tr>
 <tr>
 <td><a href="P_Alteruna_Avatar_Owner">Owner</a></td>
 <td><code>User</code> that posses the <code>Avatar</code>. Null when unprocessed.</td></tr>
@@ -92,11 +95,11 @@ void Possessed(User user) {
 ## Fields
 <table>
 <tr>
-<td><a href="F_Alteruna_Avatar_IsOwner">IsOwner</a></td>
-<td>True when the <code>Avatar</code> represents the local player.</td></tr>
-<tr>
 <td><a href="F_Alteruna_Avatar_IsPossessed">IsPossessed</a></td>
 <td>True when possessed by a <code>User</code>.</td></tr>
+<tr>
+<td><a href="F_Alteruna_Avatar_IsPossessor">IsPossessor</a></td>
+<td>True when the <code>Avatar</code> represents the local player.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Avatar_OnPossessed">OnPossessed</a></td>
 <td>On Avatar get posses by new <code>User</code>.</td></tr>

@@ -7,7 +7,7 @@ Synchronize methods and fields using attributes.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
@@ -115,6 +115,9 @@ public class Message : AttributesSync
 <tr>
 <td><a href="M_Alteruna_AttributesSync_Commit">Commit</a></td>
 <td>Send all changes to all users.</td></tr>
+<tr>
+<td><a href="M_Alteruna_AttributesSync_ForceSync">ForceSync</a></td>
+<td>Force all fields to be synced as if they where changed.</td></tr>
 <tr>
 <td><a href="M_Alteruna_AttributesSync_GetMethodAttributeId">GetMethodAttributeId</a></td>
 <td>Get index of method with the <code>SynchronizableMethod</code> attribute by name.</td></tr>

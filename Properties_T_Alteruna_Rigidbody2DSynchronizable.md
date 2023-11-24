@@ -9,6 +9,9 @@
 <td><a href="P_Alteruna_Rigidbody2DSynchronizable_angularVelocity">angularVelocity</a></td>
 <td><p>Angular velocity in degrees per second.</p></td></tr>
 <tr>
+<td><a href="P_Alteruna_Rigidbody2DSynchronizable_isKinematic">isKinematic</a></td>
+<td><p>Controls whether physics affects the rigidbody.</p></td></tr>
+<tr>
 <td><a href="P_Alteruna_Rigidbody2DSynchronizable_position">position</a></td>
 <td> </td></tr>
 <tr>

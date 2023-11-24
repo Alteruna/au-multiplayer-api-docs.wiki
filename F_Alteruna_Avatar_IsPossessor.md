@@ -1,17 +1,17 @@
-# UseGlobalPosition Field
+# IsPossessor Field
 
 
-Sync global position and rotation, otherwise use local.
+True when the `Avatar` represents the local player.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.0
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
 
 **C#**
 ``` C#
-public bool UseGlobalPosition
+public bool IsPossessor
 ```
 
 
@@ -23,5 +23,5 @@ public bool UseGlobalPosition
 
 
 #### Reference
-<a href="T_Alteruna_TransformSynchronizable">TransformSynchronizable Class</a>  
+<a href="T_Alteruna_Avatar">Avatar Class</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  

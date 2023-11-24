@@ -18,13 +18,7 @@
 <td><a href="F_Alteruna_BucketBehavior_NetLOD">NetLOD</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="F_Alteruna_BucketBehavior_NeverString">NeverString</a></td>
-<td> </td></tr>
-<tr>
 <td><a href="F_Alteruna_BucketBehavior_Pending">Pending</a></td>
-<td> </td></tr>
-<tr>
-<td><a href="F_Alteruna_BucketBehavior_RealtimeString">RealtimeString</a></td>
 <td> </td></tr>
 </table>
 
@@ -32,5 +26,5 @@
 
 
 #### Reference
-<a href="T_Alteruna_BucketBehavior">BucketBehavior Class</a>  
+<a href="T_Alteruna_BucketBehavior">BucketBehavior Structure</a>  
 <a href="N_Alteruna">Alteruna Namespace</a>  
