@@ -1,18 +1,19 @@
-# SyncedKey(KeyCode, SyncedKey.KeyMode) Constructor
+# SyncedKey(IInput, KeyCode, SyncedKey.KeyMode) Constructor
 
 
-Set key and mode without registering.
+Register key and mode.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
 public SyncedKey(
-	KeyCode key,
+	IInput inputManager,
+	KeyCode key = KeyCode.None,
 	SyncedKey.KeyMode keyMode = SyncedKey.KeyMode.KeyPress
 )
 ```
@@ -20,7 +21,7 @@ public SyncedKey(
 
 
 #### Parameters
-<dl><dt>  KeyCode</dt><dd>Target key.</dd><dt>  <a href="T_Alteruna_SyncedKey_KeyMode">SyncedKey.KeyMode</a>  (Optional)</dt><dd>Target key mode.</dd></dl>
+<dl><dt>  <a href="T_Alteruna_IInput">IInput</a></dt><dd>Target IInput.</dd><dt>  KeyCode  (Optional)</dt><dd>Target key.</dd><dt>  <a href="T_Alteruna_SyncedKey_KeyMode">SyncedKey.KeyMode</a>  (Optional)</dt><dd>Target key mode.</dd></dl>
 
 ## See Also
 

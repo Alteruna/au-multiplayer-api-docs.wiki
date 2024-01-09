@@ -7,7 +7,7 @@ The component `Multiplayer` gives access to all functionality and communication 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
@@ -25,17 +25,8 @@ public class Multiplayer : MonoBehaviour
 <td><a href="P_Alteruna_Multiplayer_AvailableRooms">AvailableRooms</a></td>
 <td>A list of all the currently available Rooms on the server.</td></tr>
 <tr>
-<td><a href="P_Alteruna_Multiplayer_Connected">Connected</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
 <td><a href="P_Alteruna_Multiplayer_CurrentRoom">CurrentRoom</a></td>
 <td>The Room we are currently connected to.</td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_Disconnected">Disconnected</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_ForceSynced">ForceSynced</a></td>
-<td><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="P_Alteruna_Multiplayer_InRoom">InRoom</a></td>
 <td>Whether currently connected to a Room.</td></tr>
@@ -46,21 +37,6 @@ public class Multiplayer : MonoBehaviour
 <td><a href="P_Alteruna_Multiplayer_IsConnected">IsConnected</a></td>
 <td>Whether currently connected to a server.</td></tr>
 <tr>
-<td><a href="P_Alteruna_Multiplayer_JoinRejected">JoinRejected</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_LockAcquired">LockAcquired</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_LockDenied">LockDenied</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_LockRequested">LockRequested</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_LockUnlocked">LockUnlocked</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
 <td><a href="P_Alteruna_Multiplayer_LowestUserIndex">LowestUserIndex</a></td>
 <td>The index of the user with the lowest index. Updates after the other joined and room joined events.</td></tr>
 <tr>
@@ -70,32 +46,8 @@ public class Multiplayer : MonoBehaviour
 <td><a href="P_Alteruna_Multiplayer_Me">Me</a></td>
 <td>The User representing the local player.</td></tr>
 <tr>
-<td><a href="P_Alteruna_Multiplayer_NetworkError">NetworkError</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
 <td><a href="P_Alteruna_Multiplayer_NetworkStatistics">NetworkStatistics</a></td>
 <td>Statistic on network data send and received in Kilobytes unless defined.</td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_OtherUserJoined">OtherUserJoined</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_OtherUserLeft">OtherUserLeft</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_PacketReceived">PacketReceived</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_PacketSent">PacketSent</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_RoomJoined">RoomJoined</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_RoomLeft">RoomLeft</a></td>
-<td><strong>Obsolete.</strong></td></tr>
-<tr>
-<td><a href="P_Alteruna_Multiplayer_RoomListUpdated">RoomListUpdated</a></td>
-<td><strong>Obsolete.</strong></td></tr>
 </table>
 
 ## Methods
@@ -128,6 +80,12 @@ public class Multiplayer : MonoBehaviour
 <td><a href="M_Alteruna_Multiplayer_GetAvatars">GetAvatars</a></td>
 <td>Get all Users from current room.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_GetComponentById_1">GetComponentById(Guid)</a></td>
+<td>Get a Unity Component through its UID.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetComponentById">GetComponentById(IUniqueID)</a></td>
+<td>Get a Unity Component through its UID.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_GetGameObjectById_1">GetGameObjectById(Guid)</a></td>
 <td>Get a Unity GameObject through its UID.</td></tr>
 <tr>
@@ -137,6 +95,12 @@ public class Multiplayer : MonoBehaviour
 <td><a href="M_Alteruna_Multiplayer_GetLastBlockResponse">GetLastBlockResponse</a></td>
 <td>Get reason for connection block.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_GetObjectById__1_1">GetObjectById(T)(Guid)</a></td>
+<td>Get a object inheriting from IAdaptiveSerializableUniqueID through its UID.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetObjectById__1">GetObjectById(T)(IUniqueID)</a></td>
+<td>Get a object inheriting from IAdaptiveSerializableUniqueID through its UID.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_GetSynchronizable">GetSynchronizable</a></td>
 <td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
@@ -144,7 +108,7 @@ public class Multiplayer : MonoBehaviour
 <td>Get your own User.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUser_1">GetUser(Int32)</a></td>
-<td> </td></tr>
+<td>Get User by index.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUser_2">GetUser(String)</a></td>
 <td>Get User by name.</td></tr>
@@ -154,9 +118,6 @@ public class Multiplayer : MonoBehaviour
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUsers">GetUsers</a></td>
 <td>Get all Users from current room.</td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_HasSynchroniable">HasSynchroniable</a></td>
-<td>Whether Alteruna Multiplayer currently has a Synchronizable with the specified UniqueID registered.<br /><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_InvokeRemoteProcedure">InvokeRemoteProcedure(String, UserId, ProcedureParameters, ISerializable, Reliability, RemoteProcedureReply, RemoteProcedureAck)</a></td>
 <td>Invoke a Remote Procedure Call (RPC).</td></tr>
@@ -251,17 +212,23 @@ public class Multiplayer : MonoBehaviour
 <td><a href="M_Alteruna_Multiplayer_Sync">Sync(CommunicationBridgeUID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_3">Sync(Guid, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_4">Sync(Guid, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(IAdaptiveSerializableUniqueID, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_2">Sync(IAdaptiveSerializableUniqueID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_2">Sync(IUniqueID, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_3">Sync(IUniqueID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_4">Sync(Guid, List(UInt16), Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(CommunicationBridgeUID, List(UInt16), Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_Sync_5">Sync(Guid, List(UInt16), Reliability)</a></td>
+<td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_TryGetSynchronizable">TryGetSynchronizable</a></td>
+<td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_UnlockRoom">UnlockRoom</a></td>
 <td>Unlock current room.</td></tr>
@@ -292,13 +259,19 @@ public class Multiplayer : MonoBehaviour
 <td>Similar to Unity's PlayerPrefs, but stores data in the cloud. It is recommended to use its asynchronous methods.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnConnected">OnConnected</a></td>
-<td> </td></tr>
+<td>Event invoked after successfully connecting to a server.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnDisconnected">OnDisconnected</a></td>
 <td>Event invoked after disconnecting from a server.</td></tr>
 <tr>
+<td><a href="F_Alteruna_Multiplayer_OnForceSync">OnForceSync</a></td>
+<td>Called before data is synced for a force sync packet.</td></tr>
+<tr>
 <td><a href="F_Alteruna_Multiplayer_OnForceSynced">OnForceSynced</a></td>
 <td>On client request a force sync package.</td></tr>
+<tr>
+<td><a href="F_Alteruna_Multiplayer_OnForceSyncReply">OnForceSyncReply</a></td>
+<td>Invoked when received force sync data from other player.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnJoinRejected">OnJoinRejected</a></td>
 <td>Event invoked on join event rejected with a rejection reason.</td></tr>
@@ -328,10 +301,10 @@ public class Multiplayer : MonoBehaviour
 <td>Receive packet event.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnPacketSent">OnPacketSent</a></td>
-<td> </td></tr>
+<td>Send packet event.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnRoomJoined">OnRoomJoined</a></td>
-<td> </td></tr>
+<td>Event invoked after successfully joining a Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnRoomLeft">OnRoomLeft</a></td>
 <td>Event invoked on successfully leaving a room.</td></tr>

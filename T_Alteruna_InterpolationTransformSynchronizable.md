@@ -7,7 +7,7 @@ Interpolate transform position and rotation using selected interpolation method.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
@@ -23,7 +23,9 @@ public class InterpolationTransformSynchronizable : Synchronizable
 <table>
 <tr>
 <td><a href="P_Alteruna_InterpolationTransformSynchronizable_position">position</a></td>
-<td> </td></tr>
+<td><p>The world space position of the Transform.</p><p>
+
+On set, moves position.</p></td></tr>
 </table>
 
 ## Methods

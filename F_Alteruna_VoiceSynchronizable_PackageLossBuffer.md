@@ -1,13 +1,13 @@
 # PackageLossBuffer Field
 
 
-Maximum number of unordered pending packages. When buffer count been meet, a package is considered lost and will be skipped.
+Maximum number of unordered pending packages. When buffer count been meet, a package is considered lost and will be skipped. Will increase RAM usage.
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#

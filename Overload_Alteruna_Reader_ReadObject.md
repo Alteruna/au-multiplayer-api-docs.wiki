@@ -5,7 +5,7 @@
 <table>
 <tr>
 <td><a href="M_Alteruna_Reader_ReadObject">ReadObject()</a></td>
-<td> </td></tr>
+<td><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="M_Alteruna_Reader_ReadObject_1">ReadObject(Type)</a></td>
 <td> </td></tr>

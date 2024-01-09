@@ -1,19 +1,17 @@
 # isKinematic Property
 
 
-
 Controls whether physics affects the rigidbody.
-
 
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
-public bool isKinematic { get; set; }
+public override bool isKinematic { get; set; }
 ```
 
 

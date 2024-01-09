@@ -7,7 +7,7 @@ Synchronizable component for voice chat.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
@@ -83,7 +83,7 @@ public class VoiceSynchronizable : Synchronizable
 <table>
 <tr>
 <td><a href="F_Alteruna_VoiceSynchronizable_PackageLossBuffer">PackageLossBuffer</a></td>
-<td>Maximum number of unordered pending packages. When buffer count been meet, a package is considered lost and will be skipped.</td></tr>
+<td>Maximum number of unordered pending packages. When buffer count been meet, a package is considered lost and will be skipped. Will increase RAM usage.</td></tr>
 <tr>
 <td><a href="F_Alteruna_VoiceSynchronizable_PlaybackSource">PlaybackSource</a></td>
 <td>Source for playback.</td></tr>

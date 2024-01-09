@@ -7,16 +7,19 @@
 <td><a href="M_Alteruna_Multiplayer_Sync">Sync(CommunicationBridgeUID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_3">Sync(Guid, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_4">Sync(Guid, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(IAdaptiveSerializableUniqueID, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_2">Sync(IAdaptiveSerializableUniqueID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_2">Sync(IUniqueID, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_3">Sync(IUniqueID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_4">Sync(Guid, List(UInt16), Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(CommunicationBridgeUID, List(UInt16), Reliability)</a></td>
+<td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_Sync_5">Sync(Guid, List(UInt16), Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 </table>
 

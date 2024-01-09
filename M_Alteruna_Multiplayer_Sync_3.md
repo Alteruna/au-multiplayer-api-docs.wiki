@@ -1,4 +1,4 @@
-# Sync(Guid, Reliability) Method
+# Sync(IUniqueID, Reliability) Method
 
 
 Synchronize a specific Synchronizable through Alteruna Multiplayer.
@@ -7,12 +7,12 @@ Synchronize a specific Synchronizable through Alteruna Multiplayer.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
 public void Sync(
-	Guid uid,
+	IUniqueID uniqueId,
 	Reliability reliability = Reliability.Unreliable
 )
 ```
@@ -20,7 +20,7 @@ public void Sync(
 
 
 #### Parameters
-<dl><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.guid" target="_blank" rel="noopener noreferrer">Guid</a></dt><dd>The UniqueID of the Synchronizable to synchronize.</dd><dt>  Reliability  (Optional)</dt><dd> </dd></dl>
+<dl><dt>  <a href="T_Alteruna_IUniqueID">IUniqueID</a></dt><dd>Object implementing the IUniqueID interface.</dd><dt>  Reliability  (Optional)</dt><dd>The reliability of the packet.</dd></dl>
 
 ## See Also
 

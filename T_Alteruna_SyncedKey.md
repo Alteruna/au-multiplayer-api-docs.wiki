@@ -7,10 +7,11 @@ Alternative way of implementing `InputSynchronizable`.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
+[SerializableAttribute]
 public class SyncedKey
 ```
 
@@ -20,38 +21,78 @@ public class SyncedKey
 
 
 ## Example
-Setup to sync the A key and listen to related event. 
+Setup to sync the A key and listen to related event. You can also just as easy get the value directly from the `SyncedKey.Value`. 
 
 **C#**  
 ``` C#
-// Reference to a InputSynchronizable.
-public InputSynchronizable Input;
-// Key field.
-private SyncedKey _myKey;
+using UnityEngine;
+using UnityEngine.Events;
+using Alteruna;
 
-void Awake()
+public class MyInputClass : MonoBehaviour
 {
-    // Setup key.
-    _myKey = new SyncedKey(Input, KeyCode.A);
+    // Reference to a InputSynchronizable.
+    public InputSynchronizable Input;
+    // Key field.
+    private SyncedKey _myKey;
 
-    // Listen to key event.
-    _myKey.OnInputChanged.AddListener(KeyChange);
-}
+    void Awake()
+    {
+        // Setup key.
+        _myKey = new SyncedKey(Input, KeyCode.A);
 
-void KeyChange(SyncedKey key) {
-       // This is the same value as _myKey.Value.
-       Debug.log(key.Value);
+        // Listen to key event.
+        _myKey.OnInputChanged.AddListener(KeyChange);
+    }
+
+    void KeyChange(SyncedKey key) {
+        // This is the same value as _myKey.Value.
+        Debug.Log(key.Value);
+    }
 }
 ```
- You can also just as easy get the value directly from the `SyncedKey`.
+ SyncedKeys can also be set up by the inspector. but to work, they still need to be registered. 
+
+**C#**  
+``` C#
+using UnityEngine;
+   using Alteruna;
+
+   public class MyJumpClass : MonoBehaviour
+   {
+       // Reference to a InputSynchronizable.
+       public InputSynchronizable Input;
+       // Jump input that we can setup in the inspector.
+       public SyncedKey Jump;
+       // Jump force.
+       public float jumpForce = 10f;
+
+       void Awake()
+       {
+           Jump.Register(Input);
+       }
+
+       private void Update()
+       {
+           if (Jump)
+           {
+               transform.Translate(0, Time.deltaTime * jumpForce, 0);
+           }
+       }
+   }
+```
+
 
 ## Constructors
 <table>
 <tr>
-<td><a href="M_Alteruna_SyncedKey__ctor_1">SyncedKey(KeyCode, SyncedKey.KeyMode)</a></td>
+<td><a href="M_Alteruna_SyncedKey__ctor">SyncedKey()</a></td>
+<td>Constructor for default values.</td></tr>
+<tr>
+<td><a href="M_Alteruna_SyncedKey__ctor_2">SyncedKey(KeyCode, SyncedKey.KeyMode)</a></td>
 <td>Set key and mode without registering.</td></tr>
 <tr>
-<td><a href="M_Alteruna_SyncedKey__ctor">SyncedKey(IInput, KeyCode, SyncedKey.KeyMode)</a></td>
+<td><a href="M_Alteruna_SyncedKey__ctor_1">SyncedKey(IInput, KeyCode, SyncedKey.KeyMode)</a></td>
 <td>Register key and mode.</td></tr>
 </table>
 
@@ -119,5 +160,4 @@ void KeyChange(SyncedKey key) {
 #### Reference
 <a href="N_Alteruna">Alteruna Namespace</a>  
 <a href="T_Alteruna_InputSynchronizable">InputSynchronizable</a>  
-<a href="T_Alteruna_IInput">IInput</a>  
 <a href="T_Alteruna_SyncedAxis">SyncedAxis</a>  

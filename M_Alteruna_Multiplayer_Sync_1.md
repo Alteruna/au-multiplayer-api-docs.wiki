@@ -1,4 +1,4 @@
-# Sync(IAdaptiveSerializableUniqueID, Reliability) Method
+# Sync(CommunicationBridgeUID, List&lt;UInt16&gt;, Reliability) Method
 
 
 Synchronize a specific Synchronizable through Alteruna Multiplayer.
@@ -7,12 +7,13 @@ Synchronize a specific Synchronizable through Alteruna Multiplayer.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
 public void Sync(
-	IAdaptiveSerializableUniqueID adaptiveSerializableUniqueId,
+	CommunicationBridgeUID communicationBridgeUid,
+	List<ushort> users,
 	Reliability reliability = Reliability.Unreliable
 )
 ```
@@ -20,7 +21,7 @@ public void Sync(
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_IAdaptiveSerializableUniqueID">IAdaptiveSerializableUniqueID</a></dt><dd>Object implementing the IAdaptiveSerializableUniqueID interface.</dd><dt>  Reliability  (Optional)</dt><dd> </dd></dl>
+<dl><dt>  <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a></dt><dd>Class inherent from CommunicationBridgeUID.</dd><dt>  <a href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1" target="_blank" rel="noopener noreferrer">List</a>(<a href="https://learn.microsoft.com/dotnet/api/system.uint16" target="_blank" rel="noopener noreferrer">UInt16</a>)</dt><dd>The Users to synchronize the Synchronizable to.</dd><dt>  Reliability  (Optional)</dt><dd>The reliability of the packet.</dd></dl>
 
 ## See Also
 

@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td><a href="F_Alteruna_VoiceSynchronizable_PackageLossBuffer">PackageLossBuffer</a></td>
-<td>Maximum number of unordered pending packages. When buffer count been meet, a package is considered lost and will be skipped.</td></tr>
+<td>Maximum number of unordered pending packages. When buffer count been meet, a package is considered lost and will be skipped. Will increase RAM usage.</td></tr>
 <tr>
 <td><a href="F_Alteruna_VoiceSynchronizable_PlaybackSource">PlaybackSource</a></td>
 <td>Source for playback.</td></tr>

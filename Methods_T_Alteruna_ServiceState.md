@@ -35,6 +35,9 @@
 <tr>
 <td><a href="M_Alteruna_ServiceState_Sync_3">Sync(Guid, IAdaptiveSerializable, List(UInt16), Reliability)</a></td>
 <td>Serialize and route a package.</td></tr>
+<tr>
+<td><a href="M_Alteruna_ServiceState_TryGetCodecForId">TryGetCodecForId</a></td>
+<td>Get a <code>AdaptiveSerializable</code> for a given codec id.</td></tr>
 </table>
 
 ## See Also

@@ -33,6 +33,12 @@
 <td><a href="M_Alteruna_Multiplayer_GetAvatars">GetAvatars</a></td>
 <td>Get all Users from current room.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_GetComponentById_1">GetComponentById(Guid)</a></td>
+<td>Get a Unity Component through its UID.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetComponentById">GetComponentById(IUniqueID)</a></td>
+<td>Get a Unity Component through its UID.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_GetGameObjectById_1">GetGameObjectById(Guid)</a></td>
 <td>Get a Unity GameObject through its UID.</td></tr>
 <tr>
@@ -42,6 +48,12 @@
 <td><a href="M_Alteruna_Multiplayer_GetLastBlockResponse">GetLastBlockResponse</a></td>
 <td>Get reason for connection block.</td></tr>
 <tr>
+<td><a href="M_Alteruna_Multiplayer_GetObjectById__1_1">GetObjectById(T)(Guid)</a></td>
+<td>Get a object inheriting from IAdaptiveSerializableUniqueID through its UID.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_GetObjectById__1">GetObjectById(T)(IUniqueID)</a></td>
+<td>Get a object inheriting from IAdaptiveSerializableUniqueID through its UID.</td></tr>
+<tr>
 <td><a href="M_Alteruna_Multiplayer_GetSynchronizable">GetSynchronizable</a></td>
 <td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
@@ -49,7 +61,7 @@
 <td>Get your own User.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUser_1">GetUser(Int32)</a></td>
-<td> </td></tr>
+<td>Get User by index.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUser_2">GetUser(String)</a></td>
 <td>Get User by name.</td></tr>
@@ -59,9 +71,6 @@
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUsers">GetUsers</a></td>
 <td>Get all Users from current room.</td></tr>
-<tr>
-<td><a href="M_Alteruna_Multiplayer_HasSynchroniable">HasSynchroniable</a></td>
-<td>Whether Alteruna Multiplayer currently has a Synchronizable with the specified UniqueID registered.<br /><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_InvokeRemoteProcedure">InvokeRemoteProcedure(String, UserId, ProcedureParameters, ISerializable, Reliability, RemoteProcedureReply, RemoteProcedureAck)</a></td>
 <td>Invoke a Remote Procedure Call (RPC).</td></tr>
@@ -156,17 +165,23 @@
 <td><a href="M_Alteruna_Multiplayer_Sync">Sync(CommunicationBridgeUID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_3">Sync(Guid, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_4">Sync(Guid, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(IAdaptiveSerializableUniqueID, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_2">Sync(IAdaptiveSerializableUniqueID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_2">Sync(IUniqueID, Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_3">Sync(IUniqueID, Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
 <tr>
-<td><a href="M_Alteruna_Multiplayer_Sync_4">Sync(Guid, List(UInt16), Reliability)</a></td>
+<td><a href="M_Alteruna_Multiplayer_Sync_1">Sync(CommunicationBridgeUID, List(UInt16), Reliability)</a></td>
 <td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_Sync_5">Sync(Guid, List(UInt16), Reliability)</a></td>
+<td>Synchronize a specific Synchronizable through Alteruna Multiplayer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Multiplayer_TryGetSynchronizable">TryGetSynchronizable</a></td>
+<td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_UnlockRoom">UnlockRoom</a></td>
 <td>Unlock current room.</td></tr>

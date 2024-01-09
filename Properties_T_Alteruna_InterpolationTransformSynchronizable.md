@@ -7,7 +7,9 @@
 <table>
 <tr>
 <td><a href="P_Alteruna_InterpolationTransformSynchronizable_position">position</a></td>
-<td> </td></tr>
+<td><p>The world space position of the Transform.</p><p>
+
+On set, moves position.</p></td></tr>
 </table>
 
 ## See Also

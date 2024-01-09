@@ -7,7 +7,7 @@ Set string by key asynchronously.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna_Trinity">Alteruna.Trinity</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#

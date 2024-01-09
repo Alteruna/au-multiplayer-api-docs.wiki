@@ -7,7 +7,7 @@ Synchronize methods and fields using attributes.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
@@ -15,6 +15,7 @@ public class AttributesSync : CommunicationBridgeUID
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  <a href="T_Alteruna_CommunicationBridge">CommunicationBridge</a>  →  <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a>  →  AttributesSync</td></tr>
+<tr><td><strong>Derived</strong></td><td><a href="T_Alteruna_EnableSynchronizable">Alteruna.EnableSynchronizable</a></td></tr>
 </table>
 
 

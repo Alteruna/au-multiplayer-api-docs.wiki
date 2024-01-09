@@ -29,6 +29,9 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a></td>
 <td>Holds references and methods for communications with active <code>Multiplayer</code> and <code>UID</code> components. Can be used to as object reference when sending packages to other clients.</td></tr>
 <tr>
+<td><a href="T_Alteruna_EnableSynchronizable">EnableSynchronizable</a></td>
+<td>A component for synchronizing the enabling or disabling of a GameObject across multiple clients in a multiplayer environment.</td></tr>
+<tr>
 <td><a href="T_Alteruna_Encryption">Encryption</a></td>
 <td>Simple encryption that does not make increase the size of the data transmitted.</td></tr>
 <tr>
@@ -59,6 +62,9 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_RigidbodySynchronizable">RigidbodySynchronizable</a></td>
 <td>Control and synchronizes an object's position through physics simulation.</td></tr>
 <tr>
+<td><a href="T_Alteruna_RigidbodySynchronizableCommon">RigidbodySynchronizableCommon</a></td>
+<td>Common Rigidbody synchronizable methods and.</td></tr>
+<tr>
 <td><a href="T_Alteruna_Room">Room</a></td>
 <td>The <code>Room</code> class defines a room in the network. Users can join and leave rooms and send data to all other users in the same room.</td></tr>
 <tr>
@@ -72,7 +78,7 @@ Primary namespace for Alteruna Multiplayer
 <td>Class <code>Spawner</code> defines a component which can instantiate and destroy objects on all clients in the Room simultaneously.</td></tr>
 <tr>
 <td><a href="T_Alteruna_SyncedAxis">SyncedAxis</a></td>
-<td>Alternative way of implementing <code>InputSynchronizable</code>.</td></tr>
+<td> </td></tr>
 <tr>
 <td><a href="T_Alteruna_SyncedKey">SyncedKey</a></td>
 <td>Alternative way of implementing <code>InputSynchronizable</code>.</td></tr>
@@ -86,20 +92,14 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_Synchronizable_SynchronizableMethod">Synchronizable.SynchronizableMethod</a></td>
 <td>Synchronise target Method.</td></tr>
 <tr>
-<td><a href="T_Alteruna_SynchronizableCommon">SynchronizableCommon</a></td>
-<td>Contains common classes for synchronizables that should not be used directly used in a Unity project.</td></tr>
-<tr>
-<td><a href="T_Alteruna_SynchronizableCommon_RigidbodySynchronizableCommon">SynchronizableCommon.RigidbodySynchronizableCommon</a></td>
-<td>Common Rigidbody synchronizable methods and.</td></tr>
-<tr>
-<td><a href="T_Alteruna_SynchronizableCommon_TransformSynchronizableCommon">SynchronizableCommon.TransformSynchronizableCommon</a></td>
-<td>Common Transform Synchronizable methods.</td></tr>
-<tr>
 <td><a href="T_Alteruna_TransformSynchronizable">TransformSynchronizable</a></td>
 <td>Class <code>TransformSynchronizable</code> defines a component which synchronizes its game objects transform with other clients in the Playroom.</td></tr>
 <tr>
 <td><a href="T_Alteruna_TransformSynchronizable2D">TransformSynchronizable2D</a></td>
 <td>Class <code>TransformSynchronizable2D</code> defines a component which synchronizes its game objects transform with other clients in the Playroom.</td></tr>
+<tr>
+<td><a href="T_Alteruna_TransformSynchronizableCommon">TransformSynchronizableCommon</a></td>
+<td>Common Transform Synchronizable methods.</td></tr>
 <tr>
 <td><a href="T_Alteruna_UniqueAvatarChild">UniqueAvatarChild</a></td>
 <td>Instantiate a prefab as a child from a array. If avatar index goes beyond the lenght of the array, it will loop.</td></tr>
@@ -189,8 +189,17 @@ Primary namespace for Alteruna Multiplayer
 <td><a href="T_Alteruna_SyncedKey_KeyMode">SyncedKey.KeyMode</a></td>
 <td>Key behavior mode</td></tr>
 <tr>
+<td><a href="T_Alteruna_TransformSynchronizableCommon_Transform2DAxes">TransformSynchronizableCommon.Transform2DAxes</a></td>
+<td>Flags for setting what axis to sync.</td></tr>
+<tr>
+<td><a href="T_Alteruna_TransformSynchronizableCommon_TransformSyncConstraint">TransformSynchronizableCommon.TransformSyncConstraint</a></td>
+<td>Flags for setting what axis to sync.</td></tr>
+<tr>
 <td><a href="T_Alteruna_UserId">UserId</a></td>
 <td>User Indexes to target multiple users.</td></tr>
+<tr>
+<td><a href="T_Alteruna_VoiceSynchronizable_BitDepth">VoiceSynchronizable.BitDepth</a></td>
+<td>Bit depth for audio quality.</td></tr>
 <tr>
 <td><a href="T_Alteruna_VoiceSynchronizable_EncryptionType">VoiceSynchronizable.EncryptionType</a></td>
 <td>Encoding types for data compression.</td></tr>

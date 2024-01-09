@@ -7,7 +7,7 @@
 <table>
 <tr>
 <td><a href="F_Alteruna_Rigidbody2DSynchronizable_Rigidbody">Rigidbody</a></td>
-<td> </td></tr>
+<td>Rigidbody to synchronize.</td></tr>
 </table>
 
 ## See Also

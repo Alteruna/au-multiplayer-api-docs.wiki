@@ -28,13 +28,19 @@
 <td>Similar to Unity's PlayerPrefs, but stores data in the cloud. It is recommended to use its asynchronous methods.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnConnected">OnConnected</a></td>
-<td> </td></tr>
+<td>Event invoked after successfully connecting to a server.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnDisconnected">OnDisconnected</a></td>
 <td>Event invoked after disconnecting from a server.</td></tr>
 <tr>
+<td><a href="F_Alteruna_Multiplayer_OnForceSync">OnForceSync</a></td>
+<td>Called before data is synced for a force sync packet.</td></tr>
+<tr>
 <td><a href="F_Alteruna_Multiplayer_OnForceSynced">OnForceSynced</a></td>
 <td>On client request a force sync package.</td></tr>
+<tr>
+<td><a href="F_Alteruna_Multiplayer_OnForceSyncReply">OnForceSyncReply</a></td>
+<td>Invoked when received force sync data from other player.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnJoinRejected">OnJoinRejected</a></td>
 <td>Event invoked on join event rejected with a rejection reason.</td></tr>
@@ -64,10 +70,10 @@
 <td>Receive packet event.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnPacketSent">OnPacketSent</a></td>
-<td> </td></tr>
+<td>Send packet event.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnRoomJoined">OnRoomJoined</a></td>
-<td> </td></tr>
+<td>Event invoked after successfully joining a Room.</td></tr>
 <tr>
 <td><a href="F_Alteruna_Multiplayer_OnRoomLeft">OnRoomLeft</a></td>
 <td>Event invoked on successfully leaving a room.</td></tr>

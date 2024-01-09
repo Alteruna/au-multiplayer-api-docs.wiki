@@ -6,6 +6,12 @@
 ## Methods
 <table>
 <tr>
+<td><a href="M_Alteruna_Reader_Decompress">Decompress</a></td>
+<td>Compresses the data already written to the writer. If StartCompress has not been called, the data will be compressed from the start of the writer.</td></tr>
+<tr>
+<td><a href="M_Alteruna_Reader_DeserializePackedString__1">DeserializePackedString(T)</a></td>
+<td>Unpacks a string that has been packed using [!:SerializeAsString&lt;T&gt;].</td></tr>
+<tr>
 <td><a href="M_Alteruna_Reader_ReadBool">ReadBool</a></td>
 <td> </td></tr>
 <tr>
@@ -28,7 +34,7 @@
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_Reader_ReadObject">ReadObject()</a></td>
-<td> </td></tr>
+<td><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="M_Alteruna_Reader_ReadObject_1">ReadObject(Type)</a></td>
 <td> </td></tr>

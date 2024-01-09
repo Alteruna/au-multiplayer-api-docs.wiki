@@ -7,7 +7,7 @@ User class containing index and name.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
@@ -29,7 +29,7 @@ public class User
 <td>Get if user is considered being the host.</td></tr>
 <tr>
 <td><a href="P_Alteruna_User_Latency">Latency</a></td>
-<td>Get latency of user.</td></tr>
+<td>Get latency of user.<br /><strong>Obsolete.</strong></td></tr>
 <tr>
 <td><a href="P_Alteruna_User_Name">Name</a></td>
 <td>Name of user</td></tr>

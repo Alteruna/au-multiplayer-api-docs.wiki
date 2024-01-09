@@ -7,7 +7,7 @@ Synchronize a specific Synchronizable through Alteruna Multiplayer.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
@@ -20,7 +20,7 @@ public void Sync(
 
 
 #### Parameters
-<dl><dt>  <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a></dt><dd>Class inherent from CommunicationBridgeUID.</dd><dt>  Reliability  (Optional)</dt><dd> </dd></dl>
+<dl><dt>  <a href="T_Alteruna_CommunicationBridgeUID">CommunicationBridgeUID</a></dt><dd>Class inherent from CommunicationBridgeUID.</dd><dt>  Reliability  (Optional)</dt><dd>The reliability of the packet.</dd></dl>
 
 ## See Also
 

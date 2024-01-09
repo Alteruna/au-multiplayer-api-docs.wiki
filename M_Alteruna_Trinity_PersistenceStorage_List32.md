@@ -7,7 +7,7 @@ Get a dictionary of all 32-bit or lower keys as Int32 and values. If called on t
 
 ## Definition
 **Namespace:** <a href="N_Alteruna_Trinity">Alteruna.Trinity</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#

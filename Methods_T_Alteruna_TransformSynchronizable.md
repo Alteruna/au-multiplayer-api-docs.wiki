@@ -7,19 +7,19 @@
 <table>
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable_AssembleData">AssembleData</a></td>
-<td><br />(Overrides <a href="M_Alteruna_SynchronizableCommon_TransformSynchronizableCommon_AssembleData">SynchronizableCommon.TransformSynchronizableCommon.AssembleData(Writer, Byte)</a>)</td></tr>
+<td><br />(Overrides <a href="M_Alteruna_TransformSynchronizableCommon_AssembleData">TransformSynchronizableCommon.AssembleData(Writer, Byte)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable_DisassembleData">DisassembleData</a></td>
-<td><br />(Overrides <a href="M_Alteruna_SynchronizableCommon_TransformSynchronizableCommon_DisassembleData">SynchronizableCommon.TransformSynchronizableCommon.DisassembleData(Reader, Byte)</a>)</td></tr>
+<td><br />(Overrides <a href="M_Alteruna_TransformSynchronizableCommon_DisassembleData">TransformSynchronizableCommon.DisassembleData(Reader, Byte)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable_Reset">Reset</a></td>
-<td><br />(Overrides <a href="M_Alteruna_SynchronizableCommon_TransformSynchronizableCommon_Reset">SynchronizableCommon.TransformSynchronizableCommon.Reset()</a>)</td></tr>
+<td><br />(Overrides <a href="M_Alteruna_TransformSynchronizableCommon_Reset">TransformSynchronizableCommon.Reset()</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable_Start">Start</a></td>
 <td> </td></tr>
 <tr>
-<td><a href="M_Alteruna_TransformSynchronizable_Teleport">Teleport</a></td>
-<td>Set position of transform and sync it to all clients.</td></tr>
+<td><a href="M_Alteruna_TransformSynchronizable_Unserialize">Unserialize</a></td>
+<td><br />(Overrides <a href="M_Alteruna_Synchronizable_Unserialize">Synchronizable.Unserialize(ITransportStreamReader, Byte, UInt32)</a>)</td></tr>
 <tr>
 <td><a href="M_Alteruna_TransformSynchronizable_Update">Update</a></td>
 <td> </td></tr>

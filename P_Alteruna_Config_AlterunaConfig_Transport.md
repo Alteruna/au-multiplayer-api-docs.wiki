@@ -7,7 +7,7 @@ Target network transportation layer to utilize. WebSocket only works in WebGL bu
 
 ## Definition
 **Namespace:** <a href="N_Alteruna_Config">Alteruna.Config</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#

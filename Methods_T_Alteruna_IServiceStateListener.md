@@ -7,15 +7,21 @@
 <table>
 <tr>
 <td><a href="M_Alteruna_IServiceStateListener_GetAllSynchronizables">GetAllSynchronizables</a></td>
-<td> </td></tr>
+<td>Get a list of all currently registered Synchronizables.</td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceStateListener_GetSynchronizable">GetSynchronizable</a></td>
-<td> </td></tr>
+<td>Get a Synchronizable through its UniqueID.</td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceStateListener_HasSynchroniable">HasSynchroniable</a></td>
-<td> </td></tr>
+<td>Whether Alteruna Multiplayer currently has a Synchronizable with the specified UniqueID registered.</td></tr>
+<tr>
+<td><a href="M_Alteruna_IServiceStateListener_OnForceSync">OnForceSync</a></td>
+<td>Called before data is synced for a force sync packet.</td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceStateListener_OnForceSynced">OnForceSynced</a></td>
+<td>Called after data is serialized for a force sync packet.</td></tr>
+<tr>
+<td><a href="M_Alteruna_IServiceStateListener_OnForceSyncReply">OnForceSyncReply</a></td>
 <td> </td></tr>
 <tr>
 <td><a href="M_Alteruna_IServiceStateListener_OnLockAcquired">OnLockAcquired</a></td>
@@ -38,6 +44,9 @@
 <tr>
 <td><a href="M_Alteruna_IServiceStateListener_OnUnlocked">OnUnlocked</a></td>
 <td> </td></tr>
+<tr>
+<td><a href="M_Alteruna_IServiceStateListener_TryGetSynchronizable">TryGetSynchronizable</a></td>
+<td>Get a IAdaptiveSerializable through its UniqueID.</td></tr>
 </table>
 
 ## See Also

@@ -7,7 +7,7 @@ Alteruna Input interface. Can be used to create a custom synced input system.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
@@ -62,3 +62,6 @@ public interface IInput
 
 #### Reference
 <a href="N_Alteruna">Alteruna Namespace</a>  
+<a href="T_Alteruna_InputSynchronizable">InputSynchronizable</a>  
+<a href="T_Alteruna_SyncedKey">SyncedKey</a>  
+<a href="T_Alteruna_SyncedAxis">SyncedAxis</a>  

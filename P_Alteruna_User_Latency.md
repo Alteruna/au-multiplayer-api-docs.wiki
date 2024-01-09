@@ -1,4 +1,7 @@
 # Latency Property
+<blockquote><strong>Note: This API is now obsolete.</strong></blockquote>
+
+
 
 
 Get latency of user.
@@ -7,10 +10,11 @@ Get latency of user.
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
+[ObsoleteAttribute]
 public float Latency { get; }
 ```
 

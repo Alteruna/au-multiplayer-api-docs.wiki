@@ -7,17 +7,52 @@ Holds references and methods for communications with active `Multiplayer` compon
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
-public class CommunicationBridge : MonoBehaviour
+public abstract class CommunicationBridge : MonoBehaviour
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  Object  →  Component  →  Behaviour  →  MonoBehaviour  →  CommunicationBridge</td></tr>
 <tr><td><strong>Derived</strong></td><td><a href="T_Alteruna_Avatar">Alteruna.Avatar</a><br /><a href="T_Alteruna_CommunicationBridgeUID">Alteruna.CommunicationBridgeUID</a><br /><a href="T_Alteruna_InputSynchronizable">Alteruna.InputSynchronizable</a><br /><a href="T_Alteruna_Spawner">Alteruna.Spawner</a><br /><a href="T_Alteruna_UniqueAvatarChild">Alteruna.UniqueAvatarChild</a><br /><a href="T_Alteruna_UniqueAvatarColor">Alteruna.UniqueAvatarColor</a></td></tr>
 </table>
 
+
+
+## Example
+The CommunicationBridge class can be used to get a Multiplayer reference and possession of avatars. 
+
+**C#**  
+``` C#
+public class MyCommunicationBridge : CommunicationBridge
+{
+    private bool _isPossessed = false;
+    private bool _isPossessor = false;
+    private Avatar _avatar;
+
+    // The possessed event is called after awake and before start when the avatar is initialized.
+    public override void Possessed(bool isMe, User user)
+    {
+        _isPossessed = true;
+
+        // also known as is owner
+        _isPossessor = isMe;
+
+        // Inside CommunicationBridge, we can access the Multiplayer component through the Multiplayer property.
+        // We can use it to get the avatar for a user.
+        _avatar = Multiplayer.GetAvatar(user.Index);
+    }
+
+    // When the player is removed form the game or the avatar is repossessed, we can manage it using the Unpossessed method.
+    public override void Unpossessed()
+    {
+        _isPossessed = false;
+        _isPossessor = false;
+        _avatar = null;
+    }
+}
+```
 
 
 ## Methods

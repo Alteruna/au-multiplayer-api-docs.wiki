@@ -4,10 +4,13 @@
 ## Overload List
 <table>
 <tr>
-<td><a href="M_Alteruna_SyncedKey__ctor_1">SyncedKey(KeyCode, SyncedKey.KeyMode)</a></td>
+<td><a href="M_Alteruna_SyncedKey__ctor">SyncedKey()</a></td>
+<td>Constructor for default values.</td></tr>
+<tr>
+<td><a href="M_Alteruna_SyncedKey__ctor_2">SyncedKey(KeyCode, SyncedKey.KeyMode)</a></td>
 <td>Set key and mode without registering.</td></tr>
 <tr>
-<td><a href="M_Alteruna_SyncedKey__ctor">SyncedKey(IInput, KeyCode, SyncedKey.KeyMode)</a></td>
+<td><a href="M_Alteruna_SyncedKey__ctor_1">SyncedKey(IInput, KeyCode, SyncedKey.KeyMode)</a></td>
 <td>Register key and mode.</td></tr>
 </table>
 

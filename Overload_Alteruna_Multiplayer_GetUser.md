@@ -8,7 +8,7 @@
 <td>Get your own User.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUser_1">GetUser(Int32)</a></td>
-<td> </td></tr>
+<td>Get User by index.</td></tr>
 <tr>
 <td><a href="M_Alteruna_Multiplayer_GetUser_2">GetUser(String)</a></td>
 <td>Get User by name.</td></tr>

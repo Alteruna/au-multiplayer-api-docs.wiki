@@ -1,45 +1,21 @@
 # SyncedAxis Class
 
 
-Alternative way of implementing `InputSynchronizable`.
-
 
 
 ## Definition
 **Namespace:** <a href="N_Alteruna">Alteruna</a>  
-**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.1
+**Assembly:** Alteruna.Trinity (in Alteruna.Trinity.dll) Version: 1.3.2
 
 **C#**
 ``` C#
+[SerializableAttribute]
 public class SyncedAxis
 ```
 
 <table><tr><td><strong>Inheritance</strong></td><td><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  →  SyncedAxis</td></tr>
 </table>
 
-
-
-## Example
-Setup to sync the Horizontal axis. 
-
-**C#**  
-``` C#
-// Reference to a InputSynchronizable.
-public InputSynchronizable Input;
-// Axis field.
-private SyncedAxis _horizontal;
-
-void Awake()
-{
-    // Setup horizontal axis.
-    _horizontal = new SyncedAxis(_input, "Horizontal");
-}
-
-// Get the value of the axis.
-void Update() {
-       transform.position += Vector3.right * _horizontal.Value;
-}
-```
 
 
 ## Constructors
@@ -103,6 +79,3 @@ void Update() {
 
 #### Reference
 <a href="N_Alteruna">Alteruna Namespace</a>  
-<a href="T_Alteruna_InputSynchronizable">InputSynchronizable</a>  
-<a href="T_Alteruna_IInput">IInput</a>  
-<a href="T_Alteruna_SyncedKey">SyncedKey</a>  
