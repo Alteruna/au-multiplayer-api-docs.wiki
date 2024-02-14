@@ -1,22 +1,4 @@
-# Alteruna Namespaces
+![CombinationMark1](https://user-images.githubusercontent.com/62545992/172627175-a494afbf-3600-460b-aea8-6cf988dcdc90.png)
+# Welcome to Alteruna Multiplayer Documentation
 
-
-
-
-
-
-## Namespaces
-<table>
-<tr>
-<td><a href="N_Alteruna">Alteruna</a></td>
-<td>Primary namespace for Alteruna Multiplayer</td></tr>
-<tr>
-<td><a href="N_Alteruna_Config">Alteruna.Config</a></td>
-<td></td></tr>
-<tr>
-<td><a href="N_Alteruna_Scoreboard">Alteruna.Scoreboard</a></td>
-<td></td></tr>
-<tr>
-<td><a href="G_Alteruna_Trinity">Alteruna.Trinity</a></td>
-<td></td></tr>
-</table>
+Go [here](https://alteruna.github.io/au-multiplayer-api-docs) to view the full API docs.
